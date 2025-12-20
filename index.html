@@ -143,7 +143,7 @@
 		<section class="section" id="calendario">
 			<div class="section__header">
 				<h2>Calendario de actividades</h2>
-				<button class="btn_verMas">
+				<button class="btn_verMas" id="btnDescargarPDF">
 					Descargar
 					<i class="fa-solid fa-download"></i>
 				</button>
@@ -186,36 +186,11 @@
 				<div class="calendar__progress">
 					<h2>Actividades</h2>
 					<div class="actividades">
-						<div class="card_activity_calendario">
-							<h5>fecha - hora</h5>
-							<p>
-								Lorem ipsum dolor sit amet consectetur
-								adipisicing elit. Unde tempore quod dolorem
-								ipsam iste vel exercitationem doloremque
-								doloribus tenetur ullam.
-							</p>
-						</div>
-						<div class="card_activity_calendario">
-							<h5>fecha - hora</h5>
-							<p>
-								Lorem ipsum dolor sit amet consectetur
-								adipisicing elit. Unde tempore quod dolorem
-								ipsam iste vel exercitationem doloremque
-								doloribus tenetur ullam.
-							</p>
-						</div>
-						<div class="card_activity_calendario">
-							<h5>fecha - hora</h5>
-							<p>
-								Lorem ipsum dolor sit amet consectetur
-								adipisicing elit. Unde tempore quod dolorem
-								ipsam iste vel exercitationem doloremque
-								doloribus tenetur ullam.
-							</p>
-						</div>
+						<!-- Aqui se generan los días desde JS -->
 					</div>
 				</div>
 			</div>
+			<div id="contenedor_pdf"></div>
 		</section>
 
 		<!-- SECCION DE NOTICIAS Y COMENTARIOS -->

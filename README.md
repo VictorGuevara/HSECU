@@ -65,21 +65,14 @@ Este repositorio contiene el **sitio oficial de la hermandad**, diseñado para i
 
 ## 📂 Estructura del proyecto
 
-├── CSS/ # Estilos del sitio ├── JS/ # Lógica y funciones interactivas ├── JSON/ # Datos de calendario, actividades y recursos ├── IMG/ # Imágenes de recursos y actividades ├── index.html # Página principal └── README.md # Documentación
+├── CSS/ # Estilos del sitio
+├── JS/ # Lógica y funciones interactivas
+├── JSON/ # Datos de calendario, actividades y recursos
+├── IMG/ # Imágenes de recursos y actividades
+├── index.html # Página principal
+└── README.md # Documentación
 
 ---
-
-## ⚙️ Instalación y uso
-
-1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/tu-usuario/hermandad-sitio.git
-   ```
-2. Abre el proyecto en tu editor de preferencia.
-
-3. Levanta un servidor local (ejemplo: VSCode + Live Server) o abre index.html directamente en tu navegador.
-
-4. Asegúrate de que los archivos JSON estén en la carpeta JSON/ y las imágenes en IMG/.
 
 🤝 Contribuciones
 Este proyecto está abierto a mejoras. Puedes colaborar enviando sugerencias, corrigiendo errores o aportando nuevas funcionalidades.
