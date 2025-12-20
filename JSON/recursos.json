@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "fecha": "2025-01-10",
+    "imagen": "IMG/recursos/scda.jpg",
+    "titulo": "Anda Principal del Santo Entierro",
+    "descripcion_corta": "Estructura procesional tallada en madera con detalles en pan de oro.",
+    "categoria": "andas",
+    "descripcion_larga": "La anda principal del Santo Entierro es una pieza histórica elaborada por artesanos locales en la década de 1970. Su diseño combina elementos barrocos y detalles en pan de oro, representando la solemnidad del Viernes Santo. Ha sido restaurada en varias ocasiones para preservar su valor artístico y espiritual, siendo uno de los símbolos más importantes de la hermandad."
+  },
+  {
+    "id": 2,
+    "fecha": "2025-01-15",
+    "imagen": "IMG/recursos/scda.jpg",
+    "titulo": "Vestido Morado de Cuaresma",
+    "descripcion_corta": "Vestidura tradicional utilizada durante los domingos de Cuaresma.",
+    "categoria": "vestidos",
+    "descripcion_larga": "Este vestido morado es uno de los más representativos de la imagen del Cristo Yacente durante la Cuaresma. Su confección fue realizada por manos devotas que dedicaron semanas de trabajo para lograr un acabado impecable. El color morado simboliza penitencia, reflexión y preparación espiritual para la Semana Santa."
+  },
+  {
+    "id": 3,
+    "fecha": "2025-02-01",
+    "imagen": "IMG/recursos/scda.jpg",
+    "titulo": "Estandarte de la Hermandad",
+    "descripcion_corta": "Insignia oficial utilizada en procesiones y actos solemnes.",
+    "categoria": "estandartes",
+    "descripcion_larga": "El estandarte de la Hermandad del Santo Entierro es una pieza bordada a mano con hilos dorados y detalles en terciopelo negro. Representa la identidad institucional y acompaña a los miembros en cada acto litúrgico y procesional. Su diseño incorpora símbolos de la Pasión del Señor y el escudo oficial de la hermandad."
+  },
+  {
+    "id": 4,
+    "fecha": "2025-02-20",
+    "imagen": "IMG/recursos/scda.jpg",
+    "titulo": "Vela Procesional",
+    "descripcion_corta": "Elemento de luz utilizado en procesiones nocturnas.",
+    "categoria": "velas",
+    "descripcion_larga": "Las velas procesionales son parte esencial de las actividades nocturnas de la hermandad. Su luz simboliza la esperanza y la fe que guía a los devotos durante los recorridos. Cada año se elaboran nuevas velas con cera refinada y se decoran con cintas moradas y doradas, colores representativos de la hermandad."
+  },
+  {
+    "id": 1,
+    "fecha": "2025-01-10",
+    "imagen": "IMG/recursos/scda.jpg",
+    "titulo": "Anda Principal del Santo Entierro",
+    "descripcion_corta": "Estructura procesional tallada en madera con detalles en pan de oro.",
+    "categoria": "otros",
+    "descripcion_larga": "La anda principal del Santo Entierro es una pieza histórica elaborada por artesanos locales en la década de 1970. Su diseño combina elementos barrocos y detalles en pan de oro, representando la solemnidad del Viernes Santo. Ha sido restaurada en varias ocasiones para preservar su valor artístico y espiritual, siendo uno de los símbolos más importantes de la hermandad."
+  },
+  {
+    "id": 2,
+    "fecha": "2025-01-15",
+    "imagen": "IMG/recursos/scda.jpg",
+    "titulo": "Vestido Morado de Cuaresma",
+    "descripcion_corta": "Vestidura tradicional utilizada durante los domingos de Cuaresma.",
+    "categoria": "otros",
+    "descripcion_larga": "Este vestido morado es uno de los más representativos de la imagen del Cristo Yacente durante la Cuaresma. Su confección fue realizada por manos devotas que dedicaron semanas de trabajo para lograr un acabado impecable. El color morado simboliza penitencia, reflexión y preparación espiritual para la Semana Santa."
+  },
+  {
+    "id": 3,
+    "fecha": "2025-02-01",
+    "imagen": "IMG/recursos/scda.jpg",
+    "titulo": "Estandarte de la Hermandad",
+    "descripcion_corta": "Insignia oficial utilizada en procesiones y actos solemnes.",
+    "categoria": "otros",
+    "descripcion_larga": "El estandarte de la Hermandad del Santo Entierro es una pieza bordada a mano con hilos dorados y detalles en terciopelo negro. Representa la identidad institucional y acompaña a los miembros en cada acto litúrgico y procesional. Su diseño incorpora símbolos de la Pasión del Señor y el escudo oficial de la hermandad."
+  },
+  {
+    "id": 4,
+    "fecha": "2025-02-20",
+    "imagen": "IMG/recursos/scda.jpg",
+    "titulo": "Vela Procesional",
+    "descripcion_corta": "Elemento de luz utilizado en procesiones nocturnas.",
+    "categoria": "otros",
+    "descripcion_larga": "Las velas procesionales son parte esencial de las actividades nocturnas de la hermandad. Su luz simboliza la esperanza y la fe que guía a los devotos durante los recorridos. Cada año se elaboran nuevas velas con cera refinada y se decoran con cintas moradas y doradas, colores representativos de la hermandad."
+  }
+]

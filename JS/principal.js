@@ -1,0 +1,732 @@
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
+/*                                      VARIABLES GLOBALES                                       */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+
+const overlay = document.getElementById("overlay");
+const overlayContent = document.getElementById("overlayContent");
+const overlayClose = document.getElementById("overlayClose");
+
+let recursosFiltrados = [];
+let indiceMiniaturas = 0;
+const cantidadMiniaturas = 20;
+
+const calendarGrid = document.querySelector("#calendar__grid");
+const monthTitle = document.querySelector(".calendar__actions h3");
+const btnPrev = document.querySelector(".mes_anterior");
+const btnNext = document.querySelector(".mes_siguiente");
+
+// Fecha inicial
+let currentDate = new Date(2025, 11); // Diciembre 2025 (mes 11)
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
+/*                                     RECURSOS O INVENTARIO                                     */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+// Funcion que lee el Json de los recursos o inventarios...
+const cargarRecursos = async () => {
+  const respuesta = await fetch("../JSON/recursos.json");
+  const datos = await respuesta.json();
+  return datos;
+};
+
+// Función que muestra los ultimos 4 recursos actualizados...
+const mostrarUltimos4 = async () => {
+  const recursos = await cargarRecursos();
+
+  // Ordenar por fecha descendente (más nuevos primero)
+  recursos.sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
+
+  const ultimos4 = recursos.slice(0, 4);
+
+  const grid = document.getElementById("recursos_grid");
+
+  grid.innerHTML = ultimos4
+    .map(
+      (r) => `
+    <article class="resource__card">
+      <div class="img_recurso" style="background-image: url('${r.imagen}')"></div>
+      <div class="datos_recursos">
+        <h4>${r.titulo}</h4>
+        <p>${r.descripcion_corta}</p>
+      </div>
+    </article>
+  `,
+    )
+    .join("");
+};
+
+// Función que filtra los recursos en las categorías...
+const filtrarPorCategoria = async (categoria) => {
+  const recursos = await cargarRecursos();
+
+  const filtrados = recursos.filter((r) => r.categoria === categoria);
+
+  const grid = document.getElementById("recursos_grid");
+
+  grid.innerHTML = filtrados
+    .map(
+      (r) => `
+    <article class="resource__card">
+      <div class="img_recurso" style="background-image: url('${r.imagen}')"></div>
+      <div class="datos_recursos">
+        <h4>${r.titulo}</h4>
+        <p>${r.descripcion_corta}</p>
+      </div>
+    </article>
+  `,
+    )
+    .join("");
+};
+
+// Función que abre la ventana con todas los recursos...
+const abrirOverlayRecursos = async () => {
+  const conteos = await obtenerConteos();
+
+  abrirOverlay(`
+    ${generarNavbarCategorias(conteos)}
+    <input type="text" id="buscadorRecursos" placeholder="Buscar..." class="overlay_buscador">
+    <div class="overlay_recursos_layout">
+      <div class="overlay_recursos_lista" id="listaMiniaturas"></div>
+      <div class="overlay_recursos_detalle" id="detalleRecurso"></div>
+    </div>
+  `);
+
+  cargarRecursosOverlay("otros");
+};
+
+// Función que genera el navbar de categorias en la ventana modal...
+const generarNavbarCategorias = (conteos) => {
+  return `
+    <nav class="overlay_categorias">
+      <button data-cat="andas">Andas (${conteos.andas})</button>
+      <button data-cat="vestidos">Vestidos (${conteos.vestidos})</button>
+      <button data-cat="estandartes">Estandartes (${conteos.estandartes})</button>
+      <button data-cat="velas">Velas (${conteos.velas})</button>
+      <button data-cat="otros" class="active">Otros (${conteos.otros})</button>
+    </nav>
+  `;
+};
+
+// Función que cuenta las actividades del archivo Json...
+const obtenerConteos = async () => {
+  const recursos = await cargarRecursos();
+
+  return {
+    andas: recursos.filter((r) => r.categoria === "andas").length,
+    vestidos: recursos.filter((r) => r.categoria === "vestidos").length,
+    estandartes: recursos.filter((r) => r.categoria === "estandartes").length,
+    velas: recursos.filter((r) => r.categoria === "velas").length,
+    otros: recursos.filter((r) => r.categoria === "otros").length,
+  };
+};
+
+// Función que crea la vista completa en la ventana modal...
+const cargarRecursosOverlay = async (categoria) => {
+  const recursos = await cargarRecursos();
+  recursosFiltrados = recursos.filter((r) => r.categoria === categoria);
+
+  indiceMiniaturas = 0;
+
+  document.getElementById("listaMiniaturas").innerHTML = "";
+  cargarMasMiniaturas();
+
+  if (recursosFiltrados.length > 0) {
+    mostrarDetalleRecurso(recursosFiltrados[0].id);
+  }
+};
+
+// Función que carga las miniaturas...
+const cargarMasMiniaturas = () => {
+  const lista = document.getElementById("listaMiniaturas");
+
+  const bloque = recursosFiltrados.slice(
+    indiceMiniaturas,
+    indiceMiniaturas + cantidadMiniaturas,
+  );
+
+  bloque.forEach((r) => {
+    lista.innerHTML += `
+      <div class="miniatura_recurso" onclick="mostrarDetalleRecurso(${r.id})">
+        <div class="thumb" style="background-image:url('${r.imagen}')"></div>
+        <h4>${r.titulo}</h4>
+      </div>
+    `;
+  });
+
+  indiceMiniaturas += cantidadMiniaturas;
+};
+
+// Función que muestra los detalles del recurso...
+const mostrarDetalleRecurso = async (id) => {
+  const recursos = await cargarRecursos();
+  const r = recursos.find((x) => x.id === id);
+
+  const detalle = document.getElementById("detalleRecurso");
+
+  detalle.innerHTML = `
+    <div class="fade-in">
+      <div class="detalle_imagen" style="background-image:url('${r.imagen}')"></div>
+      <h1>${r.titulo}</h1>
+      <p>${r.descripcion_larga}</p>
+    </div>
+  `;
+};
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
+/*                                   CALENDARIO DE ACTIVIDADES                                   */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+// ´Funcíon que carga las actividades...
+async function cargarVideosActividades() {
+  const actividades = await cargarActividades();
+
+  // Ordenar por fecha (más reciente primero)
+  actividades.sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
+
+  // Video principal
+  const principal = actividades[0];
+
+  // Últimos 4 videos
+  const ultimos4 = actividades.slice(1, Math.min(4, actividades.length));
+
+  const contenedor = document.getElementById("videoLayout");
+
+  contenedor.innerHTML = `
+    <div class="video-main">
+      <div id="videoPrincipal" class="video-area">
+        <div class="video-thumbnail" style="background-image: url('${principal.imagen}')">
+          <div class="play-button" onclick="reproducirVideo('${principal.video}', 'videoPrincipal')">
+            <i class="fa-solid fa-play"></i>
+          </div>
+        </div>
+      </div>
+      <h3 class="video-title">${principal.titulo}</h3>
+      <p class="video-desc">${principal.descripcion_corta}</p>
+    </div>
+
+    <div class="video-list">
+      ${ultimos4
+        .map(
+          (v) => `
+        <div class="video-item" onclick="reproducirVideo('${v.video}', 'videoPrincipal')">
+          <div class="video-thumb" style="background-image: url('${v.imagen}')"></div>
+          <div class="video-info">
+            <h4>${v.titulo}</h4>
+            <p>${v.descripcion_corta}</p>
+          </div>
+        </div>
+      `,
+        )
+        .join("")}
+    </div>
+  `;
+}
+
+// Función que reproduce el video seleccionado...
+function reproducirVideo(url, targetId) {
+  const area = document.getElementById(targetId);
+  if (!area) return;
+
+  const esEmbed = url.includes("youtube") || url.includes("vimeo");
+
+  const reproductor = esEmbed
+    ? `<iframe src="${url}" frameborder="0" allowfullscreen></iframe>`
+    : `<video controls autoplay><source src="${url}" type="video/mp4"></video>`;
+
+  area.innerHTML = `
+    <div class="video-area">
+      ${reproductor}
+    </div>
+  `;
+}
+
+// Función que lee el json de las actividades....
+async function cargarActividades() {
+  const res = await fetch("../JSON/actividades.json");
+  return await res.json();
+}
+
+// Función que abre la ventana con las actividades y crea la vista...
+const abrirOverlayActividades = async () => {
+  const actividades = await cargarActividades();
+
+  // Ordenar por fecha descendente
+  actividades.sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
+
+  // Video principal (el primero)
+  const principal = actividades[0];
+  const resto = actividades.slice(1);
+
+  overlayContent.innerHTML = `
+    <h2>Actividades</h2>
+    <input type="text" id="buscadorActividades" placeholder="Buscar por título..." class="overlay_buscador">
+
+    <div class="overlay_actividades_layout">
+      <div id="overlayVideoPrincipal" class="overlay_video_principal">
+        <div class="video-area">
+          <div class="video-thumbnail" style="background-image: url('${principal.imagen}')">
+            <div class="play-button" onclick="reproducirVideo('${principal.video}', 'overlayVideoPrincipal')">
+              <i class="fa-solid fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <h3>${principal.titulo}</h3>
+        <p>${principal.descripcion_corta}</p>
+      </div>
+
+      <div class="overlay_actividades_lista" id="listaActividades">
+        ${resto
+          .map(
+            (a) => `
+          <div class="card_activity" data-titulo="${a.titulo.toLowerCase()}" 
+               onclick="mostrarActividad('${a.video}','${a.imagen}','${a.titulo}','${a.descripcion_corta}')" >
+            <div class="card_thumb" style="background-image:url('${a.imagen}')"></div>
+            <div class="card_info">
+              <h5>${new Date(a.fecha).toLocaleDateString()}</h5>
+              <p><strong>${a.titulo}</strong></p>
+              <p>${a.descripcion_corta}</p>
+            </div>
+          </div>
+        `,
+          )
+          .join("")}
+      </div>
+    </div>
+  `;
+
+  overlay.classList.add("active");
+};
+
+// Función que muestra y reproduce el video de la actividad...
+function mostrarActividad(video, imagen, titulo, descripcion) {
+  const principal = document.getElementById("overlayVideoPrincipal");
+
+  const esEmbed = video.includes("youtube") || video.includes("vimeo");
+
+  const reproductor = esEmbed
+    ? `<iframe src="${video}" frameborder="0" allowfullscreen></iframe>`
+    : `<video controls autoplay><source src="${video}" type="video/mp4"></video>`;
+
+  principal.innerHTML = `
+    <div class="video-area">
+      ${reproductor}
+    </div>
+    <h3>${titulo}</h3>
+    <p>${descripcion}</p>
+  `;
+}
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
+/*                                   CALENDARIO DE ACTIVIDADES                                   */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+
+const meses = [
+  "Enero",
+  "Febrero",
+  "Marzo",
+  "Abril",
+  "Mayo",
+  "Junio",
+  "Julio",
+  "Agosto",
+  "Septiembre",
+  "Octubre",
+  "Noviembre",
+  "Diciembre",
+];
+
+let actividadesData = {}; // aquí se guardará el JSON
+
+// Cargar JSON
+async function cargarEventosCalendario() {
+  const res = await fetch("../JSON/calendario.json");
+  actividadesData = await res.json();
+}
+
+// Renderizar calendario con conteo
+const renderCalendar = () => {
+  const year = currentDate.getFullYear();
+  const month = currentDate.getMonth();
+
+  monthTitle.textContent = `${meses[month]} ${year}`;
+
+  const firstDay = new Date(year, month, 1).getDay();
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+
+  calendarGrid.innerHTML = "";
+
+  for (let i = 0; i < firstDay; i++) {
+    const empty = document.createElement("div");
+    empty.classList.add("calendar__day", "empty");
+    calendarGrid.appendChild(empty);
+  }
+
+  for (let d = 1; d <= daysInMonth; d++) {
+    const day = document.createElement("div");
+    day.classList.add("calendar__day");
+    day.textContent = d;
+
+    const fechaStr = `${year}-${String(month + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+
+    // Contador de actividades
+    if (actividadesData[fechaStr]) {
+      const contador = document.createElement("span");
+      contador.classList.add("contador");
+      contador.textContent = actividadesData[fechaStr].length;
+      day.appendChild(contador);
+    }
+
+    // Día actual
+    const hoy = new Date();
+    if (
+      d === hoy.getDate() &&
+      month === hoy.getMonth() &&
+      year === hoy.getFullYear()
+    ) {
+      day.classList.add("hoy", "selected"); // marcar como hoy y seleccionado
+      mostrarActividadesDelDia(fechaStr); // mostrar actividades automáticamente
+    }
+
+    // Evento de selección manual
+    day.addEventListener("click", () => {
+      document
+        .querySelectorAll(".calendar__day")
+        .forEach((el) => el.classList.remove("selected"));
+      day.classList.add("selected");
+      mostrarActividadesDelDia(fechaStr);
+    });
+
+    calendarGrid.appendChild(day);
+  }
+};
+
+// Botón mes anterior
+btnPrev.addEventListener("click", () => {
+  currentDate.setMonth(currentDate.getMonth() - 1);
+  renderCalendar();
+});
+
+// Botón mes siguiente
+btnNext.addEventListener("click", () => {
+  currentDate.setMonth(currentDate.getMonth() + 1);
+  renderCalendar();
+});
+
+// Mostrar actividades en el panel lateral
+function mostrarActividadesDelDia(fechaStr) {
+  const contenedor = document.querySelector(".actividades");
+  contenedor.innerHTML = "";
+
+  if (actividadesData[fechaStr]) {
+    actividadesData[fechaStr].forEach((act) => {
+      contenedor.innerHTML += `
+        <div class="card_activity_calendario">
+          <h5>${fechaStr} - ${act.hora}</h5>
+          <p><strong>${act.titulo}</strong></p>
+          <p>${act.descripcion}</p>
+        </div>
+      `;
+    });
+  } else {
+    contenedor.innerHTML += `
+      <div class="card_activity_calendario">
+        <h5>00-00-000 - 00:00:00</h5>
+        <p><strong>No hay actividades para este día.</strong></p>
+        <p>-</p>
+      </div>
+    `;
+  }
+}
+
+const navButtons = document.querySelectorAll(".btns_categories button");
+const hoy = new Date(); // fecha real
+
+navButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    navButtons.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+
+    let start = new Date(hoy);
+    let end = new Date(hoy);
+
+    switch (btn.textContent.trim()) {
+      case "Mes Actual":
+        // mover currentDate al mes actual
+        currentDate = new Date(hoy.getFullYear(), hoy.getMonth(), 1);
+        renderCalendar(); // dibuja el mes completo
+
+        // seleccionar automáticamente el día actual
+        const fechaHoyStr = `${hoy.getFullYear()}-${String(hoy.getMonth() + 1).padStart(2, "0")}-${String(hoy.getDate()).padStart(2, "0")}`;
+        mostrarActividadesDelDia(fechaHoyStr);
+
+        const hoyElemento = [
+          ...document.querySelectorAll(".calendar__day"),
+        ].find((el) => el.textContent == hoy.getDate());
+        if (hoyElemento) {
+          document
+            .querySelectorAll(".calendar__day")
+            .forEach((el) => el.classList.remove("selected"));
+          hoyElemento.classList.add("selected");
+        }
+        break;
+
+      case "Día Actual":
+        renderCalendarRango(hoy, hoy);
+        break;
+
+      case "Actuales 7 días":
+        const start7 = new Date(hoy);
+        start7.setDate(hoy.getDate() - 7);
+        renderCalendarRango(start7, hoy);
+        break;
+
+      case "Proximos 7 días":
+        const end7 = new Date(hoy);
+        end7.setDate(hoy.getDate() + 7);
+        renderCalendarRango(hoy, end7);
+        break;
+
+      case "Proximos 15 días":
+        const end15 = new Date(hoy);
+        end15.setDate(hoy.getDate() + 15);
+        renderCalendarRango(hoy, end15);
+        break;
+
+      case "Proximo mes":
+        currentDate = new Date(hoy.getFullYear(), hoy.getMonth() + 1, 1);
+        renderCalendar();
+
+        // seleccionar automáticamente el primer día del mes siguiente
+        const primerDiaStr = `${currentDate.getFullYear()}-${String(currentDate.getMonth() + 1).padStart(2, "0")}-01`;
+        mostrarActividadesDelDia(primerDiaStr);
+
+        const primerDiaElemento = document.querySelector(
+          ".calendar__day:not(.empty)",
+        );
+        if (primerDiaElemento) {
+          document
+            .querySelectorAll(".calendar__day")
+            .forEach((el) => el.classList.remove("selected"));
+          primerDiaElemento.classList.add("selected");
+        }
+        break;
+    }
+  });
+});
+
+// Nueva función que pinta solo los días dentro del rango
+function renderCalendarRango(start, end) {
+  calendarGrid.innerHTML = "";
+
+  let fechaIter = new Date(start);
+  while (fechaIter <= end) {
+    const day = document.createElement("div");
+    day.classList.add("calendar__day");
+    day.textContent = fechaIter.getDate();
+
+    const fechaStr = `${fechaIter.getFullYear()}-${String(fechaIter.getMonth() + 1).padStart(2, "0")}-${String(fechaIter.getDate()).padStart(2, "0")}`;
+
+    // contador de actividades
+    if (actividadesData[fechaStr]) {
+      const contador = document.createElement("span");
+      contador.classList.add("contador");
+      contador.textContent = actividadesData[fechaStr].length;
+      day.appendChild(contador);
+    }
+
+    // marcar hoy
+    if (
+      fechaIter.getDate() === hoy.getDate() &&
+      fechaIter.getMonth() === hoy.getMonth() &&
+      fechaIter.getFullYear() === hoy.getFullYear()
+    ) {
+      day.classList.add("hoy", "selected");
+      mostrarActividadesDelDia(fechaStr);
+    }
+
+    day.addEventListener("click", () => {
+      document
+        .querySelectorAll(".calendar__day")
+        .forEach((el) => el.classList.remove("selected"));
+      day.classList.add("selected");
+      mostrarActividadesDelDia(fechaStr);
+    });
+
+    calendarGrid.appendChild(day);
+
+    // avanzar un día
+    fechaIter.setDate(fechaIter.getDate() + 1);
+  }
+}
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
+/*                                    VENTANAS DE INFORMACION                                    */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+
+const abrirOverlay = (html) => {
+  overlayContent.innerHTML = html;
+  overlay.classList.add("active");
+};
+
+const cerrarOverlay = () => {
+  overlay.classList.remove("active");
+
+  // Limpia el contenido después de la animación
+  setTimeout(() => {
+    overlayContent.innerHTML = "";
+  }, 400);
+};
+
+overlayClose.addEventListener("click", cerrarOverlay);
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
+/*                                       EVENTOS LISTENERS                                       */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+
+// Evento clic para que muestre la infomación del recurso seleccionado...
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".overlay_categorias button")) return;
+
+  const btn = e.target;
+
+  document
+    .querySelectorAll(".overlay_categorias button")
+    .forEach((b) => b.classList.remove("active"));
+
+  btn.classList.add("active");
+
+  const categoria = btn.dataset.cat;
+
+  cargarRecursosOverlay(categoria);
+});
+
+// Evento clic para mostrar la ventana de todos los recursos...
+document
+  .getElementById("btnVerTodo_recursos")
+  .addEventListener("click", abrirOverlayRecursos);
+
+// Evento clic para los botones de la navbar de la ventana de recursos...
+document
+  .getElementById("categorias_recursos")
+  .addEventListener("click", (e) => {
+    if (e.target.tagName !== "BUTTON") return;
+
+    // Quitar active de todos
+    document
+      .querySelectorAll(".btns_categories button")
+      .forEach((btn) => btn.classList.remove("active"));
+
+    // Activar el botón clickeado
+    e.target.classList.add("active");
+
+    // Obtener categoría
+    const categoria = e.target.dataset.cat;
+    // Filtrar
+    filtrarPorCategoria(categoria);
+  });
+
+// Evento scroll para mostrar todos los recursos...
+document.addEventListener(
+  "scroll",
+  () => {
+    const lista = document.getElementById("listaMiniaturas");
+    if (!lista) return;
+
+    if (lista.scrollTop + lista.clientHeight >= lista.scrollHeight - 10) {
+      if (indiceMiniaturas < recursosFiltrados.length) {
+        cargarMasMiniaturas();
+      }
+    }
+  },
+  true,
+);
+
+// Evento clic para mostrar la ventana de todos las actividades...
+document
+  .getElementById("btnVerTodo_actividades")
+  .addEventListener("click", abrirOverlayActividades);
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
+/*                                     BUSCADOR EN VENTANAS                                      */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+document.addEventListener("input", (e) => {
+  const texto = e.target.value?.toLowerCase();
+
+  switch (e.target.id) {
+    case "buscadorRecursos": {
+      const filtrados = recursosFiltrados.filter(
+        (r) =>
+          r.titulo.toLowerCase().includes(texto) ||
+          r.descripcion_corta.toLowerCase().includes(texto),
+      );
+
+      const lista = document.getElementById("listaMiniaturas");
+      lista.innerHTML = filtrados
+        .map(
+          (r) => `
+          <div class="miniatura_recurso" onclick="mostrarDetalleRecurso(${r.id})">
+            <div class="thumb" style="background-image:url('${r.imagen}')"></div>
+            <h4>${r.titulo}</h4>
+          </div>
+        `,
+        )
+        .join("");
+
+      if (filtrados.length > 0) {
+        mostrarDetalleRecurso(filtrados[0].id);
+      }
+      break;
+    }
+
+    case "buscadorActividades": {
+      const actividades = document.querySelectorAll(
+        ".overlay_actividades_lista .card_activity",
+      );
+
+      actividades.forEach((card) => {
+        const titulo = card.dataset.titulo;
+        card.style.display = titulo.includes(texto) ? "flex" : "none";
+      });
+      break;
+    }
+  }
+});
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
+/*                                        INICIALIZACIÓN                                         */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+mostrarUltimos4(); /* Mostrar los ultimos 4 recursos */
+filtrarPorCategoria("otros"); /* Filtramos los recursos en categoria OTROS */
+cargarVideosActividades(); /* Cargamos las actividades */
+renderCalendar(); /* Cargamos el calendario */
+
+// Calendario.
+(async () => {
+  await cargarEventosCalendario();
+  // por defecto: mes actual
+  currentDate = new Date(hoy.getFullYear(), hoy.getMonth(), 1);
+  renderCalendar();
+
+  // seleccionar y mostrar actividades del día actual
+  const fechaHoyStr = `${hoy.getFullYear()}-${String(hoy.getMonth() + 1).padStart(2, "0")}-${String(hoy.getDate()).padStart(2, "0")}`;
+  mostrarActividadesDelDia(fechaHoyStr);
+
+  const hoyElemento = [...document.querySelectorAll(".calendar__day")].find(
+    (el) => el.textContent == hoy.getDate(),
+  );
+  if (hoyElemento) hoyElemento.classList.add("selected");
+})();

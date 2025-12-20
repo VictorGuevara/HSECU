@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>HSECU</title>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+		/>
+		<link rel="stylesheet" href="CSS/colores.css" />
+		<link rel="stylesheet" href="CSS/estilos.css" />
+	</head>
+	<body>
+		<header class="navbar">
+			<div class="navbar__logo">LOGO</div>
+			<nav class="navbar__menu">
+				<ul>
+					<li><a href="#inicio">INICIO</a></li>
+					<li><a href="#recursos">RECURSOS</a></li>
+					<li><a href="#actividades">ULTIMAS ACTIVIDADES</a></li>
+					<li><a href="#calendario">CALENDARIO</a></li>
+					<li><a href="#noticias">NOTICIAS</a></li>
+					<li><a href="#contacto">CONTACTO</a></li>
+				</ul>
+			</nav>
+			<div class="navbar__actions">
+				<button class="navbar__search">
+					<i class="fas fa-search"></i> Buscar
+				</button>
+
+				<!--button class="navbar__studio">Studio</button-->
+			</div>
+		</header>
+
+		<!-- SECCION DE INICIO -->
+		<section class="hero" id="inicio">
+			<div class="hero__content">
+				<h1>Hermandad Del Santo Entierro De Cristo, Usulután</h1>
+				<p>
+					Celebra cincuenta años de fe, servicio y tradición. Medio
+					siglo acompañando el misterio de la Pasión del Señor,
+					custodiando con devoción la imagen del Cristo Yacente y
+					guiando a generaciones de familias en un camino de oración,
+					silencio y entrega.
+				</p>
+				<button
+					class="hero__cta"
+					onclick="abrirOverlay('<h1>Título</h1><p>Contenido dinámico aquí</p>')"
+				>
+					Conoce más de nuestra historia
+					<i class="fa-solid fa-arrow-right"></i>
+				</button>
+			</div>
+
+			<div class="hero__grid">
+				<div class="hero__image hero__image--large"></div>
+				<div class="hero__image hero__image--large_2"></div>
+				<div class="hero__image hero__image--small"></div>
+			</div>
+		</section>
+
+		<!-- SECCION DE RECURSOS -->
+		<section class="section" id="recursos">
+			<div class="section__header">
+				<h2>Recursos</h2>
+				<button class="btn_verMas" id="btnVerTodo_recursos">
+					Ver todo
+					<i class="fa-solid fa-arrow-right"></i>
+				</button>
+			</div>
+
+			<nav class="btns_categories" id="categorias_recursos">
+				<button data-cat="andas">Andas</button>
+				<button data-cat="vestidos">Vestidos</button>
+				<button data-cat="estandartes">Estandartes</button>
+				<button data-cat="velas">Velas</button>
+				<button data-cat="otros" class="active">Otros</button>
+			</nav>
+
+			<div class="resources__grid" id="recursos_grid">
+				<!-- Aquí se cargan desde JS -->
+			</div>
+		</section>
+
+		<!-- SECCION DE ACTIVIDADES -->
+		<section class="section" id="actividades">
+			<div class="section__header">
+				<h2>Ultimas Actividades</h2>
+				<button class="btn_verMas" id="btnVerTodo_actividades">
+					Ver todo
+					<i class="fa-solid fa-arrow-right"></i>
+				</button>
+			</div>
+
+			<div class="video-layout" id="videoLayout">
+				<!-- Video principal -->
+				<div class="video-main">
+					<div class="video-area">
+						<div class="video-thumbnail">
+							<div class="play-button">
+								<i class="fa-solid fa-play"></i>
+							</div>
+						</div>
+					</div>
+
+					<h3 class="video-title">Título del video principal</h3>
+					<p class="video-desc">
+						Descripción breve del contenido del video.
+					</p>
+				</div>
+
+				<!-- Lista de videos -->
+				<div class="video-list">
+					<div class="video-item">
+						<div class="video-thumb"></div>
+						<div class="video-info">
+							<h4>Título del video 1</h4>
+							<p>Comentario breve o descripción del contenido.</p>
+						</div>
+					</div>
+
+					<div class="video-item">
+						<div class="video-thumb"></div>
+						<div class="video-info">
+							<h4>Título del video 1</h4>
+							<p>Comentario breve o descripción del contenido.</p>
+						</div>
+					</div>
+
+					<div class="video-item">
+						<div class="video-thumb"></div>
+						<div class="video-info">
+							<h4>Título del video 1</h4>
+							<p>Comentario breve o descripción del contenido.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- SECCION DE CALENDARIO -->
+		<section class="section" id="calendario">
+			<div class="section__header">
+				<h2>Calendario de actividades</h2>
+				<button class="btn_verMas">
+					Descargar
+					<i class="fa-solid fa-download"></i>
+				</button>
+			</div>
+
+			<nav class="btns_categories">
+				<button class="active">Mes Actual</button>
+				<button>Día Actual</button>
+				<button>Actuales <span>7</span> días</button>
+				<button>Proximos <span>7</span> días</button>
+				<button>Proximos <span>15</span> días</button>
+				<button>Proximo mes</button>
+			</nav>
+
+			<div class="calendar__container">
+				<div class="calendar__picker">
+					<div class="calendar__actions">
+						<button class="mes_anterior">
+							<i class="fa-solid fa-arrow-left"></i>
+						</button>
+						<h3>Diciembre 2025</h3>
+						<button class="mes_siguiente">
+							<i class="fa-solid fa-arrow-right"></i>
+						</button>
+					</div>
+					<div class="calendar_day_grid">
+						<h5>Dom.</h5>
+						<h5>Lun.</h5>
+						<h5>Mar.</h5>
+						<h5>Mie.</h5>
+						<h5>Jue.</h5>
+						<h5>Vie.</h5>
+						<h5>Sab.</h5>
+					</div>
+					<div class="calendar__grid" id="calendar__grid">
+						<!-- Aqui se generan los días desde JS -->
+					</div>
+				</div>
+
+				<div class="calendar__progress">
+					<h2>Actividades</h2>
+					<div class="actividades">
+						<div class="card_activity_calendario">
+							<h5>fecha - hora</h5>
+							<p>
+								Lorem ipsum dolor sit amet consectetur
+								adipisicing elit. Unde tempore quod dolorem
+								ipsam iste vel exercitationem doloremque
+								doloribus tenetur ullam.
+							</p>
+						</div>
+						<div class="card_activity_calendario">
+							<h5>fecha - hora</h5>
+							<p>
+								Lorem ipsum dolor sit amet consectetur
+								adipisicing elit. Unde tempore quod dolorem
+								ipsam iste vel exercitationem doloremque
+								doloribus tenetur ullam.
+							</p>
+						</div>
+						<div class="card_activity_calendario">
+							<h5>fecha - hora</h5>
+							<p>
+								Lorem ipsum dolor sit amet consectetur
+								adipisicing elit. Unde tempore quod dolorem
+								ipsam iste vel exercitationem doloremque
+								doloribus tenetur ullam.
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- SECCION DE NOTICIAS Y COMENTARIOS -->
+		<section class="section" id="noticias">
+			<div class="section__header">
+				<h2>Noticias</h2>
+			</div>
+
+			<div class="comment__layout">
+				<div class="comment__text">
+					<h3>María Angélica</h3>
+					<p class="comment__location">Manila, Filipinas</p>
+					<p class="comment__stars">★★★★★</p>
+					<h4>Un viaje inolvidable por Turquía</h4>
+					<p>
+						Gracias a Global Trekker, mi viaje fue mágico. Su guía
+						experta y consejos me llevaron a rincones que nunca
+						habría descubierto sola. El itinerario fue perfecto para
+						explorar Estambul y Capadocia sin complicaciones. ¡Ya
+						espero mi próxima aventura!
+					</p>
+				</div>
+
+				<div class="comment__media">
+					<div class="comment__image">Imagen del viaje</div>
+				</div>
+
+				<div class="comment__media">
+					<div class="comment__video">
+						<div class="video_container">
+							Video: Atardecer en el Bósforo
+						</div>
+					</div>
+					<p>
+						Lorem ipsum, dolor sit amet consectetur adipisicing
+						elit. Repellat vero quis aliquid, doloremque repudiandae
+						modi. Laudantium ex molestiae excepturi aperiam!
+					</p>
+					<button class="btn_verMas">
+						Ver todo
+						<i class="fa-solid fa-arrow-right"></i>
+					</button>
+				</div>
+			</div>
+		</section>
+
+		<!-- CONTACTO -->
+		<section class="section" id="contacto">
+			<div class="section__header">
+				<h2>Contactanos</h2>
+			</div>
+			<div class="contact__grid">
+				<!-- Columna izquierda -->
+				<div class="contact__info">
+					<h1>Comparte tus intenciones o peticiones</h1>
+					<h2>
+						¿Querés dejar una intención, agradecer un favor recibido
+						o pedir oración? Podés escribirnos y con gusto la
+						presentaremos en comunidad.
+					</h2>
+
+					<div class="contact__details">
+						<div>
+							<h4>E-mail</h4>
+							<p>contacto@hermandadhsecu.org</p>
+						</div>
+						<div>
+							<h4>Teléfono</h4>
+							<p>+503 6989 3415</p>
+						</div>
+					</div>
+				</div>
+
+				<!-- Columna derecha (formulario) -->
+				<form class="contact__form">
+					<div class="contact__field">
+						<label for="nombre">Nombre</label>
+						<input
+							type="text"
+							id="nombre"
+							name="nombre"
+							placeholder="Juan Pérez"
+						/>
+					</div>
+
+					<div class="contact__field">
+						<label for="email">Correo electrónico</label>
+						<input
+							type="email"
+							id="email"
+							name="email"
+							placeholder="juanperez@email.com"
+						/>
+					</div>
+
+					<div class="contact__field">
+						<label for="motivo">Motivo</label>
+						<select id="motivo" name="motivo">
+							<option value="">Selecciona...</option>
+							<option value="intencion">
+								Intención de oración
+							</option>
+							<option value="agradecimiento">
+								Acción de gracias
+							</option>
+							<option value="informacion">
+								Información sobre la hermandad
+							</option>
+							<option value="otro">Otro</option>
+						</select>
+					</div>
+
+					<div class="contact__field">
+						<label for="mensaje">Mensaje</label>
+						<textarea
+							id="mensaje"
+							name="mensaje"
+							rows="4"
+							placeholder="Escribe tu mensaje..."
+						></textarea>
+					</div>
+
+					<button type="submit" class="contact__button">
+						Enviar mensaje
+						<i class="fa-solid fa-arrow-right"></i>
+					</button>
+				</form>
+			</div>
+		</section>
+
+		<!-- PIE DE PAGINA -->
+		<footer class="site-footer">
+			<div class="footer__top">
+				<div class="footer__column">
+					<div class="footer__logo">
+						<img
+							src="IMG/logo_50_aniversario.jpg"
+							alt="Logo de la Hermandad"
+						/>
+					</div>
+					<div class="footer__social">
+						<i class="fab fa-facebook-f"></i>
+						<i class="fab fa-youtube"></i>
+						<i class="fab fa-instagram"></i>
+					</div>
+				</div>
+
+				<div class="footer__column">
+					<h4>Sobre nosotros</h4>
+					<ul>
+						<li><a href="#">¿Quiénes somos?</a></li>
+						<li><a href="#">Contacto</a></li>
+						<li><a href="#">Términos y condiciones</a></li>
+						<li><a href="#">Política de privacidad</a></li>
+					</ul>
+				</div>
+
+				<div class="footer__column">
+					<h4>Intereses</h4>
+					<ul>
+						<li><a href="#">Visitas</a></li>
+						<li><a href="#">Altares</a></li>
+						<li><a href="#">Proseciones</a></li>
+						<li><a href="#">Nuestra parroquia</a></li>
+					</ul>
+				</div>
+
+				<div class="footer__column">
+					<h4>Historia</h4>
+					<ul>
+						<li><a href="#">Reliquias</a></li>
+						<li><a href="#">Adquisiciones</a></li>
+						<li><a href="#">Restauraciones</a></li>
+						<li><a href="#">Uniformes</a></li>
+					</ul>
+				</div>
+
+				<div class="footer__column">
+					<h4>Miembros</h4>
+					<ul>
+						<li><a href="#">Fundadores</a></li>
+						<li><a href="#">Miembros De Persevecia</a></li>
+						<li><a href="#">Reconocimientos</a></li>
+						<li><a href="#">Miembros Fallecidos</a></li>
+					</ul>
+				</div>
+			</div>
+
+			<div class="footer__bottom">
+				<p>
+					© 2025 Hermandad Del Santo Entierro De Cristo, Usulután.
+					Todos los derechos reservados.
+					<a href="#">Privacidad y términos</a>
+				</p>
+			</div>
+		</footer>
+
+		<!-- VENTANAS DE INFORMACION -->
+		<div class="overlay" id="overlay">
+			<div class="overlay__content" id="overlayContent">
+				<!-- Aquí se cargará la información dinámica -->
+			</div>
+			<button class="overlay__close" id="overlayClose">Cerrar ✕</button>
+		</div>
+
+		<script type="text/javascript" src="JS/principal.js"></script>
+	</body>
+</html>
