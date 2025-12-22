@@ -12,6 +12,8 @@
 		<link rel="stylesheet" href="CSS/estilos.css" />
 	</head>
 	<body>
+		<!-- Aquí se carga la vista de como queda el pdf -->
+		<div id="contenedor_pdf">hola</div>
 		<header class="navbar">
 			<div class="navbar__logo">LOGO</div>
 			<nav class="navbar__menu">
@@ -143,10 +145,11 @@
 		<section class="section" id="calendario">
 			<div class="section__header">
 				<h2>Calendario de actividades</h2>
-				<button class="btn_verMas" id="btnDescargarPDF">
-					Descargar
-					<i class="fa-solid fa-download"></i>
-				</button>
+				<input
+					type="text"
+					class="buscar_calendario"
+					placeholder=" Buscar"
+				/>
 			</div>
 
 			<nav class="btns_categories">
@@ -156,6 +159,10 @@
 				<button>Proximos <span>7</span> días</button>
 				<button>Proximos <span>15</span> días</button>
 				<button>Proximo mes</button>
+				<button id="btnDescargarPDF">
+					Descargar en PDF
+					<i class="fa-solid fa-download"></i>
+				</button>
 			</nav>
 
 			<div class="calendar__container">
@@ -190,7 +197,6 @@
 					</div>
 				</div>
 			</div>
-			<div id="contenedor_pdf"></div>
 		</section>
 
 		<!-- SECCION DE NOTICIAS Y COMENTARIOS -->
@@ -327,7 +333,7 @@
 				<div class="footer__column">
 					<div class="footer__logo">
 						<img
-							src="IMG/logo_50_aniversario.jpg"
+							src="IMG/logo_50_aniversario_blanco.png"
 							alt="Logo de la Hermandad"
 						/>
 					</div>

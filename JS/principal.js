@@ -20,6 +20,26 @@ const btnNext = document.querySelector(".mes_siguiente");
 // Fecha inicial
 let currentDate = new Date(2025, 11); // Diciembre 2025 (mes 11)
 
+const meses = [
+  "Enero",
+  "Febrero",
+  "Marzo",
+  "Abril",
+  "Mayo",
+  "Junio",
+  "Julio",
+  "Agosto",
+  "Septiembre",
+  "Octubre",
+  "Noviembre",
+  "Diciembre",
+];
+
+let actividadesData = {}; // aquí se guardará el JSON
+
+const navButtons = document.querySelectorAll(".btns_categories button");
+const hoy = new Date(); // fecha real
+
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
 /*                                     RECURSOS O INVENTARIO                                     */
@@ -193,6 +213,7 @@ async function cargarVideosActividades() {
   // Últimos 4 videos
   const ultimos4 = actividades.slice(1, Math.min(4, actividades.length));
 
+  // Contenedor del video.
   const contenedor = document.getElementById("videoLayout");
 
   contenedor.innerHTML = `
@@ -227,7 +248,7 @@ async function cargarVideosActividades() {
 }
 
 // Función que reproduce el video seleccionado...
-function reproducirVideo(url, targetId) {
+const reproducirVideo = (url, targetId) => {
   const area = document.getElementById(targetId);
   if (!area) return;
 
@@ -242,13 +263,13 @@ function reproducirVideo(url, targetId) {
       ${reproductor}
     </div>
   `;
-}
+};
 
 // Función que lee el json de las actividades....
-async function cargarActividades() {
+const cargarActividades = async () => {
   const res = await fetch("../JSON/actividades.json");
   return await res.json();
-}
+};
 
 // Función que abre la ventana con las actividades y crea la vista...
 const abrirOverlayActividades = async () => {
@@ -302,7 +323,7 @@ const abrirOverlayActividades = async () => {
 };
 
 // Función que muestra y reproduce el video de la actividad...
-function mostrarActividad(video, imagen, titulo, descripcion) {
+const mostrarActividad = (video, imagen, titulo, descripcion) => {
   const principal = document.getElementById("overlayVideoPrincipal");
 
   const esEmbed = video.includes("youtube") || video.includes("vimeo");
@@ -318,7 +339,7 @@ function mostrarActividad(video, imagen, titulo, descripcion) {
     <h3>${titulo}</h3>
     <p>${descripcion}</p>
   `;
-}
+};
 
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
@@ -326,28 +347,11 @@ function mostrarActividad(video, imagen, titulo, descripcion) {
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
 
-const meses = [
-  "Enero",
-  "Febrero",
-  "Marzo",
-  "Abril",
-  "Mayo",
-  "Junio",
-  "Julio",
-  "Agosto",
-  "Septiembre",
-  "Octubre",
-  "Noviembre",
-  "Diciembre",
-];
-
-let actividadesData = {}; // aquí se guardará el JSON
-
 // Cargar JSON
-async function cargarEventosCalendario() {
+const cargarEventosCalendario = async () => {
   const res = await fetch("../JSON/calendario.json");
   actividadesData = await res.json();
-}
+};
 
 // Renderizar calendario con conteo
 const renderCalendar = () => {
@@ -373,6 +377,7 @@ const renderCalendar = () => {
     day.textContent = d;
 
     const fechaStr = `${year}-${String(month + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+    day.dataset.date = fechaStr; // ✅ ahora cada día tiene su fecha exacta
 
     // Contador de actividades
     if (actividadesData[fechaStr]) {
@@ -419,7 +424,7 @@ btnNext.addEventListener("click", () => {
 });
 
 // Mostrar actividades en el panel lateral
-function mostrarActividadesDelDia(fechaStr) {
+const mostrarActividadesDelDia = (fechaStr) => {
   const contenedor = document.querySelector(".actividades");
   contenedor.innerHTML = "";
 
@@ -442,10 +447,7 @@ function mostrarActividadesDelDia(fechaStr) {
       </div>
     `;
   }
-}
-
-const navButtons = document.querySelectorAll(".btns_categories button");
-const hoy = new Date(); // fecha real
+};
 
 navButtons.forEach((btn) => {
   btn.addEventListener("click", () => {
@@ -521,7 +523,7 @@ navButtons.forEach((btn) => {
 });
 
 // Nueva función que pinta solo los días dentro del rango
-function renderCalendarRango(start, end) {
+const renderCalendarRango = (start, end) => {
   calendarGrid.innerHTML = "";
 
   let fechaIter = new Date(start);
@@ -531,6 +533,7 @@ function renderCalendarRango(start, end) {
     day.textContent = fechaIter.getDate();
 
     const fechaStr = `${fechaIter.getFullYear()}-${String(fechaIter.getMonth() + 1).padStart(2, "0")}-${String(fechaIter.getDate()).padStart(2, "0")}`;
+    day.dataset.date = fechaStr; // ✅ asignar la fecha al atributo
 
     // contador de actividades
     if (actividadesData[fechaStr]) {
@@ -563,7 +566,82 @@ function renderCalendarRango(start, end) {
     // avanzar un día
     fechaIter.setDate(fechaIter.getDate() + 1);
   }
-}
+};
+
+// Función que lista las actividades por hacer al buscar...
+const buscarActividades = (texto) => {
+  const contenedor = document.querySelector(".actividades");
+  contenedor.innerHTML = "";
+
+  if (!texto) {
+    contenedor.innerHTML = "<p>Escribe para buscar actividades...</p>";
+    return;
+  }
+
+  let resultados = [];
+
+  Object.keys(actividadesData).forEach((fechaStr) => {
+    const actividades = actividadesData[fechaStr];
+
+    if (Array.isArray(actividades)) {
+      actividades.forEach((act) => {
+        if (
+          act.titulo.toLowerCase().includes(texto) ||
+          act.descripcion.toLowerCase().includes(texto)
+        ) {
+          resultados.push({ fechaStr, act });
+        }
+      });
+    }
+  });
+
+  if (resultados.length === 0) {
+    contenedor.innerHTML = "<p>No se encontraron actividades.</p>";
+  } else {
+    resultados.forEach((res) => {
+      contenedor.innerHTML += `
+        <div class="card_activity_calendario buscado" 
+             onclick="seleccionarTarea('${res.fechaStr}')">
+          <h5>${res.fechaStr} - ${res.act.hora}</h5>
+          <p><strong>${res.act.titulo}</strong></p>
+          <p>${res.act.descripcion}</p>
+        </div>
+      `;
+    });
+  }
+};
+
+// Función que me genera el calendario con el mes y fecha de la tarea que seleccioné...
+const seleccionarDiaPorFecha = (fechaStr) => {
+  const diaElemento = document.querySelector(
+    `.calendar__day[data-date="${fechaStr}"]`,
+  );
+  if (!diaElemento) return false;
+
+  document
+    .querySelectorAll(".calendar__day")
+    .forEach((el) => el.classList.remove("selected"));
+  diaElemento.classList.add("selected");
+
+  // opcional: hacer scroll hasta el día
+  diaElemento.scrollIntoView({ behavior: "smooth", block: "center" });
+
+  return true;
+};
+
+const seleccionarTarea = (fechaStr) => {
+  const fecha = new Date(fechaStr);
+
+  // Renderizar el mes completo
+  currentDate = new Date(fecha.getFullYear(), fecha.getMonth(), 1);
+  renderCalendar();
+
+  // Seleccionar el día exacto
+  seleccionarDiaPorFecha(fechaStr);
+
+  // Mostrar actividades del día
+  mostrarActividadesDelDia(fechaStr);
+};
 
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
@@ -571,11 +649,13 @@ function renderCalendarRango(start, end) {
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
 
+// Función que abre la ventana...
 const abrirOverlay = (html) => {
   overlayContent.innerHTML = html;
   overlay.classList.add("active");
 };
 
+// Función que cierra la ventana...
 const cerrarOverlay = () => {
   overlay.classList.remove("active");
 
@@ -585,13 +665,14 @@ const cerrarOverlay = () => {
   }, 400);
 };
 
-overlayClose.addEventListener("click", cerrarOverlay);
-
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
 /*                                       EVENTOS LISTENERS                                       */
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
+
+// Evento clic para el boton de cerrar la ventana.
+overlayClose.addEventListener("click", cerrarOverlay);
 
 // Evento clic para que muestre la infomación del recurso seleccionado...
 document.addEventListener("click", (e) => {
@@ -656,6 +737,13 @@ document
   .getElementById("btnVerTodo_actividades")
   .addEventListener("click", abrirOverlayActividades);
 
+const inputBuscar = document.querySelector(".buscar_calendario");
+
+inputBuscar.addEventListener("input", (e) => {
+  const texto = e.target.value.toLowerCase();
+  buscarActividades(texto);
+});
+
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
 /*                                     BUSCADOR EN VENTANAS                                      */
@@ -717,16 +805,287 @@ renderCalendar(); /* Cargamos el calendario */
 // Calendario.
 (async () => {
   await cargarEventosCalendario();
-  // por defecto: mes actual
+
   currentDate = new Date(hoy.getFullYear(), hoy.getMonth(), 1);
   renderCalendar();
 
-  // seleccionar y mostrar actividades del día actual
   const fechaHoyStr = `${hoy.getFullYear()}-${String(hoy.getMonth() + 1).padStart(2, "0")}-${String(hoy.getDate()).padStart(2, "0")}`;
   mostrarActividadesDelDia(fechaHoyStr);
 
-  const hoyElemento = [...document.querySelectorAll(".calendar__day")].find(
-    (el) => el.textContent == hoy.getDate(),
-  );
-  if (hoyElemento) hoyElemento.classList.add("selected");
+  seleccionarDiaPorFecha(fechaHoyStr);
 })();
+
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+//==========================================================================================================================================================================
+
+// PDF
+
+/* ------------------ UTILIDADES ------------------ */
+
+function formatearFecha(fechaISO) {
+  const [año, mes, dia] = fechaISO.split("-");
+  return `${dia}-${mes}-${año}`;
+}
+
+function obtenerNombreMes(mes) {
+  const nombres = [
+    "Enero",
+    "Febrero",
+    "Marzo",
+    "Abril",
+    "Mayo",
+    "Junio",
+    "Julio",
+    "Agosto",
+    "Septiembre",
+    "Octubre",
+    "Noviembre",
+    "Diciembre",
+  ];
+  return nombres[parseInt(mes) - 1];
+}
+
+function obtenerNumeroMes(nombreMes) {
+  const nombres = {
+    Enero: 1,
+    Febrero: 2,
+    Marzo: 3,
+    Abril: 4,
+    Mayo: 5,
+    Junio: 6,
+    Julio: 7,
+    Agosto: 8,
+    Septiembre: 9,
+    Octubre: 10,
+    Noviembre: 11,
+    Diciembre: 12,
+  };
+  return nombres[nombreMes];
+}
+
+function obtenerNombreDia(fecha) {
+  const dias = [
+    "Domingo",
+    "Lunes",
+    "Martes",
+    "Miércoles",
+    "Jueves",
+    "Viernes",
+    "Sábado",
+  ];
+  return dias[new Date(fecha).getDay()];
+}
+
+function obtenerDiasDelMes(año, mesNumero) {
+  const dias = [];
+  const total = new Date(año, mesNumero, 0).getDate();
+  for (let d = 1; d <= total; d++) {
+    dias.push(
+      `${año}-${String(mesNumero).padStart(2, "0")}-${String(d).padStart(2, "0")}`,
+    );
+  }
+  return dias;
+}
+
+function agruparPorMes(json) {
+  const meses = {};
+  Object.keys(json).forEach((key) => {
+    if (key === "info_meses") return;
+    const [año, mes] = key.split("-");
+    const nombreMes = obtenerNombreMes(mes);
+    if (!meses[nombreMes]) meses[nombreMes] = {};
+    meses[nombreMes][key] = json[key];
+  });
+  return meses;
+}
+
+/* ------------------ GENERADORES ------------------ */
+
+function generarPortada() {
+  const pagina = document.createElement("section");
+  pagina.classList.add("pagina");
+
+  pagina.innerHTML = `
+                <div class="portada">
+                    <div class="logo">
+                        <img src="IMG/logo_50_aniversario.png" />
+                    </div>
+                    <h2 class="titulo_portada">
+                        Programación de actividades para el año 2026 <br> Hermandad Del Santo Entierro De Cristo, Usulután
+                    </h2>
+                </div>
+            `;
+
+  return pagina;
+}
+
+function generarFilaDia(fecha, nombreDia, actividades) {
+  if (actividades.length === 0) {
+    actividades = [{ titulo: "-", hora: "", descripcion: "-" }];
+  }
+
+  let actividadesHTML = actividades
+    .map(
+      (act) => `
+                <div class="desglose_actividades_fecha">
+                    <h5>${act.titulo} ${act.hora ? `(${act.hora})` : ""}</h5>
+                    <p class="detalle_actividad">${act.descripcion}</p>
+                </div>
+            `,
+    )
+    .join("");
+
+  return `
+                <div class="dias_mes_actividades">
+                    <div class="fecha_nombre_dia">
+                        <h5>${formatearFecha(fecha)} - ${nombreDia}</h5>
+                    </div>
+                    ${actividadesHTML}
+                </div>
+            `;
+}
+
+function crearPaginaMes(nombreMes, año, incluirTitulo = true) {
+  const pagina = document.createElement("section");
+  pagina.classList.add("pagina");
+
+  let html = "";
+
+  if (incluirTitulo) {
+    html += `
+                    <div class="nombre_mes">
+                        <h1>${nombreMes} - ${año}</h1>
+                        <p>Programación de actividades para el mes de ${nombreMes}</p>
+                    </div>
+                `;
+  }
+
+  html += `<div class="filas"></div>`;
+  pagina.innerHTML = html;
+
+  return pagina;
+}
+
+/* ------------------ ALGORITMO INTELIGENTE POR ALTURA ------------------ */
+
+function generarPaginasPorAltura(nombreMes, año, datosMes) {
+  const contenedor = document.getElementById("contenedor_pdf");
+  const mesNumero = obtenerNumeroMes(nombreMes);
+  const dias = obtenerDiasDelMes(año, mesNumero);
+
+  // Primera página con título
+  let pagina = crearPaginaMes(nombreMes, año, true);
+  let filasContainer = pagina.querySelector(".filas");
+  contenedor.appendChild(pagina);
+
+  // Medir altura del título
+  const titulo = pagina.querySelector(".nombre_mes");
+  const alturaTitulo = titulo ? titulo.offsetHeight : 0;
+
+  // Altura útil para filas
+  const ALTURA_MAX_FILAS = 1056 - alturaTitulo - 120;
+
+  dias.forEach((fecha) => {
+    const actividades = datosMes[fecha] || [];
+    const nombreDia = obtenerNombreDia(fecha);
+
+    const filaHTML = generarFilaDia(fecha, nombreDia, actividades);
+    const temp = document.createElement("div");
+    temp.innerHTML = filaHTML;
+    const filaNodo = temp.firstElementChild;
+
+    filasContainer.appendChild(filaNodo);
+
+    const alturaFilas = filasContainer.offsetHeight;
+
+    if (alturaFilas > ALTURA_MAX_FILAS) {
+      filasContainer.removeChild(filaNodo);
+
+      const nuevaPagina = crearPaginaMes(nombreMes, año, false);
+      nuevaPagina.style.pageBreakBefore = "always";
+
+      contenedor.appendChild(nuevaPagina);
+
+      filasContainer = nuevaPagina.querySelector(".filas");
+      filasContainer.appendChild(filaNodo);
+
+      pagina = nuevaPagina;
+    }
+  });
+}
+
+/* ------------------ CONTROLADOR PRINCIPAL ------------------ */
+
+function generarPDFCompleto(json) {
+  const contenedor = document.getElementById("contenedor_pdf");
+
+  // ✅ Limpiar antes de generar
+  contenedor.innerHTML = "";
+
+  contenedor.appendChild(generarPortada());
+
+  const meses = agruparPorMes(json);
+
+  Object.keys(meses).forEach((nombreMes) => {
+    generarPaginasPorAltura(nombreMes, 2026, meses[nombreMes]);
+  });
+}
+
+async function cargarJSON() {
+  const response = await fetch("../JSON/calendario.json");
+  const json = await response.json();
+  generarPDFCompleto(json);
+}
+
+document
+  .getElementById("btnDescargarPDF")
+  .addEventListener("click", async () => {
+    const response = await fetch("../JSON/calendario.json");
+    const json = await response.json();
+
+    generarPDFCompleto(json);
+
+    // esperar a que las imágenes carguen
+    const imgs = document.querySelectorAll("#contenedor_pdf img");
+    await Promise.all(
+      Array.from(imgs).map((img) => {
+        return new Promise((resolve) => {
+          if (img.complete) resolve();
+          else img.onload = resolve;
+        });
+      }),
+    );
+
+    window.print();
+  });
