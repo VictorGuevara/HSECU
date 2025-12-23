@@ -13,7 +13,9 @@
 	</head>
 	<body>
 		<!-- Aquí se carga la vista de como queda el pdf -->
-		<div id="contenedor_pdf">hola</div>
+		<div id="contenedor_pdf"></div>
+
+		<!-- NAVBAR -->
 		<header class="navbar">
 			<div class="navbar__logo">LOGO</div>
 			<nav class="navbar__menu">
@@ -96,48 +98,7 @@
 			</div>
 
 			<div class="video-layout" id="videoLayout">
-				<!-- Video principal -->
-				<div class="video-main">
-					<div class="video-area">
-						<div class="video-thumbnail">
-							<div class="play-button">
-								<i class="fa-solid fa-play"></i>
-							</div>
-						</div>
-					</div>
-
-					<h3 class="video-title">Título del video principal</h3>
-					<p class="video-desc">
-						Descripción breve del contenido del video.
-					</p>
-				</div>
-
-				<!-- Lista de videos -->
-				<div class="video-list">
-					<div class="video-item">
-						<div class="video-thumb"></div>
-						<div class="video-info">
-							<h4>Título del video 1</h4>
-							<p>Comentario breve o descripción del contenido.</p>
-						</div>
-					</div>
-
-					<div class="video-item">
-						<div class="video-thumb"></div>
-						<div class="video-info">
-							<h4>Título del video 1</h4>
-							<p>Comentario breve o descripción del contenido.</p>
-						</div>
-					</div>
-
-					<div class="video-item">
-						<div class="video-thumb"></div>
-						<div class="video-info">
-							<h4>Título del video 1</h4>
-							<p>Comentario breve o descripción del contenido.</p>
-						</div>
-					</div>
-				</div>
+				<!-- Aqui se crean desde JS -->
 			</div>
 		</section>
 
@@ -207,36 +168,70 @@
 
 			<div class="comment__layout">
 				<div class="comment__text">
-					<h3>María Angélica</h3>
-					<p class="comment__location">Manila, Filipinas</p>
+					<h3>
+						Padre Humberto Portillo Párroco de Santa Catalina de
+						Alejandría
+					</h3>
+					<p class="comment__location">Usulután, El Salvador</p>
 					<p class="comment__stars">★★★★★</p>
-					<h4>Un viaje inolvidable por Turquía</h4>
+					<h4>Una Hermandad Fundada Por Un Santo.</h4>
 					<p>
-						Gracias a Global Trekker, mi viaje fue mágico. Su guía
-						experta y consejos me llevaron a rincones que nunca
-						habría descubierto sola. El itinerario fue perfecto para
-						explorar Estambul y Capadocia sin complicaciones. ¡Ya
-						espero mi próxima aventura!
+						La presencia de la hermandad en la parroquia es una
+						bendición de Dios. Es un grupo que trabaja todos los
+						días y en toda actividad parroquial, no solo por tiempo,
+						sino al servicio de la comunidad. Llama a todos a
+						participar y colaborar en el misterio de Jesucristo a
+						través de la religiosidad popular y de las imágenes de
+						las procesiones que ayudan a vivir mejor la fe,
+						identificándonos con nuestra cultura y manera propia de
+						vivirla. En 49 años de vida han tenido experiencias
+						bonitas y también cosas que corregir, pero han
+						perseverado y siguen caminando, incorporando nuevos
+						miembros. La hermandad ha ayudado a formar otras en
+						diferentes parroquias y ha fortalecido la pastoral en
+						lugares donde no existía. Se tuvo la bendición de
+						participar en la canonización de Monseñor Romero, con la
+						presencia del Papa Francisco, quien bendijo la primera
+						acta con la firma y sello de San Óscar Romero. No todos
+						los grupos tienen la bendición de tener como fundador a
+						un santo, y la hermandad del Santo Entierro de la
+						parroquia la tiene, con un fundador que hoy es santo y
+						que intercede para que continúe esta obra en la
+						parroquia.
 					</p>
 				</div>
 
-				<div class="comment__media">
-					<div class="comment__image">Imagen del viaje</div>
-				</div>
+				<div
+					class="comment__image"
+					onclick="abrirOverlay('<img src=\'IMG/noticias/49_anios_HSEC.jpg\' style=\'width:100%; height:auto;\'>')"
+				></div>
 
 				<div class="comment__media">
 					<div class="comment__video">
 						<div class="video_container">
-							Video: Atardecer en el Bósforo
+							<video
+								id="video_noticias"
+								src="IMG/noticias/49_anios_HSEC.mp4"
+								controls
+								preload="metadata"
+								poster="IMG/noticias/49_anios_HSEC_vp.jpg"
+							></video>
 						</div>
 					</div>
 					<p>
-						Lorem ipsum, dolor sit amet consectetur adipisicing
-						elit. Repellat vero quis aliquid, doloremque repudiandae
-						modi. Laudantium ex molestiae excepturi aperiam!
+						Con motivo de los 49 años de nuestra Hermandad, se
+						celebró una solemne misa en acción de gracias a Dios por
+						su guía y fidelidad a lo largo de este camino. Este
+						aniversario nos llena de esperanza y nos prepara para
+						las bodas de oro: que los 50 años no sean solo una
+						celebración, sino el inicio de una nueva etapa e imagen
+						renovada para el bien y fortalecimiento de la Hermandad.
 					</p>
-					<button class="btn_verMas">
-						Ver todo
+					<button
+						class="btn_verMas"
+						onclick="window.open('https://www.facebook.com/100064439209761/videos/24435546616048674','_blank')"
+					>
+						Ir a la publicacion en Facebook
 						<i class="fa-solid fa-arrow-right"></i>
 					</button>
 				</div>
@@ -251,18 +246,24 @@
 			<div class="contact__grid">
 				<!-- Columna izquierda -->
 				<div class="contact__info">
-					<h1>Comparte tus intenciones o peticiones</h1>
+					<h1>
+						Intenciones, agradecimientos y ofrendas para la
+						Hermandad
+					</h1>
 					<h2>
 						¿Querés dejar una intención, agradecer un favor recibido
 						o pedir oración? Podés escribirnos y con gusto la
-						presentaremos en comunidad.
+						presentaremos en comunidad. Asimismo, si deseás apoyar
+						con una donación para fortalecer la misión y el servicio
+						de la Hermandad, también podés contactarnos. No importa
+						la cantidad: ya sea un centavo, dos, tres o cinco, cada
+						aporte es recibido con gratitud y destinado al bien de
+						nuestra comunidad, llevando nuestra fe católica y
+						mostrando parte del calvario de Jesús en cada una de las
+						procesiones.
 					</h2>
 
 					<div class="contact__details">
-						<div>
-							<h4>E-mail</h4>
-							<p>contacto@hermandadhsecu.org</p>
-						</div>
 						<div>
 							<h4>Teléfono</h4>
 							<p>+503 6989 3415</p>
@@ -319,7 +320,7 @@
 						></textarea>
 					</div>
 
-					<button type="submit" class="contact__button">
+					<button type="submit" class="btn_bloqueado contact__button">
 						Enviar mensaje
 						<i class="fa-solid fa-arrow-right"></i>
 					</button>
@@ -337,50 +338,65 @@
 							alt="Logo de la Hermandad"
 						/>
 					</div>
-					<div class="footer__social">
+					<!--div class="footer__social">
 						<i class="fab fa-facebook-f"></i>
 						<i class="fab fa-youtube"></i>
 						<i class="fab fa-instagram"></i>
-					</div>
+					</div -->
 				</div>
 
 				<div class="footer__column">
 					<h4>Sobre nosotros</h4>
 					<ul>
-						<li><a href="#">¿Quiénes somos?</a></li>
-						<li><a href="#">Contacto</a></li>
-						<li><a href="#">Términos y condiciones</a></li>
-						<li><a href="#">Política de privacidad</a></li>
+						<li><a id="qsomos">¿Quiénes somos?</a></li>
+						<li>
+							<a id="tycondiciones">Términos y condiciones</a>
+						</li>
+						<li>
+							<a id="pdprivacidad">Política de privacidad</a>
+						</li>
 					</ul>
 				</div>
 
 				<div class="footer__column">
 					<h4>Intereses</h4>
 					<ul>
-						<li><a href="#">Visitas</a></li>
-						<li><a href="#">Altares</a></li>
-						<li><a href="#">Proseciones</a></li>
-						<li><a href="#">Nuestra parroquia</a></li>
+						<li><a id="visitas">Visitas</a></li>
+						<li><a id="altares">Altares</a></li>
+						<li><a id="proseciones">Proseciones</a></li>
+						<li>
+							<a id="nparroquia">Nuestra parroquia</a>
+						</li>
 					</ul>
 				</div>
 
 				<div class="footer__column">
 					<h4>Historia</h4>
 					<ul>
-						<li><a href="#">Reliquias</a></li>
-						<li><a href="#">Adquisiciones</a></li>
-						<li><a href="#">Restauraciones</a></li>
-						<li><a href="#">Uniformes</a></li>
+						<li><a id="reliquias">Reliquias</a></li>
+						<li>
+							<a id="adquisiciones">Adquisiciones</a>
+						</li>
+						<li>
+							<a id="restauraciones">Restauraciones</a>
+						</li>
+						<li><a id="uniformes">Uniformes</a></li>
 					</ul>
 				</div>
 
 				<div class="footer__column">
 					<h4>Miembros</h4>
 					<ul>
-						<li><a href="#">Fundadores</a></li>
-						<li><a href="#">Miembros De Persevecia</a></li>
-						<li><a href="#">Reconocimientos</a></li>
-						<li><a href="#">Miembros Fallecidos</a></li>
+						<li><a id="fundadores">Fundadores</a></li>
+						<li>
+							<a id="mdperceverancia">Miembros De Persevecia</a>
+						</li>
+						<li>
+							<a id="reconocimientos">Reconocimientos</a>
+						</li>
+						<li>
+							<a id="mfallecidos">Miembros Fallecidos</a>
+						</li>
 					</ul>
 				</div>
 			</div>

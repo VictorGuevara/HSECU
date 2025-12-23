@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>C:\Users\USER\Documents\PROYECTOS_CODE\HERMANDAD\IMG\noticias\49_anios_HSEC.mp4</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>MPEG-4</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format profile :</td>
+        <td>Base Media</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>isom (isom/iso2/avc1/mp41)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>36.2 MiB</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>4 min 15 s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate :</td>
+        <td>1 190 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>25.000 FPS</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Writing application :</td>
+        <td>Lavf58.76.100</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Video</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">ID :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>AVC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>Advanced Video Codec</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format profile :</td>
+        <td>High@L3</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings :</td>
+        <td>4 Ref Frames</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings, CABAC :</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings, Reference frames :</td>
+        <td>4 frames</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>avc1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID/Info :</td>
+        <td>Advanced Video Coding</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>4 min 15 s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate :</td>
+        <td>1 056 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Width :</td>
+        <td>848 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Height :</td>
+        <td>468 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Display aspect ratio :</td>
+        <td>16:9</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>25.000 FPS</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color space :</td>
+        <td>YUV</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Chroma subsampling :</td>
+        <td>4:2:0</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit depth :</td>
+        <td>8 bits</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Scan type :</td>
+        <td>Progressive</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bits/(Pixel*Frame) :</td>
+        <td>0.106</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Stream size :</td>
+        <td>32.1 MiB (89%)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color range :</td>
+        <td>Limited</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color primaries :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Transfer characteristics :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Matrix coefficients :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec configuration box :</td>
+        <td>avcC</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Audio</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">ID :</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>AAC LC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>Advanced Audio Codec Low Complexity</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>mp4a-40-2</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>4 min 15 s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Source duration :</td>
+        <td>4 min 15 s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Source_Duration_LastFrame :</td>
+        <td>-19 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Nominal bit rate :</td>
+        <td>128 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Maximum bit rate :</td>
+        <td>128 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Channel(s) :</td>
+        <td>2 channels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Channel layout :</td>
+        <td>L R</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Sampling rate :</td>
+        <td>48.0 kHz</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>46.875 FPS (1024 SPF)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Compression mode :</td>
+        <td>Lossy</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Source stream size :</td>
+        <td>3.88 MiB (11%)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Default :</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Alternate group :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">mdhd_Duration :</td>
+        <td>255127</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -594,18 +594,55 @@ input:focus {
   gap: 16px;
 }
 
-.comment__image,
-.comment__video {
-  background: var(--color_gris_ultra_claro);
+.comment__media p {
+  font-family: var(--fuente_texto);
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--color_negro);
+}
+
+.comment__image {
+  background-image: url("../IMG/noticias/49_anios_HSEC.jpg");
+  cursor: pointer;
+  max-height: 600px;
   border-radius: 10px;
   min-height: 250px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: bold;
-  color: #555;
   background-size: cover;
   background-position: center;
+}
+
+.comment__video {
+  background: var(--color_gris_ultra_claro);
+  border-radius: 10px;
+  min-height: 300px;
+  max-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+}
+
+.video_container {
+  width: 100%;
+  height: 300px; /* ajusta la altura que quieras para la miniatura */
+  border-radius: 10px;
+  overflow: hidden; /* evita que se salga del div */
+  background: #000; /* color de fondo */
+  position: relative;
+}
+
+.video_container video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* recorta y ajusta la portada al div */
+  display: block;
 }
 
 /* ------------------------------------------------------------------------------ */
@@ -625,7 +662,7 @@ input:focus {
 
 .contact__info h1 {
   font-family: var(--fuente_titulo);
-  font-size: 40px;
+  font-size: 35px;
   text-transform: uppercase;
   color: var(--color_negro);
   margin-bottom: 8px;
@@ -712,6 +749,31 @@ input:focus {
   background-color: var(--color_morado);
 }
 
+/* Clase para inputs bloqueados */
+.input_bloqueado {
+  background-color: #f0f0f0; /* gris claro */
+  color: #999; /* texto apagado */
+  border: 1px solid #ccc;
+  cursor: not-allowed; /* cursor de prohibido */
+}
+
+/* Clase para textarea bloqueado */
+.textarea_bloqueado {
+  background-color: #f0f0f0;
+  color: #999;
+  border: 1px solid #ccc;
+  cursor: not-allowed;
+}
+
+/* Clase para botón bloqueado */
+.btn_bloqueado {
+  background-color: #ddd; /* gris */
+  color: #666;
+  border: none;
+  cursor: not-allowed;
+  opacity: 0.7; /* efecto visual de deshabilitado */
+}
+
 /* ----------------------------------------------------------------------------------- */
 /*                                    Pie De Pagina                                    */
 /* ----------------------------------------------------------------------------------- */
@@ -752,9 +814,10 @@ input:focus {
 }
 
 .footer__logo img {
-  width: 140px;
+  width: 60%;
   height: auto;
   display: block;
+  margin: auto;
 }
 
 .footer__social {
@@ -818,6 +881,24 @@ input:focus {
   width: 100%;
   max-width: 60%;
   font-family: var(--fuente_texto);
+  color: var(--color_negro);
+}
+
+.overlay__content h2 {
+  font-family: var(--fuente_titulo);
+  font-size: 25px;
+  color: var(--color_dorado);
+}
+
+.overlay__content h3 {
+  font-family: var(--fuente_texto);
+  font-size: 25px;
+  color: var(--color_negro);
+}
+
+.overlay__content p {
+  font-family: var(--fuente_texto);
+  font-size: 18px;
   color: var(--color_negro);
 }
 

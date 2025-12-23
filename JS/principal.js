@@ -40,6 +40,25 @@ let actividadesData = {}; // aquí se guardará el JSON
 const navButtons = document.querySelectorAll(".btns_categories button");
 const hoy = new Date(); // fecha real
 
+const video_noticias = document.getElementById("video_noticias");
+
+// Pie de pagina:
+const qsomos = document.getElementById("qsomos");
+const tycondiciones = document.getElementById("tycondiciones");
+const pdprivacidad = document.getElementById("pdprivacidad");
+const visitas = document.getElementById("visitas");
+const altares = document.getElementById("altares");
+const proseciones = document.getElementById("proseciones");
+const nparroquia = document.getElementById("nparroquia");
+const reliquias = document.getElementById("reliquias");
+const adquisiciones = document.getElementById("adquisiciones");
+const restauraciones = document.getElementById("restauraciones");
+const uniformes = document.getElementById("uniformes");
+const fundadores = document.getElementById("fundadores");
+const mdperceverancia = document.getElementById("mdperceverancia");
+const reconocimientos = document.getElementById("reconocimientos");
+const mfallecidos = document.getElementById("mfallecidos");
+
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
 /*                                     RECURSOS O INVENTARIO                                     */
@@ -667,6 +686,117 @@ const cerrarOverlay = () => {
 
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
+/*                                         PIE DE PAGINA                                         */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+
+let quienessomos = `
+    <h2>¿Quiénes Somos?</h2>
+    <p>
+      La Hermandad del Santo Entierro de Cristo es una comunidad de fe y servicio
+      profundamente arraigada en la tradición católica. Desde su fundación, hemos
+      caminado juntos como hermanos y hermanas, guiados por la esperanza en la
+      resurrección y el amor de Dios manifestado en Jesucristo. Nuestra misión es
+      mantener viva la devoción al misterio de la Pasión, Muerte y Resurrección del
+      Señor, mostrando en cada procesión parte del calvario de Jesús y fortaleciendo
+      la fe de nuestro pueblo.
+    </p>
+
+    <p>
+      A lo largo de los años, la Hermandad ha sido testigo de innumerables momentos
+      de gracia: celebraciones solemnes, encuentros comunitarios, obras de caridad y
+      la incorporación de nuevas generaciones que han asumido con entusiasmo el
+      compromiso de servir. Hemos perseverado en medio de dificultades, siempre con
+      la certeza de que nuestra labor no es en vano, sino que contribuye al bien de
+      la comunidad y a la transmisión de nuestra fe católica.
+    </p>
+
+    <p>
+      Nuestra historia está marcada por la fidelidad y la entrega. En 49 años de vida
+      hemos acompañado a la parroquia en cada actividad, apoyando la pastoral y
+      extendiendo nuestra misión a otras comunidades. Hemos tenido la bendición de
+      participar en momentos históricos, como la canonización de San Óscar Romero,
+      donde el Papa Francisco bendijo nuestra primera acta con la firma y sello de
+      nuestro fundador, hoy santo. Este hecho nos recuerda que nuestra Hermandad
+      tiene un origen sagrado y un llamado especial a continuar la obra de Dios en
+      nuestra parroquia.
+    </p>
+
+    <p>
+      La Hermandad no es solo un grupo de servidores, sino una familia espiritual que
+      acoge a todos los que desean vivir su fe de manera auténtica y comunitaria.
+      Invitamos a cada persona a unirse, a compartir sus intenciones, a agradecer los
+      favores recibidos y a pedir oración, porque creemos que la fuerza de la
+      comunidad se manifiesta cuando caminamos juntos en la fe.
+    </p>
+
+    <p>
+      Asimismo, reconocemos que la misión de la Hermandad requiere esfuerzo y
+      recursos. Por ello, con respeto y gratitud, abrimos también la posibilidad de
+      que quienes deseen colaborar con una donación puedan hacerlo. No importa la
+      cantidad: ya sea un centavo, dos, tres o cinco, cada aporte es recibido con
+      gratitud y destinado al bien de nuestra comunidad, para que podamos seguir
+      llevando nuestra fe católica y mostrando parte del calvario de Jesús en cada
+      procesión.
+    </p>
+
+    <p>
+      Hoy, mirando hacia el futuro y preparándonos para nuestras bodas de oro, nos
+      comprometemos a que los 50 años de la Hermandad no sean solo una celebración,
+      sino el inicio de una nueva etapa, con una imagen renovada y fortalecida, que
+      continúe sirviendo a Dios y a la comunidad con dignidad, esperanza y amor.
+    </p>
+  `;
+
+let terminosycondiciones = `
+    <h2>Términos y Condiciones</h2>
+    <h3>1. Uso del sitio web</h3>
+    <p>Este sitio web de la Hermandad del Santo Entierro está destinado a compartir información, noticias, actividades y mensajes de fe católica. Al acceder y utilizar este sitio, aceptás hacerlo con respeto, sin alterar ni utilizar indebidamente sus contenidos.</p>
+
+    <h3>2. Contenido</h3>
+    <p>Todos los textos, imágenes, videos y materiales publicados son propiedad de la Hermandad o han sido compartidos con autorización. No está permitido copiarlos, modificarlos o distribuirlos sin consentimiento previo.</p>
+
+    <h3>3. Intenciones y mensajes</h3>
+    <p>Los mensajes enviados a través de los formularios de contacto (intenciones, agradecimientos, peticiones de oración) serán tratados con respeto y presentados en comunidad. La Hermandad se reserva el derecho de moderar o no publicar mensajes que sean ofensivos, inapropiados o contrarios a la fe católica.</p>
+
+    <h3>4. Donaciones</h3>
+    <p>Las donaciones recibidas, sin importar la cantidad, serán destinadas al fortalecimiento de la comunidad y a la misión de la Hermandad: llevar nuestra fe católica y mostrar parte del calvario de Jesús en cada procesión. Toda ayuda es recibida con gratitud y transparencia.</p>
+
+    <h3>5. Privacidad</h3>
+    <p>La información personal compartida (nombre, correo electrónico, intenciones) será utilizada únicamente para fines comunitarios y no será divulgada a terceros sin autorización.</p>
+
+    <h3>6. Responsabilidad</h3>
+    <p>La Hermandad no se hace responsable por el uso indebido del sitio ni por enlaces externos que puedan aparecer en él. El visitante es responsable de navegar con respeto y prudencia.</p>
+
+    <h3>7. Modificaciones</h3>
+    <p>La Hermandad se reserva el derecho de actualizar estos Términos y Condiciones en cualquier momento, para reflejar mejor su misión y las necesidades de la comunidad.</p>
+  `;
+
+let politicasdeprivacidad = `
+    <h2>Política de Privacidad</h2>
+    <h3>1. Información recopilada</h3>
+    <p>La Hermandad del Santo Entierro puede recibir información personal como nombre, correo electrónico e intenciones enviadas a través de los formularios de contacto.</p>
+
+    <h3>2. Uso de la información</h3>
+    <p>La información compartida será utilizada únicamente para fines comunitarios: presentar intenciones en oración, responder mensajes y fortalecer la misión de la Hermandad.</p>
+
+    <h3>3. Confidencialidad</h3>
+    <p>Los datos personales no serán divulgados a terceros sin autorización expresa. Se tratarán siempre con respeto y discreción.</p>
+
+    <h3>4. Donaciones</h3>
+    <p>Los datos relacionados con donaciones serán manejados con transparencia y destinados exclusivamente al bien de la comunidad y a la misión de llevar nuestra fe católica en cada procesión.</p>
+
+    <h3>5. Seguridad</h3>
+    <p>Se tomarán medidas razonables para proteger la información compartida, aunque el uso de internet nunca garantiza seguridad absoluta.</p>
+
+    <h3>6. Enlaces externos</h3>
+    <p>Este sitio puede contener enlaces a páginas externas. La Hermandad no se responsabiliza por las políticas de privacidad de sitios ajenos.</p>
+
+    <h3>7. Actualizaciones</h3>
+    <p>La Hermandad se reserva el derecho de actualizar esta Política de Privacidad en cualquier momento, para reflejar mejor su misión y las necesidades de la comunidad.</p>
+  `;
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
 /*                                       EVENTOS LISTENERS                                       */
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
@@ -744,6 +874,19 @@ inputBuscar.addEventListener("input", (e) => {
   buscarActividades(texto);
 });
 
+// Eventos
+qsomos.addEventListener("click", () => {
+  abrirOverlay(quienessomos);
+});
+
+tycondiciones.addEventListener("click", () => {
+  abrirOverlay(terminosycondiciones);
+});
+
+pdprivacidad.addEventListener("click", () => {
+  abrirOverlay(politicasdeprivacidad);
+});
+
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
 /*                                     BUSCADOR EN VENTANAS                                      */
@@ -789,6 +932,15 @@ document.addEventListener("input", (e) => {
       });
       break;
     }
+  }
+});
+
+// Evento clic del video de noticias...
+video_noticias.addEventListener("click", () => {
+  if (video.paused) {
+    video.play();
+  } else {
+    video.pause(); // opcional: pausa si ya estaba reproduciendo
   }
 });
 
