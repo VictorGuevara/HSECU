@@ -6,7 +6,7 @@
     "descripcion_larga": "Una entrevista realizada a miembros de la hermandad donde se profundiza en la misión, el servicio, la espiritualidad y el trabajo comunitario que se realiza durante todo el año.",
     "fecha": "2024-08-10",
     "categoria": "entrevista",
-    "imagen": "IMG/actividades/imagenes/entrevista.png",
+    "imagen": "IMG/actividades/imagenes/entrevista.jpg",
     "video": "IMG/actividades/videos/video_1.mp4"
   },
   {
@@ -16,7 +16,7 @@
     "descripcion_larga": "Celebración solemne del Corpus Christi con procesión, adoración y participación de la comunidad. Se preparó un recorrido especial con alfombras y estaciones de oración.",
     "fecha": "2024-06-02",
     "categoria": "corpus",
-    "imagen": "IMG/actividades/imagenes/corpus.png",
+    "imagen": "IMG/actividades/imagenes/corpus.jpg",
     "video": "IMG/actividades/videos/video_2.mp4"
   },
   {
@@ -26,7 +26,7 @@
     "descripcion_larga": "Actividad solemne donde se realiza el traslado de la urna procesional hacia su lugar de resguardo o hacia el templo para los preparativos de Semana Santa.",
     "fecha": "2024-03-25",
     "categoria": "traslado",
-    "imagen": "IMG/actividades/imagenes/traslado_urna.png",
+    "imagen": "IMG/actividades/imagenes/traslado_urna.jpg",
     "video": "IMG/actividades/videos/video_3.mp4"
   },
   {
@@ -36,7 +36,7 @@
     "descripcion_larga": "Uno de los viernes de cuaresma del año anterior, con participación de la comunidad en el vía crucis y momentos de reflexión espiritual.",
     "fecha": "2023-03-10",
     "categoria": "cuaresma",
-    "imagen": "IMG/actividades/imagenes/viernes_cuaresma.png",
+    "imagen": "IMG/actividades/imagenes/viernes_cuaresma.jpg",
     "video": "IMG/actividades/videos/video_4.mp4"
   }
 ]

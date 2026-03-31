@@ -2,73 +2,64 @@
   {
     "id": 1,
     "fecha": "2025-01-10",
-    "imagen": "IMG/recursos/scda.jpg",
-    "titulo": "Anda Principal del Santo Entierro",
-    "descripcion_corta": "Estructura procesional tallada en madera con detalles en pan de oro.",
-    "categoria": "andas",
-    "descripcion_larga": "La anda principal del Santo Entierro es una pieza histórica elaborada por artesanos locales en la década de 1970. Su diseño combina elementos barrocos y detalles en pan de oro, representando la solemnidad del Viernes Santo. Ha sido restaurada en varias ocasiones para preservar su valor artístico y espiritual, siendo uno de los símbolos más importantes de la hermandad."
+    "imagen": "IMG/recursos/anda_principal.jpeg",
+    "titulo": "Anda Principal",
+    "descripcion_corta": "Es una obra procesional que refleja la fe y la tradición de toda la comunidad.",
+    "categoria": "otros",
+    "descripcion_larga": "La anda principal de la Hermandad del Santo Entierro de Cristo en Usulután es una obra procesional que guarda en su estructura la memoria y la fe de toda la comunidad. Fue creada en la década de 1970 por artesanos locales, quienes tallaron la madera con esmero y añadieron detalles en pan de oro que evocan la solemnidad del Viernes Santo. Desde entonces, esta anda ha acompañado cada procesión del Santo Entierro, convirtiéndose en el símbolo visible de la hermandad y en un patrimonio espiritual para la ciudad. <br><br>En 1995, con motivo del 25 aniversario de la hermandad, se realizó una restauración significativa que permitió conservar su valor artístico y reforzar su presencia en las celebraciones de Semana Santa. Más recientemente, en diciembre de 2025, al cumplirse 50 años de historia, la anda fue sometida a una restauración integral que devolvió su esplendor original y aseguró su continuidad como pieza central de la devoción usuluteca. <br><br>Hoy, la anda principal no es solo una estructura procesional, sino un testimonio vivo de la perseverancia, la entrega y la fe de la Hermandad del Santo Entierro de Cristo. Cada restauración ha sido un acto de amor y compromiso, y cada salida procesional reafirma su papel como signo de unidad y fidelidad a Cristo en la tradición del pueblo de Usulután."
   },
   {
     "id": 2,
     "fecha": "2025-01-15",
-    "imagen": "IMG/recursos/scda.jpg",
-    "titulo": "Vestido Morado de Cuaresma",
+    "imagen": "IMG/recursos/vestido_morado.jpg",
+    "titulo": "Un Vestido Reconocido en Cuaresma",
+    "descripcion_corta": "Vestidura que se hace notar en viernes de Cuaresma. Cullo color marca el calvario de Jesús.",
+    "categoria": "otros",
+    "descripcion_larga": "Este vestido morado es uno de los más representativos de la imagen del Cristo Yacente durante la Cuaresma. Aunque la hermandad conserva diversos atuendos confeccionados a lo largo de los años, este en particular ha logrado mantenerse como un símbolo constante en las procesiones de penitencia. Su confección fue realizada por manos devotas que dedicaron semanas de trabajo para lograr un acabado impecable, cuidando cada detalle en la tela y en los bordados que lo distinguen. <br><br>El color morado, tradicionalmente asociado con la penitencia, la reflexión y la preparación espiritual para la Semana Santa, adquiere en este vestido un significado especial: es el atuendo que, año tras año, acompaña al Cristo Yacente en su recorrido cuaresmal, recordando a la comunidad la importancia del sacrificio y la esperanza en la resurrección. A pesar de que existen otros vestidos en el patrimonio de la hermandad, este ha perdurado a través del tiempo, convirtiéndose en un referente de identidad y tradición. <br><br>Su presencia constante en las procesiones lo ha transformado en un reconocimiento especial dentro de la hermandad, pues no solo representa la solemnidad de la Cuaresma, sino también la continuidad de una historia compartida. Cada salida con este vestido es testimonio de la fe viva del pueblo usuluteco y de la dedicación de quienes, generación tras generación, han velado por conservarlo en buen estado. Así, este vestido morado no es únicamente una prenda litúrgica, sino un legado espiritual que sigue acompañando a la Hermandad del Santo Entierro de Cristo en Usulután como signo de perseverancia y devoción."
+  },
+  {
+    "id": 3,
+    "fecha": "2025-02-01",
+    "imagen": "IMG/recursos/urna.jpg",
+    "titulo": "Urna de la Hermandad",
+    "descripcion_corta": "Urna solemne que resguarda al Cristo Yacente, utilizada únicamente en la procesión nocturna del Viernes Santo.",
+    "categoria": "otros",
+    "descripcion_larga": "La Urna de la Hermandad del Santo Entierro de Cristo en Usulután es una pieza procesional de gran valor espiritual y artístico, destinada exclusivamente a la solemne procesión del Viernes Santo por la noche. A diferencia del anda principal, que acompaña diversas actividades de la hermandad, la urna se reserva para este momento único, simbolizando el sepulcro donde descansa el Señor en su tránsito hacia la resurrección. <br><br>Su diseño, elaborado por artesanos locales, combina elementos tradicionales con una ornamentación sobria y solemne, reflejando la identidad espiritual de la hermandad y el profundo respeto hacia los misterios de la Pasión. A lo largo de los años ha sido cuidada y preservada con esmero, convirtiéndose en un signo de continuidad y fidelidad en la devoción del pueblo usuluteco. <br><br>Cada Viernes Santo, cuando la urna recorre las calles en la procesión nocturna, se convierte en el centro de la contemplación y el recogimiento comunitario. No es solo una estructura procesional, sino un símbolo vivo de fe, penitencia y esperanza, que recuerda a los fieles la entrega de Cristo y la promesa de la resurrección. Por ello, la urna ocupa un lugar especial en la historia y en la espiritualidad de la Hermandad del Santo Entierro de Cristo."
+  },
+  {
+    "id": 4,
+    "fecha": "2025-02-20",
+    "imagen": "IMG/recursos/incensario.jpeg",
+    "titulo": "Incensario Procesional",
+    "descripcion_corta": "Incensario procesional adquirido en Roma, símbolo de oración y purificación, estrenado para el 50 aniversario.",
+    "categoria": "otros",
+    "descripcion_larga": "El incensario procesional de la Hermandad del Santo Entierro de Cristo en Usulután es un símbolo de oración y purificación que acompaña los recorridos solemnes de la comunidad. Al balancearse, libera el humo del incienso que asciende como signo de plegaria y devoción, creando un ambiente espiritual que envuelve a los fieles y recuerda la presencia divina en cada procesión. <br><br>Este incensario, adquirido en Roma y estrenado con motivo del 50 aniversario de la hermandad, representa una renovación significativa dentro del patrimonio litúrgico. Vino a reemplazar al primero que se había utilizado desde el año 2000, el cual sirvió fielmente durante más de dos décadas. Su incorporación reafirma el compromiso de la hermandad por mantener viva la tradición, cuidando cada detalle de los elementos que acompañan las celebraciones. <br><br>Elaborado en metal y adornado con cadenas y detalles solemnes, este nuevo incensario no solo cumple una función litúrgica, sino que también se convierte en un signo de continuidad y perseverancia. Cada uso en las procesiones nocturnas es un recordatorio de la fe compartida, de la oración que se eleva al cielo y de la esperanza que la hermandad transmite a la comunidad en cada acto religioso. Así, el incensario procesional es más que un instrumento: es un legado espiritual que enlaza pasado, presente y futuro de la Hermandad del Santo Entierro de Cristo."
+  },
+  {
+    "id": 5,
+    "fecha": "2025-01-10",
+    "imagen": "IMG/recursos/anda_principal.jpeg",
+    "titulo": "Anda Principal",
+    "descripcion_corta": "Es una obra procesional que refleja la fe y la tradición de toda la comunidad.",
+    "categoria": "andas",
+    "descripcion_larga": "La anda principal de la Hermandad del Santo Entierro de Cristo en Usulután es una obra procesional que guarda en su estructura la memoria y la fe de toda la comunidad. Fue creada en la década de 1970 por artesanos locales, quienes tallaron la madera con esmero y añadieron detalles en pan de oro que evocan la solemnidad del Viernes Santo. Desde entonces, esta anda ha acompañado cada procesión del Santo Entierro, convirtiéndose en el símbolo visible de la hermandad y en un patrimonio espiritual para la ciudad. <br><br>En 1995, con motivo del 25 aniversario de la hermandad, se realizó una restauración significativa que permitió conservar su valor artístico y reforzar su presencia en las celebraciones de Semana Santa. Más recientemente, en diciembre de 2025, al cumplirse 50 años de historia, la anda fue sometida a una restauración integral que devolvió su esplendor original y aseguró su continuidad como pieza central de la devoción usuluteca. <br><br>Hoy, la anda principal no es solo una estructura procesional, sino un testimonio vivo de la perseverancia, la entrega y la fe de la Hermandad del Santo Entierro de Cristo. Cada restauración ha sido un acto de amor y compromiso, y cada salida procesional reafirma su papel como signo de unidad y fidelidad a Cristo en la tradición del pueblo de Usulután."
+  },
+  {
+    "id": 6,
+    "fecha": "2025-01-15",
+    "imagen": "IMG/recursos/vestido_morado.jpg",
+    "titulo": "Un Vestido Reconocido en Cuaresma",
     "descripcion_corta": "Vestidura tradicional utilizada durante los domingos de Cuaresma.",
     "categoria": "vestidos",
-    "descripcion_larga": "Este vestido morado es uno de los más representativos de la imagen del Cristo Yacente durante la Cuaresma. Su confección fue realizada por manos devotas que dedicaron semanas de trabajo para lograr un acabado impecable. El color morado simboliza penitencia, reflexión y preparación espiritual para la Semana Santa."
+    "descripcion_larga": "Este vestido morado es uno de los más representativos de la imagen del Cristo Yacente durante la Cuaresma. Aunque la hermandad conserva diversos atuendos confeccionados a lo largo de los años, este en particular ha logrado mantenerse como un símbolo constante en las procesiones de penitencia. Su confección fue realizada por manos devotas que dedicaron semanas de trabajo para lograr un acabado impecable, cuidando cada detalle en la tela y en los bordados que lo distinguen. <br><br>El color morado, tradicionalmente asociado con la penitencia, la reflexión y la preparación espiritual para la Semana Santa, adquiere en este vestido un significado especial: es el atuendo que, año tras año, acompaña al Cristo Yacente en su recorrido cuaresmal, recordando a la comunidad la importancia del sacrificio y la esperanza en la resurrección. A pesar de que existen otros vestidos en el patrimonio de la hermandad, este ha perdurado a través del tiempo, convirtiéndose en un referente de identidad y tradición. <br><br>Su presencia constante en las procesiones lo ha transformado en un reconocimiento especial dentro de la hermandad, pues no solo representa la solemnidad de la Cuaresma, sino también la continuidad de una historia compartida. Cada salida con este vestido es testimonio de la fe viva del pueblo usuluteco y de la dedicación de quienes, generación tras generación, han velado por conservarlo en buen estado. Así, este vestido morado no es únicamente una prenda litúrgica, sino un legado espiritual que sigue acompañando a la Hermandad del Santo Entierro de Cristo en Usulután como signo de perseverancia y devoción."
   },
   {
-    "id": 3,
+    "id": 7,
     "fecha": "2025-02-01",
-    "imagen": "IMG/recursos/scda.jpg",
-    "titulo": "Estandarte de la Hermandad",
-    "descripcion_corta": "Insignia oficial utilizada en procesiones y actos solemnes.",
-    "categoria": "estandartes",
-    "descripcion_larga": "El estandarte de la Hermandad del Santo Entierro es una pieza bordada a mano con hilos dorados y detalles en terciopelo negro. Representa la identidad institucional y acompaña a los miembros en cada acto litúrgico y procesional. Su diseño incorpora símbolos de la Pasión del Señor y el escudo oficial de la hermandad."
-  },
-  {
-    "id": 4,
-    "fecha": "2025-02-20",
-    "imagen": "IMG/recursos/scda.jpg",
-    "titulo": "Vela Procesional",
-    "descripcion_corta": "Elemento de luz utilizado en procesiones nocturnas.",
-    "categoria": "velas",
-    "descripcion_larga": "Las velas procesionales son parte esencial de las actividades nocturnas de la hermandad. Su luz simboliza la esperanza y la fe que guía a los devotos durante los recorridos. Cada año se elaboran nuevas velas con cera refinada y se decoran con cintas moradas y doradas, colores representativos de la hermandad."
-  },
-  {
-    "id": 1,
-    "fecha": "2025-01-10",
-    "imagen": "IMG/recursos/scda.jpg",
-    "titulo": "Anda Principal del Santo Entierro",
-    "descripcion_corta": "Estructura procesional tallada en madera con detalles en pan de oro.",
-    "categoria": "otros",
-    "descripcion_larga": "La anda principal del Santo Entierro es una pieza histórica elaborada por artesanos locales en la década de 1970. Su diseño combina elementos barrocos y detalles en pan de oro, representando la solemnidad del Viernes Santo. Ha sido restaurada en varias ocasiones para preservar su valor artístico y espiritual, siendo uno de los símbolos más importantes de la hermandad."
-  },
-  {
-    "id": 2,
-    "fecha": "2025-01-15",
-    "imagen": "IMG/recursos/scda.jpg",
-    "titulo": "Vestido Morado de Cuaresma",
-    "descripcion_corta": "Vestidura tradicional utilizada durante los domingos de Cuaresma.",
-    "categoria": "otros",
-    "descripcion_larga": "Este vestido morado es uno de los más representativos de la imagen del Cristo Yacente durante la Cuaresma. Su confección fue realizada por manos devotas que dedicaron semanas de trabajo para lograr un acabado impecable. El color morado simboliza penitencia, reflexión y preparación espiritual para la Semana Santa."
-  },
-  {
-    "id": 3,
-    "fecha": "2025-02-01",
-    "imagen": "IMG/recursos/scda.jpg",
-    "titulo": "Estandarte de la Hermandad",
-    "descripcion_corta": "Insignia oficial utilizada en procesiones y actos solemnes.",
-    "categoria": "otros",
-    "descripcion_larga": "El estandarte de la Hermandad del Santo Entierro es una pieza bordada a mano con hilos dorados y detalles en terciopelo negro. Representa la identidad institucional y acompaña a los miembros en cada acto litúrgico y procesional. Su diseño incorpora símbolos de la Pasión del Señor y el escudo oficial de la hermandad."
-  },
-  {
-    "id": 4,
-    "fecha": "2025-02-20",
-    "imagen": "IMG/recursos/scda.jpg",
-    "titulo": "Vela Procesional",
-    "descripcion_corta": "Elemento de luz utilizado en procesiones nocturnas.",
-    "categoria": "otros",
-    "descripcion_larga": "Las velas procesionales son parte esencial de las actividades nocturnas de la hermandad. Su luz simboliza la esperanza y la fe que guía a los devotos durante los recorridos. Cada año se elaboran nuevas velas con cera refinada y se decoran con cintas moradas y doradas, colores representativos de la hermandad."
+    "imagen": "IMG/recursos/urna.jpg",
+    "titulo": "Urna de la Hermandad",
+    "descripcion_corta": "Urna solemne que resguarda al Cristo Yacente, utilizada únicamente en la procesión nocturna del Viernes Santo.",
+    "categoria": "andas",
+    "descripcion_larga": "La Urna de la Hermandad del Santo Entierro de Cristo en Usulután es una pieza procesional de gran valor espiritual y artístico, destinada exclusivamente a la solemne procesión del Viernes Santo por la noche. A diferencia del anda principal, que acompaña diversas actividades de la hermandad, la urna se reserva para este momento único, simbolizando el sepulcro donde descansa el Señor en su tránsito hacia la resurrección. <br><br>Su diseño, elaborado por artesanos locales, combina elementos tradicionales con una ornamentación sobria y solemne, reflejando la identidad espiritual de la hermandad y el profundo respeto hacia los misterios de la Pasión. A lo largo de los años ha sido cuidada y preservada con esmero, convirtiéndose en un signo de continuidad y fidelidad en la devoción del pueblo usuluteco. <br><br>Cada Viernes Santo, cuando la urna recorre las calles en la procesión nocturna, se convierte en el centro de la contemplación y el recogimiento comunitario. No es solo una estructura procesional, sino un símbolo vivo de fe, penitencia y esperanza, que recuerda a los fieles la entrega de Cristo y la promesa de la resurrección. Por ello, la urna ocupa un lugar especial en la historia y en la espiritualidad de la Hermandad del Santo Entierro de Cristo."
   }
 ]
