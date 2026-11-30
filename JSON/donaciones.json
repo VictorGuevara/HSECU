@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "recibo": "REC-001",
+    "fecha": "2026-11-28",
+    "categoria": "economicos",
+    "donante": "Familia Rodríguez López",
+    "ofrenda": "$50.00 USD",
+    "descripcion": "Aporte económico destinado para la compra de reflectores LED del anda procesional.",
+    "estado": "ok",
+    "respaldo": "Invertido en reflectores (Factura #112) - Sobrante: $5.00 en caja"
+  },
+  {
+    "id": 2,
+    "recibo": "REC-002",
+    "fecha": "2026-11-25",
+    "categoria": "patrimonio",
+    "donante": "María Elena Gómez",
+    "ofrenda": "1 Túnica Morada Bordada",
+    "descripcion": "Túnica confeccionada en terciopelo morado con detalles dorados para Jesús Nazareno.",
+    "estado": "ok",
+    "respaldo": "Ingresada al Inventario de Ajuar (Código V-14)"
+  },
+  {
+    "id": 3,
+    "recibo": "REC-003",
+    "fecha": "2026-11-20",
+    "categoria": "ornato",
+    "donante": "Donante Anónimo",
+    "ofrenda": "4 Arreglos Florales Naturales",
+    "descripcion": "Arreglos de lirios blancos y rosas para el altar principal en la misa mensual.",
+    "estado": "ok",
+    "respaldo": "Colocados en el altar mayor (Misa 22 Nov)"
+  },
+  {
+    "id": 4,
+    "recibo": "REC-004",
+    "fecha": "2026-11-18",
+    "categoria": "logistica",
+    "donante": "Hermanos Cruz",
+    "ofrenda": "10 Fardos de Agua y Desechables",
+    "descripcion": "Agua purificada y vasos desechables para hidratación durante el ensayo de cargadores.",
+    "estado": "ok",
+    "respaldo": "Entregado a comisión de logística"
+  },
+  {
+    "id": 5,
+    "recibo": "REC-005",
+    "fecha": "2026-11-15",
+    "categoria": "otros",
+    "donante": "Carlos Alberto Méndez",
+    "ofrenda": "1 Extintor Portátil ABC",
+    "descripcion": "Donación de equipo de seguridad para el salón de resguardo de la Hermandad.",
+    "estado": "ok",
+    "respaldo": "Instalado en bodega principal (Inv. O-09)"
+  }
+]

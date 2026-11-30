@@ -1,0 +1,1093 @@
+{
+  "info_meses": {
+    "enero": "En enero, la Hermandad inicia el año poniéndose bajo la protección de Santa María Madre de Dios. Es un tiempo para encomendar los proyectos pastorales, fortalecer la unidad fraterna y renovar el compromiso de servicio dentro de la parroquia.",
+    "febrero": "Febrero nos invita a preparar el corazón para la Cuaresma. Como Hermandad, acompañamos a la comunidad en la celebración de la Candelaria y disponemos nuestros corazones para vivir con mayor entrega el camino hacia la Pascua.",
+    "marzo": "Marzo suele ser un mes profundamente espiritual para la Hermandad, especialmente cuando coincide con la Cuaresma y la preparación de la Semana Santa. Es tiempo de oración, reflexión y organización comunitaria para vivir con solemnidad los misterios de la Pasión del Señor.",
+    "abril": "Abril es un mes central para la Hermandad, pues celebramos la Semana Santa y acompañamos a Jesús en su Pasión, Muerte y Resurrección. Cada actividad se vive con devoción, entrega y profundo sentido de misión dentro de la parroquia.",
+    "mayo": "En mayo, mes dedicado a la Virgen María, la Hermandad honra a la Madre de Dios con gestos de amor y servicio. Es un tiempo para fortalecer la devoción mariana y acompañar a la comunidad en sus expresiones de fe.",
+    "junio": "Junio nos invita a contemplar el amor de Cristo en la solemnidad del Sagrado Corazón. Como Hermandad, renovamos nuestro compromiso de servir con humildad y de acompañar espiritualmente a quienes más lo necesitan dentro de la parroquia.",
+    "julio": "Julio es un mes para retomar fuerzas y continuar el servicio pastoral. La Hermandad acompaña las celebraciones parroquiales y promueve espacios de formación y convivencia fraterna que fortalecen la vida comunitaria.",
+    "agosto": "En agosto celebramos la Asunción de la Virgen María, modelo de entrega y fidelidad. La Hermandad participa activamente en las actividades parroquiales, animando a la comunidad a vivir la fe con esperanza y alegría.",
+    "septiembre": "Septiembre es un mes de profunda reflexión mariana, especialmente en la memoria de Nuestra Señora de los Dolores. Para la Hermandad, es un tiempo de cercanía espiritual con la Madre Dolorosa y de acompañamiento a las familias de la parroquia.",
+    "octubre": "Octubre, mes del Rosario, es una oportunidad para que la Hermandad anime la oración comunitaria y fortalezca la devoción mariana. Se promueven espacios de encuentro y misión dentro de la parroquia.",
+    "noviembre": "En noviembre, la Hermandad recuerda con cariño y oración a los hermanos difuntos. Es un mes para agradecer su legado, acompañar a las familias y renovar la esperanza en Cristo Resucitado.",
+    "diciembre": "Diciembre es un mes de alegría y preparación espiritual. La Hermandad acompaña a la parroquia en el Adviento y en la celebración del nacimiento del Señor, promoviendo la unidad, la caridad y el espíritu de servicio."
+  },
+
+  "2027-01-03": [
+    {
+      "titulo": "Primer Asamblea General",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    }
+  ],
+
+  "2027-01-06": [
+    {
+      "titulo": "Epifanía Del Señor",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La manifestación de Jesús al mundo, representada por la visita de los Reyes Magos, reconociendo a Cristo como luz y salvación universal."
+    },
+    {
+      "titulo": "Día De La Virgen De Los Remedios",
+      "hora": "06:00:00 p. m.",
+      "descripcion": "Procesión de nuestra Señora De Los Remedios, en la ciudad de Santa María."
+    }
+  ],
+
+  "2027-01-11": [
+    {
+      "titulo": "Bautismo Del Señor",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "El Bautismo del Señor recuerda el momento en que Jesús fue bautizado en el río Jordán, manifestándose como Hijo amado de Dios e iniciando públicamente su misión salvadora."
+    }
+  ],
+
+  "2027-01-22": [
+    {
+      "titulo": "Excursión a Guatemala 1° Día",
+      "hora": "07:00:00 p. m.",
+      "descripcion": "Primer día y salida de la excursión a la ciudad de Esquipulas, Guatemala."
+    }
+  ],
+
+  "2027-01-23": [
+    {
+      "titulo": "Excursión a Guatemala 2° Día",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "Segundo día y estadía en la ciudad de Esquipulas, Guatemala."
+    }
+  ],
+
+  "2027-01-24": [
+    {
+      "titulo": "Excursión a Guatemala 3° Día",
+      "hora": "00:00:00 a. m. - 08:00:00 p. m.",
+      "descripcion": "Tercer día y salida de la ciudad de Esquipulas, Guatemala para El Salvador, terminando así la excursión."
+    }
+  ],
+
+  "2027-02-02": [
+    {
+      "titulo": "Virgen De Candelaria",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "Procesión de nuestra Señora De Candelaria, en la ciudad de Jucuaran."
+    },
+    {
+      "titulo": "Peregrinación en excurción",
+      "hora": "02:00:00 p. m. - 11:59:59 p. m.",
+      "descripcion": "Pregregrinación al templo de nuestra Señora De Candelaria, en la ciudad de Jucuaran."
+    }
+  ],
+
+  "2027-02-07": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    },
+    {
+      "titulo": "Retiro Espiritual",
+      "hora": "07:00:00 a. m. - 05:00:00 p. m.",
+      "descripcion": "Retiro espiritual de la Hermandad, como preparación para el inicio del servicio durante la cuaresma."
+    }
+  ],
+
+  "2027-02-09": [
+    {
+      "titulo": "Besa Pies",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra el tradicional Besa Pies, un acto de profunda devoción en el que la comunidad honra a Jesús crucificado, expresando gratitud, humildad y renovación espiritual."
+    }
+  ],
+
+  "2027-02-10": [
+    {
+      "titulo": "Miércoles de Ceniza",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia inicia el camino cuaresmal con la imposición de ceniza, invitando a la comunidad a la conversión, la oración y la preparación espiritual hacia la Pascua del Señor."
+    },
+    {
+      "titulo": "Venta de Tortas de Pescado",
+      "hora": "07:00:00 a. m. - 05:00:00 p. m.",
+      "descripcion": "La Hermandad realiza la venta de tortas de pescado durante el Miércoles de Ceniza para recaudar fondos destinados al fortalecimiento de las actividades parroquiales y comunitarias."
+    }
+  ],
+
+  "2027-02-12": [
+    {
+      "titulo": "Primer Viernes de Cuaresma",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "Nuestra Hermandad vive el primer viernes cuaresmal con espíritu de penitencia, reflexionando sobre el amor de Cristo y fortaleciendo la preparación comunitaria hacia la Semana Santa."
+    }
+  ],
+
+  "2027-02-19": [
+    {
+      "titulo": "Segundo Viernes de Cuaresma",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad parroquial continúa su camino de conversión en este segundo viernes de Cuaresma, renovando el compromiso de oración, sacrificio y servicio fraterno."
+    }
+  ],
+
+  "2027-02-20": [
+    {
+      "titulo": "Ornato del templo - (Tentativo)",
+      "hora": "00:00:00 a. m. a 11:59:59 p. m.",
+      "descripcion": "El grupo de la Hermandad realiza la limpieza del templo y el arreglo de flores para las misas del domingo; las flores permanecerán toda la semana."
+    }
+  ],
+
+  "2027-02-26": [
+    {
+      "titulo": "Tercer Viernes de Cuaresma",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "Celebramos el tercer viernes de Cuaresma meditando el camino de Jesús hacia la cruz, fortaleciendo nuestra fe y acompañando espiritualmente a la Hermandad en su misión."
+    }
+  ],
+
+  "2027-03-05": [
+    {
+      "titulo": "Cuarto Viernes de Cuaresma",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia vive el cuarto viernes cuaresmal como un momento de renovación interior, invitando a profundizar en la misericordia y el amor que Cristo entrega por nosotros."
+    }
+  ],
+
+  "2027-03-07": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    },
+    {
+      "titulo": "Procesión de los Niños",
+      "hora": "3:00 p. m.",
+      "descripcion": "La Hermandad realiza la Procesión de los Niños, animando a los más pequeños a crecer en la fe y a integrarse con alegría en la vida parroquial."
+    }
+  ],
+
+  "2027-03-12": [
+    {
+      "titulo": "Quinto Viernes de Cuaresma",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "Nuestra Hermandad conmemora el quinto viernes de Cuaresma reflexionando sobre la entrega de Jesús, preparando el corazón para los días santos que se acercan."
+    }
+  ],
+
+  "2027-03-19": [
+    {
+      "titulo": "Sexto Viernes de Cuaresma",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad celebra el último viernes de Cuaresma antes de Semana Santa, meditando el sacrificio de Cristo y disponiéndose espiritualmente para acompañarlo en su pasión."
+    }
+  ],
+
+  "2027-03-21": [
+    {
+      "titulo": "Domingo de Ramos",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra la entrada triunfal de Jesús a Jerusalén, iniciando con alegría y devoción la Semana Santa que nuestra Hermandad vive con profundo fervor."
+    }
+  ],
+
+  "2027-03-22": [
+    {
+      "titulo": "Lunes Santo",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "Nuestra comunidad reflexiona sobre los últimos días de Jesús antes de su pasión, fortaleciendo la fe y preparando el corazón para los misterios que acompañaremos esta semana."
+    }
+  ],
+
+  "2027-03-23": [
+    {
+      "titulo": "Martes Santo",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia medita los anuncios de entrega y fidelidad de Jesús, invitando a la Hermandad a caminar con Él en silencio, oración y compromiso fraterno."
+    }
+  ],
+
+  "2027-03-24": [
+    {
+      "titulo": "Miércoles Santo",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "Celebramos el Miércoles Santo contemplando la entrega de Cristo y disponiéndonos a vivir con devoción el Triduo Pascual, centro de nuestra fe y tradición parroquial."
+    }
+  ],
+
+  "2027-03-25": [
+    {
+      "titulo": "Jueves Santo",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia conmemora la Última Cena, la institución de la Eucaristía y el mandamiento del amor, iniciando el Triduo Pascual con profundo recogimiento y gratitud."
+    }
+  ],
+
+  "2027-03-26": [
+    {
+      "titulo": "Viernes Santo",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "Nuestra Hermandad acompaña con solemnidad la pasión y muerte del Señor, viviendo un día de silencio, oración y profundo respeto por el sacrificio redentor de Cristo."
+    }
+  ],
+
+  "2027-03-27": [
+    {
+      "titulo": "Sábado Santo",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad permanece en silencio junto al sepulcro del Señor, esperando con fe la luz de la Resurrección y preparando el corazón para la celebración pascual."
+    }
+  ],
+
+  "2027-03-28": [
+    {
+      "titulo": "Domingo de Resurrección",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "Celebramos con alegría la Resurrección del Señor, renovando la esperanza de nuestra parroquia y fortaleciendo la misión de la Hermandad al servicio de Cristo resucitado."
+    }
+  ],
+
+  "2027-04-04": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    },
+    {
+      "titulo": "Procesión de la Divina Misericordia",
+      "hora": "3:00 p. m.",
+      "descripcion": "La parroquia celebra la Procesión de la Divina Misericordia, confiando en el amor compasivo del Señor y pidiendo su gracia para nuestras familias y la Hermandad."
+    }
+  ],
+
+  "2027-04-25": [
+    {
+      "titulo": "Ornato del templo - (Tentativo)",
+      "hora": "00:00:00 a. m. a 11:59:59 p. m.",
+      "descripcion": "El grupo de la Hermandad realiza la limpieza del templo y el arreglo de flores para las misas del domingo; las flores permanecerán toda la semana."
+    }
+  ],
+
+  "2027-05-01": [
+    {
+      "titulo": "Inicio del Mes de la Virgen María - Rosario de Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La parroquia inicia el mes dedicado a la Virgen María con el Santo Rosario de Aurora, ofreciendo nuestras intenciones y agradecimientos a la Madre del Señor."
+    },
+    {
+      "titulo": "Inicio del Mes de la Virgen María - Rosario Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "La comunidad se reúne para iniciar el mes mariano con el rezo del Santo Rosario, fortaleciendo la devoción y el amor a nuestra Madre Santísima."
+    }
+  ],
+
+  "2027-05-02": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    }
+  ],
+
+  "2027-05-03": [
+    {
+      "titulo": "Día de la Cruz",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra el Día de la Cruz adornando con fe y alegría los altares, agradeciendo a Dios por la vida y pidiendo bendiciones para nuestros hogares."
+    }
+  ],
+
+  "2027-05-05": [
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario de Aurora, ofreciendo este momento de oración por las necesidades de la comunidad y el fortalecimiento espiritual del grupo."
+    },
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "4:30 p. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el rezo del Rosario vespertino, honrando a la Virgen María y animando a la comunidad a vivir la devoción mariana."
+    }
+  ],
+
+  "2027-05-12": [
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario de Aurora, ofreciendo este momento de oración por las necesidades de la comunidad y el fortalecimiento espiritual del grupo."
+    },
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "4:30 p. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el rezo del Rosario vespertino, honrando a la Virgen María y animando a la comunidad a vivir la devoción mariana."
+    }
+  ],
+
+  "2027-05-13": [
+    {
+      "titulo": "Día de la Virgen de Fátima",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia honra a la Virgen de Fátima, confiando en su intercesión maternal y renovando la devoción que tantos fieles mantienen con profundo amor."
+    }
+  ],
+
+  "2027-05-15": [
+    {
+      "titulo": "Vigilia de Pentecostés",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad se reúne en oración para pedir la venida del Espíritu Santo, fortaleciendo la fe y preparando el corazón para la solemnidad de Pentecostés."
+    }
+  ],
+
+  "2027-05-16": [
+    {
+      "titulo": "Venta de pupusas",
+      "hora": "05:00:00 a. m. a 12:00:00 p. m.",
+      "descripcion": "Venta de pupusas para recaudar fondos exclusivamente para el grupo de la Hermandad durante las misas de la mañana."
+    }
+  ],
+
+  "2027-05-19": [
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario de Aurora, ofreciendo este momento de oración por las necesidades de la comunidad y el fortalecimiento espiritual del grupo."
+    },
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "4:30 p. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el rezo del Rosario vespertino, honrando a la Virgen María y animando a la comunidad a vivir la devoción mariana."
+    }
+  ],
+
+  "2027-05-24": [
+    {
+      "titulo": "Aniversario del Comedor María Auxiliadora",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra un año más del Comedor María Auxiliadora, obra dedicada a servir con amor a los más necesitados y reflejar la misericordia de Cristo."
+    }
+  ],
+
+  "2027-05-26": [
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario de Aurora, ofreciendo este momento de oración por las necesidades de la comunidad y el fortalecimiento espiritual del grupo."
+    },
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "4:30 p. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el rezo del Rosario vespertino, honrando a la Virgen María y animando a la comunidad a vivir la devoción mariana."
+    }
+  ],
+
+  "2027-05-27": [
+    {
+      "titulo": "Misa de Celebración 51° Aniversario de la Hermandad",
+      "hora": "10:00:00 a. m. - 06:30:00 p. Sm.",
+      "descripcion": "La Hermandad del Santo Entierro de Cristo celebra 50 años de servicio, fe y tradición, agradeciendo a Dios por su guía y a la comunidad por su apoyo. llevando a cabo, misa y proseción"
+    }
+  ],
+
+  "2027-05-30": [
+    {
+      "titulo": "Corpus Christi",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra Corpus Christi adorando a Jesús Sacramentado y proclamando con fe su presencia viva en la Eucaristía, centro de nuestra vida cristiana."
+    }
+  ],
+
+  "2027-05-31": [
+    {
+      "titulo": "Solemnidad de la Santísima Trinidad",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra la Santísima Trinidad, reconociendo el amor del Padre, la gracia del Hijo y la fuerza del Espíritu Santo en nuestra vida comunitaria."
+    },
+    {
+      "titulo": "Clausura del Mes de la Virgen María",
+      "hora": "4:30 p. m.",
+      "descripcion": "La comunidad concluye el mes mariano agradeciendo a la Virgen por su protección y presentando nuestras intenciones en un acto de fe y devoción."
+    },
+    {
+      "titulo": "Santo Rosario",
+      "hora": "5:30 a. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el rezo del Rosario matutino, honrando a la Virgen María y animando a la comunidad a vivir la devoción mariana."
+    },
+    {
+      "titulo": "Santo Rosario",
+      "hora": "4:30 p. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el rezo del Rosario vespertino, honrando a la Virgen María y animando a la comunidad a vivir la devoción mariana."
+    }
+  ],
+
+  "2027-06-01": [
+    {
+      "titulo": "Inicio de los 33 Días en Honor al Sagrado Corazón de Jesús - Rosario de Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La parroquia inicia los 33 días dedicados al Sagrado Corazón de Jesús con el Rosario de Aurora, ofreciendo nuestras intenciones y pidiendo bendiciones para toda la comunidad."
+    },
+    {
+      "titulo": "Inicio de los 33 Días en Honor al Sagrado Corazón de Jesús - Rosario Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "La comunidad se reúne para comenzar los 33 días en honor al Sagrado Corazón de Jesús con el Rosario vespertino, confiando nuestras vidas a su amor misericordioso."
+    }
+  ],
+
+  "2027-06-02": [
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario al Sagrado Corazón de Jesús, ofreciendo este momento de oración por la unidad, el servicio y las necesidades de la comunidad parroquial."
+    },
+    {
+      "titulo": "Rosario de la Hermandad - Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el Rosario vespertino, animando a la comunidad a vivir la devoción al Sagrado Corazón con fe y entrega."
+    }
+  ],
+
+  "2027-06-06": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    },
+    {
+      "titulo": "Celebracíon del 51° Aniversario de la Hermandad -- (Tentativo)",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La Hermandad del Santo Entierro de Cristo celebra 50 años de servicio, fe y tradición, agradeciendo a Dios por su guía y a la comunidad por su apoyo."
+    }
+  ],
+
+  "2027-06-07": [
+    {
+      "titulo": "Solemnidad del Sagrado Corazón de Jesús",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra la solemnidad del Sagrado Corazón de Jesús, confiando en su amor misericordioso y renovando nuestra entrega como comunidad de fe."
+    }
+  ],
+
+  "2027-06-08": [
+    {
+      "titulo": "Inmaculado Corazón de María",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad honra el Inmaculado Corazón de María, modelo de amor y entrega, pidiendo su intercesión maternal por nuestras familias y por la Hermandad."
+    }
+  ],
+
+  "2027-06-09": [
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario al Sagrado Corazón de Jesús, ofreciendo este momento de oración por la unidad, el servicio y las necesidades de la comunidad parroquial."
+    },
+    {
+      "titulo": "Rosario de la Hermandad - Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el Rosario vespertino, animando a la comunidad a vivir la devoción al Sagrado Corazón con fe y entrega."
+    }
+  ],
+
+  "2027-06-16": [
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario al Sagrado Corazón de Jesús, ofreciendo este momento de oración por la unidad, el servicio y las necesidades de la comunidad parroquial."
+    },
+    {
+      "titulo": "Rosario de la Hermandad - Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el Rosario vespertino, animando a la comunidad a vivir la devoción al Sagrado Corazón con fe y entrega."
+    }
+  ],
+
+  "2027-06-17": [
+    {
+      "titulo": "Día del Padre",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia felicita y bendice a todos los padres, agradeciendo su entrega y pidiendo al Señor que fortalezca su misión en el hogar y la comunidad."
+    }
+  ],
+
+  "2027-06-20": [
+    {
+      "titulo": "Ornato del templo - (Tentativo)",
+      "hora": "00:00:00 a. m. a 11:59:59 p. m.",
+      "descripcion": "El grupo de la Hermandad realiza la limpieza del templo y el arreglo de flores para las misas del domingo; las flores permanecerán toda la semana."
+    }
+  ],
+
+  "2027-06-22": [
+    {
+      "titulo": "Día del Maestro",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La Hermandad celebra a los maestros que forman parte de nuestra comunidad, agradeciendo su servicio, vocación y dedicación al crecimiento humano y espiritual."
+    }
+  ],
+
+  "2027-06-23": [
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario al Sagrado Corazón de Jesús, ofreciendo este momento de oración por la unidad, el servicio y las necesidades de la comunidad parroquial."
+    },
+    {
+      "titulo": "Rosario de la Hermandad - Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el Rosario vespertino, animando a la comunidad a vivir la devoción al Sagrado Corazón con fe y entrega."
+    }
+  ],
+
+  "2027-06-30": [
+    {
+      "titulo": "Rosario de la Hermandad",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario al Sagrado Corazón de Jesús, ofreciendo este momento de oración por la unidad, el servicio y las necesidades de la comunidad parroquial."
+    },
+    {
+      "titulo": "Rosario de la Hermandad - Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "Delegados de la Hermandad acompañan el Rosario vespertino, animando a la comunidad a vivir la devoción al Sagrado Corazón con fe y entrega."
+    }
+  ],
+
+  "2027-07-04": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    }
+  ],
+
+  "2027-07-03": [
+    {
+      "titulo": "Clausura de los 33 Días en Honor al Sagrado Corazón de Jesús - Rosario de Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La parroquia concluye los 33 días dedicados al Sagrado Corazón de Jesús con el Rosario de Aurora, agradeciendo su amor y ofreciendo nuestras vidas a su corazón misericordioso."
+    },
+    {
+      "titulo": "Clausura de los 33 Días en Honor al Sagrado Corazón de Jesús - Rosario Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "La comunidad se reúne para cerrar los 33 días en honor al Sagrado Corazón de Jesús con el Rosario vespertino, renovando nuestra fe y confianza en su presencia en medio de nosotros."
+    }
+  ],
+
+  "2027-07-16": [
+    {
+      "titulo": "Fiesta Patronal en Honor a Nuestra Señora del Carmen",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra con devoción a Nuestra Señora del Carmen, patrona de nuestra comunidad, agradeciendo su protección maternal y su intercesión constante."
+    }
+  ],
+
+  "2027-07-18": [
+    {
+      "titulo": "Excursión a la Iglesia de Santa Ana",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La Hermandad realiza una excursión a la Iglesia de Santa Ana con el propósito de recaudar fondos para fortalecer sus actividades y el servicio comunitario."
+    }
+  ],
+
+  "2027-07-25": [
+    {
+      "titulo": "Santiago Apóstol - Fiestas Patronales Diocesanas",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La diócesis celebra a Santiago Apóstol, patrono diocesano, invitando a la comunidad a participar con fe y alegría en las festividades litúrgicas y comunitarias."
+    }
+  ],
+
+  "2027-08-01": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    }
+  ],
+
+  "2027-08-05": [
+    {
+      "titulo": "La Transfiguración del Señor",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad celebra la Transfiguración del Señor, contemplando la gloria de Cristo y renovando nuestra fe en su presencia viva entre nosotros."
+    }
+  ],
+
+  "2027-08-06": [
+    {
+      "titulo": "Divino Salvador del Mundo",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia honra al Divino Salvador del Mundo, titular de nuestra nación, pidiendo su bendición y protección para todas las familias."
+    }
+  ],
+
+  "2027-08-07": [
+    {
+      "titulo": "12° Aniversario de la Capilla de Adoración",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad celebra el 12° aniversario de la Capilla de Adoración, agradeciendo a Jesús Sacramentado por su presencia constante y por las gracias derramadas durante estos años."
+    }
+  ],
+
+  "2027-08-13": [
+    {
+      "titulo": "Inicio del Triduo de Rosarios de Aurora en Honor a la Asunción de la Virgen María",
+      "hora": "5:30 a. m.",
+      "descripcion": "La parroquia inicia el triduo de Rosarios de Aurora en honor a la Asunción de la Virgen María, ofreciendo nuestras intenciones a la Madre del Señor."
+    }
+  ],
+
+  "2027-08-14": [
+    {
+      "titulo": "San Maximiliano María Kolbe",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad recuerda a San Maximiliano María Kolbe, mártir de la caridad, ejemplo de entrega total a Dios y a los hermanos."
+    },
+    {
+      "titulo": "Segundo Día del Triduo de Rosarios de Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La parroquia continúa el triduo de Rosarios de Aurora en honor a la Asunción de la Virgen María, pidiendo su intercesión maternal."
+    }
+  ],
+
+  "2027-08-15": [
+    {
+      "titulo": "Asunción de la Virgen María",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra la solemnidad de la Asunción de la Virgen María, elevando nuestras oraciones a la Madre de Dios que reina en el cielo."
+    },
+    {
+      "titulo": "Tercer Día del Triduo de Rosarios de Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La comunidad concluye el triduo de Rosarios de Aurora en honor a la Asunción de la Virgen María, agradeciendo su protección y amor maternal."
+    },
+    {
+      "titulo": "Ornato del templo - (Tentativo)",
+      "hora": "00:00:00 a. m. a 11:59:59 p. m.",
+      "descripcion": "El grupo de la Hermandad realiza la limpieza del templo y el arreglo de flores para las misas del domingo; las flores permanecerán toda la semana."
+    }
+  ],
+
+  "2027-09-05": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    },
+    {
+      "titulo": "Santa Teresa de Calcuta",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad recuerda a Santa Teresa de Calcuta, ejemplo de servicio, humildad y amor a los más necesitados."
+    },
+    {
+      "titulo": "Juegos Mecánicos — Día 1",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Inicio de la jornada de juegos mecánicos para recaudar fondos en beneficio de la Hermandad del Santo Entierro de Cristo."
+    }
+  ],
+
+  "2027-09-06": [
+    {
+      "titulo": "Juegos Mecánicos — Día 2",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Segundo día de juegos mecánicos para apoyar las actividades y proyectos de la Hermandad."
+    }
+  ],
+
+  "2027-09-07": [
+    {
+      "titulo": "Juegos Mecánicos — Día 3",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Tercer día de juegos mecánicos para recaudar fondos destinados al servicio comunitario de la Hermandad."
+    }
+  ],
+
+  "2027-09-08": [
+    {
+      "titulo": "Juegos Mecánicos — Día 4",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Cuarto día de juegos mecánicos en apoyo a las obras y actividades de la Hermandad."
+    }
+  ],
+
+  "2027-09-09": [
+    {
+      "titulo": "Juegos Mecánicos — Día 5",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Quinto día de juegos mecánicos para recaudar fondos para la Hermandad."
+    }
+  ],
+
+  "2027-09-10": [
+    {
+      "titulo": "Juegos Mecánicos — Día 6",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Sexto día de juegos mecánicos para apoyar las actividades de la Hermandad."
+    }
+  ],
+
+  "2027-09-11": [
+    {
+      "titulo": "Juegos Mecánicos — Día 7",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Séptimo día de juegos mecánicos para recaudar fondos para la Hermandad."
+    }
+  ],
+
+  "2027-09-12": [
+    {
+      "titulo": "Juegos Mecánicos — Día 8",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Octavo día de juegos mecánicos en beneficio de la Hermandad."
+    }
+  ],
+
+  "2027-09-13": [
+    {
+      "titulo": "Juegos Mecánicos — Día 9",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Noveno día de juegos mecánicos para apoyar las obras de la Hermandad."
+    }
+  ],
+
+  "2027-09-14": [
+    {
+      "titulo": "Juegos Mecánicos — Día 10",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Décimo día de juegos mecánicos para recaudar fondos para la Hermandad."
+    }
+  ],
+
+  "2027-09-15": [
+    {
+      "titulo": "Juegos Mecánicos — Día 11 (Clausura)",
+      "hora": "10:00:00 a. m. - 09:00:00 p. m.",
+      "descripcion": "Último día de juegos mecánicos, concluyendo la jornada de recaudación de fondos para la Hermandad del Santo Entierro de Cristo."
+    },
+    {
+      "titulo": "Procesión Dolores de María",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia acompaña la Procesión de los Dolores de María, meditando el sufrimiento de la Madre del Señor y su entrega amorosa."
+    }
+  ],
+
+  "2027-09-24": [
+    {
+      "titulo": "Nuestra Señora de las Mercedes",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra a Nuestra Señora de las Mercedes, pidiendo su intercesión y protección para todas las familias de la comunidad."
+    }
+  ],
+
+  "2027-10-01": [
+    {
+      "titulo": "Inicio del Mes Misionero - Rosario Misionero de Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La parroquia inicia el Mes Misionero con el Rosario Misionero de Aurora, ofreciendo nuestras intenciones por la evangelización y el servicio pastoral."
+    },
+    {
+      "titulo": "Inicio del Mes Misionero - Rosario Misionero Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "La comunidad se reúne para comenzar el Mes Misionero con el Rosario Misionero vespertino, pidiendo la guía del Espíritu Santo para toda la Iglesia."
+    }
+  ],
+
+  "2027-10-03": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    }
+  ],
+
+  "2027-10-04": [
+    {
+      "titulo": "San Francisco de Asís",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra a San Francisco de Asís, modelo de humildad, pobreza y amor por la creación."
+    }
+  ],
+
+  "2027-10-06": [
+    {
+      "titulo": "Rosario Misionero de la Hermandad - Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario Misionero de Aurora, ofreciendo oraciones por la unidad y la misión evangelizadora de la Iglesia."
+    },
+    {
+      "titulo": "Rosario Misionero de la Hermandad - Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "La comunidad se une al Rosario Misionero vespertino dirigido por la Hermandad, fortaleciendo la fe y el compromiso misionero."
+    }
+  ],
+
+  "2027-10-10": [
+    {
+      "titulo": "Ornato del templo - (Tentativo)",
+      "hora": "00:00:00 a. m. a 11:59:59 p. m.",
+      "descripcion": "El grupo de la Hermandad realiza la limpieza del templo y el arreglo de flores para las misas del domingo; las flores permanecerán toda la semana."
+    }
+  ],
+
+  "2027-10-13": [
+    {
+      "titulo": "Rosario Misionero de la Hermandad - Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario Misionero de Aurora, ofreciendo este momento de oración por las misiones y los misioneros del mundo."
+    },
+    {
+      "titulo": "Rosario Misionero de la Hermandad - Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "La comunidad participa en el Rosario Misionero vespertino, pidiendo la intercesión de la Virgen María para la obra evangelizadora."
+    }
+  ],
+
+  "2027-10-17": [
+    {
+      "titulo": "DOMUND - Domingo Mundial de las Misiones",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra el Domingo Mundial de las Misiones, orando por los misioneros y apoyando la labor evangelizadora de la Iglesia en todo el mundo."
+    },
+    {
+      "titulo": "Venta de pupusas",
+      "hora": "05:00:00 a. m. a 12:00:00 p. m.",
+      "descripcion": "Venta de pupusas para recaudar fondos exclusivamente para el grupo de la Hermandad durante las misas de la mañana."
+    }
+  ],
+
+  "2027-10-20": [
+    {
+      "titulo": "Rosario Misionero de la Hermandad - Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario Misionero de Aurora, ofreciendo oraciones por la misión de la Iglesia y la conversión de los corazones."
+    },
+    {
+      "titulo": "Rosario Misionero de la Hermandad - Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "La comunidad se reúne para el Rosario Misionero vespertino, fortaleciendo la fe y el espíritu misionero."
+    }
+  ],
+
+  "2027-10-27": [
+    {
+      "titulo": "Rosario Misionero de la Hermandad - Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La Hermandad dirige el Rosario Misionero de Aurora, ofreciendo este momento de oración por la misión evangelizadora de la Iglesia."
+    },
+    {
+      "titulo": "Rosario Misionero de la Hermandad - Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "La comunidad participa en el Rosario Misionero vespertino, pidiendo la intercesión de la Virgen María para la obra misionera."
+    }
+  ],
+
+  "2027-10-31": [
+    {
+      "titulo": "Clausura del Mes Misionero",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia concluye el Mes Misionero agradeciendo a Dios por la labor evangelizadora y renovando el compromiso de anunciar el Evangelio."
+    },
+    {
+      "titulo": "Clausura del Mes Misionero - Rosario Misionero de Aurora",
+      "hora": "5:30 a. m.",
+      "descripcion": "La comunidad concluye el Mes Misionero con el Rosario Misionero de Aurora, ofreciendo nuestras vidas al servicio del Evangelio."
+    },
+    {
+      "titulo": "Clausura del Mes Misionero - Rosario Misionero Vespertino",
+      "hora": "4:30 p. m.",
+      "descripcion": "La parroquia finaliza el Mes Misionero con el Rosario Misionero vespertino, agradeciendo la guía del Espíritu Santo en la misión de la Iglesia."
+    }
+  ],
+
+  "2027-11-01": [
+    {
+      "titulo": "Procesión de las Ánimas",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad acompaña la Procesión de las Ánimas, orando por todos los fieles difuntos y confiando en la misericordia de Dios."
+    }
+  ],
+
+  "2027-11-02": [
+    {
+      "titulo": "Conmemoración de Todos los Fieles Difuntos",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia ora por todos los fieles difuntos, pidiendo al Señor que los reciba en su presencia y conceda consuelo a sus familias."
+    }
+  ],
+
+  "2027-11-07": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    }
+  ],
+
+  "2027-11-12": [
+    {
+      "titulo": "Inicio del Trecenario en Honor a Santa Catarina de Alejandría",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad inicia el Trecenario en honor a Santa Catarina de Alejandría, preparándose espiritualmente para su fiesta patronal."
+    }
+  ],
+
+  "2027-11-16": [
+    {
+      "titulo": "Inicio de la Novena en Honor a Santa Catarina de Alejandría",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia comienza la Novena dedicada a Santa Catarina de Alejandría, pidiendo su intercesión y protección."
+    }
+  ],
+
+  "2027-11-21": [
+    {
+      "titulo": "Fiesta Patronal en Honor a Nuestra Señora de la Paz",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad celebra a Nuestra Señora de la Paz, patrona de la diócesis, agradeciendo su intercesión y protección maternal."
+    },
+    {
+      "titulo": "Ornato del templo - (Tentativo)",
+      "hora": "00:00:00 a. m. a 11:59:59 p. m.",
+      "descripcion": "El grupo de la Hermandad realiza la limpieza del templo y el arreglo de flores para las misas del domingo; las flores permanecerán toda la semana."
+    }
+  ],
+
+  "2027-11-22": [
+    {
+      "titulo": "Jesucristo Rey del Universo",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra la solemnidad de Jesucristo Rey del Universo, renovando la fe en Cristo como centro y Señor de nuestras vidas."
+    }
+  ],
+
+  "2027-11-25": [
+    {
+      "titulo": "125° Aniversario de Santa Catalina de Alejandría",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad honra a Santa Catalina de Alejandría, modelo de sabiduría y valentía cristiana."
+    },
+    {
+      "titulo": "Venta de Pupusas",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La Hermandad realiza una venta de pupusas en honor a Santa Catalina de Alejandría, apoyando las actividades parroquiales."
+    }
+  ],
+
+  "2027-12-03": [
+    {
+      "titulo": "San Francisco Javier",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra a San Francisco Javier, patrono de las misiones, ejemplo de entrega y evangelización."
+    }
+  ],
+
+  "2027-12-04": [
+    {
+      "titulo": "72º Aniversario de la Diócesis",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La diócesis celebra un año más de misión pastoral, agradeciendo a Dios por su guía y protección."
+    }
+  ],
+
+  "2027-12-05": [
+    {
+      "titulo": "Asamblea General de la Hermandad",
+      "hora": "10:00:00 a. m.",
+      "descripcion": "Asamblea general mensual de la Hermandad, fortaleciendo la unidad, organización y servicio comunitario."
+    }
+  ],
+
+  "2027-12-06": [
+    {
+      "titulo": "Triduo de Rosarios de Aurora en Honor a la Inmaculada Concepción - Primer Día",
+      "hora": "5:30 a. m.",
+      "descripcion": "La comunidad inicia el Triduo de Rosarios de Aurora en honor a la Inmaculada Concepción, ofreciendo nuestras intenciones a la Virgen María."
+    }
+  ],
+
+  "2027-12-07": [
+    {
+      "titulo": "Triduo de Rosarios de Aurora en Honor a la Inmaculada Concepción - Segundo Día",
+      "hora": "5:30 a. m.",
+      "descripcion": "La parroquia continúa el Triduo de Rosarios de Aurora en honor a la Inmaculada Concepción, pidiendo su intercesión maternal."
+    },
+    {
+      "titulo": "Procesión de la Inmaculada Concepción de María",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad acompaña la procesión en honor a la Inmaculada Concepción, celebrando su pureza y su amor maternal."
+    }
+  ],
+
+  "2027-12-08": [
+    {
+      "titulo": "Triduo de Rosarios de Aurora en Honor a la Inmaculada Concepción - Tercer Día",
+      "hora": "5:30 a. m.",
+      "descripcion": "La comunidad concluye el Triduo de Rosarios de Aurora en honor a la Inmaculada Concepción, agradeciendo su protección."
+    }
+  ],
+
+  "2027-12-12": [
+    {
+      "titulo": "Procesión de Nuestra Señora de Guadalupe",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia honra a Nuestra Señora de Guadalupe con una procesión llena de fe y devoción."
+    },
+    {
+      "titulo": "Venta de Pupusas",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La Hermandad realiza una venta de pupusas en honor a Nuestra Señora de Guadalupe, apoyando las actividades parroquiales."
+    }
+  ],
+
+  "2027-12-16": [
+    {
+      "titulo": "Inicio de la Novena en Honor a la Natividad del Señor",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia inicia la Novena de Navidad, preparándose espiritualmente para el nacimiento de Jesús."
+    }
+  ],
+
+  "2027-12-20": [
+    {
+      "titulo": "Pastorela y Villancicos",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad celebra la alegría de la Navidad con una pastorela y cantos tradicionales."
+    }
+  ],
+
+  "2027-12-24": [
+    {
+      "titulo": "Misa de Gallo",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La parroquia celebra la Misa de Gallo, dando la bienvenida al nacimiento del Salvador."
+    }
+  ],
+
+  "2027-12-25": [
+    {
+      "titulo": "Natividad del Señor",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad celebra el nacimiento de Jesús, luz del mundo y esperanza de la humanidad."
+    }
+  ],
+
+  "2027-12-27": [
+    {
+      "titulo": "29º Aniversario de Ordenación Sacerdotal de Monseñor Wiliam Ernesto Iraheta Rivera",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La diócesis felicita a Monseñor Wiliam Ernesto Iraheta Rivera en su aniversario sacerdotal, agradeciendo su servicio y entrega pastoral."
+    },
+    {
+      "titulo": "Convivio Navideño de la Hermandad",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La Hermandad celebra su convivio navideño, compartiendo en fraternidad y agradeciendo a Dios por un año más de servicio comunitario."
+    }
+  ],
+
+  "2027-12-31": [
+    {
+      "titulo": "Misa de Fin de Año",
+      "hora": "00:00:00 a. m. - 11:59:59 p. m.",
+      "descripcion": "La comunidad despide el año con una misa de acción de gracias, encomendando el nuevo año a la protección del Señor."
+    }
+  ]
+}

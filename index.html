@@ -1,426 +1,660 @@
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>HSECU</title>
-		<link
-			rel="stylesheet"
-			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-		/>
-		<link rel="stylesheet" href="CSS/colores.css" />
-		<link rel="stylesheet" href="CSS/estilos.css" />
-	</head>
-	<body>
-		<!-- Aquí se carga la vista de como queda el pdf -->
-		<div id="contenedor_pdf"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HSECU</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="CSS/colores.css" />
+    <link rel="stylesheet" href="CSS/estilos.css" />
+  </head>
+  <body>
+    <!-- Aquí se carga la vista de como queda el pdf -->
+    <div id="contenedor_pdf"></div>
 
-		<!-- NAVBAR -->
-		<header class="navbar">
-			<div class="navbar__logo">
-  <img src="IMG/logo_50_aniversario.png" alt="Logo Hermandad" />
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="navbar__logo">
+        <img src="IMG/logo_50_aniversario.png" alt="Logo Hermandad" />
+      </div>
+      <nav class="navbar__menu">
+        <ul>
+          <li><a href="#inicio">INICIO</a></li>
+          <li><a href="#donaciones">DONACIONES</a></li>
+          <li><a href="#recursos">RECURSOS</a></li>
+          <li><a href="#actividades">ULTIMAS ACTIVIDADES</a></li>
+          <li><a href="#calendario">CALENDARIO</a></li>
+          <li><a href="#noticias">NOTICIAS</a></li>
+          <li><a href="#contacto">CONTACTO</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <button class="navbar__search">
+          <i class="fas fa-search"></i> Buscar
+        </button>
 
-			</div>
-			<nav class="navbar__menu">
-				<ul>
-					<li><a href="#inicio">INICIO</a></li>
-					<li><a href="#recursos">RECURSOS</a></li>
-					<li><a href="#actividades">ULTIMAS ACTIVIDADES</a></li>
-					<li><a href="#calendario">CALENDARIO</a></li>
-					<li><a href="#noticias">NOTICIAS</a></li>
-					<li><a href="#contacto">CONTACTO</a></li>
-				</ul>
-			</nav>
-			<div class="navbar__actions">
-				<button class="navbar__search">
-					<i class="fas fa-search"></i> Buscar
-				</button>
+        <!--button class="navbar__studio">Studio</button-->
+      </div>
+    </header>
 
-				<!--button class="navbar__studio">Studio</button-->
-			</div>
-		</header>
+    <!-- SECCION DE INICIO -->
+    <section class="hero" id="inicio">
+      <div class="hero__content">
+        <h1>Hermandad Del Santo Entierro De Cristo, Usulután</h1>
+        <p>
+          Celebra cincuenta años de fe, servicio y tradición. Medio siglo
+          acompañando el misterio de la Pasión del Señor, custodiando con
+          devoción la imagen del Cristo Yacente y guiando a generaciones de
+          familias en un camino de oración, silencio y entrega.
+        </p>
+        <button
+          class="hero__cta"
+          onclick="abrirOverlay('<h1>Título</h1><p>Contenido dinámico aquí</p>')"
+        >
+          Conoce más de nuestra historia
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
 
-		<!-- SECCION DE INICIO -->
-		<section class="hero" id="inicio">
-			<div class="hero__content">
-				<h1>Hermandad Del Santo Entierro De Cristo, Usulután</h1>
-				<p>
-					Celebra cincuenta años de fe, servicio y tradición. Medio
-					siglo acompañando el misterio de la Pasión del Señor,
-					custodiando con devoción la imagen del Cristo Yacente y
-					guiando a generaciones de familias en un camino de oración,
-					silencio y entrega.
-				</p>
-				<button
-					class="hero__cta"
-					onclick="abrirOverlay('<h1>Título</h1><p>Contenido dinámico aquí</p>')"
-				>
-					Conoce más de nuestra historia
-					<i class="fa-solid fa-arrow-right"></i>
-				</button>
-			</div>
+      <div class="hero__grid">
+        <div class="hero__image hero__image--large"></div>
+        <div class="hero__image hero__image--large_2"></div>
+        <div class="hero__image hero__image--small"></div>
+      </div>
+    </section>
 
-			<div class="hero__grid">
-				<div class="hero__image hero__image--large"></div>
-				<div class="hero__image hero__image--large_2"></div>
-				<div class="hero__image hero__image--small"></div>
-			</div>
-		</section>
+    <!-- SECCION DE DONACIONES -->
+    <section class="section" id="donaciones">
+      <div class="section__header">
+        <h2>Transparencia & Donaciones</h2>
+        <button class="btn_verMas" id="btnVerTodo_donaciones">
+          Ver historial completo
+        </button>
+      </div>
 
-		<!-- SECCION DE RECURSOS -->
-		<section class="section" id="recursos">
-			<div class="section__header">
-				<h2>Recursos</h2>
-				<button class="btn_verMas" id="btnVerTodo_recursos">
-					Ver todo
-					<i class="fa-solid fa-arrow-right"></i>
-				</button>
-			</div>
+      <!-- Resumen rápido de transparencia (se calculará solo con el JSON) -->
+      <div class="donaciones__resumen">
+        <div class="resumen__card">
+          <span class="resumen__label">Aportes Económicos (2026)</span>
+          <h3 class="resumen__valor" id="totalEfectivoDonado">$0.00</h3>
+          <p class="resumen__detalle">100% respaldado con recibos y facturas</p>
+        </div>
 
-			<nav class="btns_categories" id="categorias_recursos">
-				<button data-cat="andas">Andas</button>
-				<button data-cat="vestidos">Vestidos</button>
-				<button data-cat="estandartes">Estandartes</button>
-				<button data-cat="velas">Velas</button>
-				<button data-cat="otros" class="active">Otros</button>
-			</nav>
+        <div class="resumen__card">
+          <span class="resumen__label">Ofrendas en Especie</span>
+          <h3 class="resumen__valor" id="totalOfrendasEspecie">0 Ofrendas</h3>
+          <p class="resumen__detalle">Altar, procesión, ajuar y víveres</p>
+        </div>
 
-			<div class="resources__grid" id="recursos_grid">
-				<!-- Aquí se cargan desde JS -->
-			</div>
-		</section>
+        <div class="resumen__card">
+          <span class="resumen__label">Gastos & Egresos</span>
+          <h3 class="resumen__valor" id="totalOfrendasEspecie">0 Egresos</h3>
+          <p class="resumen__detalle">
+            Compras, Ornato, Altar, procesión, ajuar y víveres
+          </p>
+        </div>
 
-		<!-- SECCION DE ACTIVIDADES -->
-		<section class="section" id="actividades">
-			<div class="section__header">
-				<h2>Ultimas Actividades</h2>
-				<button class="btn_verMas" id="btnVerTodo_actividades">
-					Ver todo
-					<i class="fa-solid fa-arrow-right"></i>
-				</button>
-			</div>
+        <div class="resumen__card">
+          <span class="resumen__label">Estado de Rendición</span>
+          <h3 class="resumen__valor resumen__valor--ok">Al Día</h3>
+          <p class="resumen__detalle">Libro abierto para toda la comunidad</p>
+        </div>
+      </div>
 
-			<div class="video-layout" id="videoLayout">
-				<!-- Aqui se crean desde JS -->
-			</div>
-		</section>
+      <!-- Filtros de las 4 categorías -->
+      <div class="btns_categories" id="categorias_donaciones">
+        <button data-cat="todas" class="active">Todas</button>
+        <button data-cat="economicos">Aportes Económicos</button>
+        <button data-cat="altar">Altar y Procesión</button>
+        <button data-cat="ajuar">Ajuar y Patrimonio</button>
+        <button data-cat="viveres">Víveres y Logística</button>
+        <button data-cat="gastos">Gastos & Egresos</button>
+      </div>
 
-		<!-- SECCION DE CALENDARIO -->
-		<section class="section" id="calendario">
-			<div class="section__header">
-				<h2>Calendario de actividades</h2>
-				<input
-					type="text"
-					class="buscar_calendario"
-					placeholder=" Buscar"
-				/>
-			</div>
+      <!-- Grid de 8 tarjetas (4 columnas x 2 filas) -->
+      <div class="donaciones__grid" id="donaciones_grid">
+        <!-- Ejemplo visual de cómo lucirá cada tarjeta (luego se llenará desde JSON) -->
+        <!-- 1. Aportes Económicos (Ingreso) -->
+        <article class="donacion__card">
+          <div class="donacion__header">
+            <span class="donacion__recibo">#REC-001</span>
+            <span class="donacion__fecha">02 Nov 2026</span>
+          </div>
 
-			<nav class="btns_categories">
-				<button class="active">Mes Actual</button>
-				<button>Día Actual</button>
-				<button>Actuales <span>7</span> días</button>
-				<button>Proximos <span>7</span> días</button>
-				<button>Proximos <span>15</span> días</button>
-				<button>Proximo mes</button>
-				<button id="btnDescargarPDF">
-					Descargar en PDF
-					<i class="fa-solid fa-download"></i>
-				</button>
-			</nav>
+          <span class="donacion__badge badge--economicos"
+            >Aportes Económicos</span
+          >
+          <h4 class="donacion__monto">$50.00 USD</h4>
+          <p class="donacion__donante">
+            <strong>Donante:</strong> Familia Rodríguez López
+          </p>
+          <p class="donacion__desc">
+            Aporte económico destinado para el mantenimiento eléctrico e
+            iluminación LED del anda.
+          </p>
 
-			<div class="calendar__container">
-				<div class="calendar__picker">
-					<div class="calendar__actions">
-						<button class="mes_anterior">
-							<i class="fa-solid fa-arrow-left"></i>
-						</button>
-						<h3>Diciembre 2025</h3>
-						<button class="mes_siguiente">
-							<i class="fa-solid fa-arrow-right"></i>
-						</button>
-					</div>
-					<div class="calendar_day_grid">
-						<h5>Dom.</h5>
-						<h5>Lun.</h5>
-						<h5>Mar.</h5>
-						<h5>Mie.</h5>
-						<h5>Jue.</h5>
-						<h5>Vie.</h5>
-						<h5>Sab.</h5>
-					</div>
-					<div class="calendar__grid" id="calendar__grid">
-						<!-- Aqui se generan los días desde JS -->
-					</div>
-				</div>
+          <div class="donacion__footer">
+            <span class="donacion__estado estado--ok"
+              >✔ Ingresado a Caja (Recibo #001)</span
+            >
+          </div>
+        </article>
 
-				<div class="calendar__progress">
-					<h2>Actividades</h2>
-					<div class="actividades">
-						<!-- Aqui se generan los días desde JS -->
-					</div>
-				</div>
-			</div>
-		</section>
+        <!-- 2. Ajuar y Patrimonio (Ingreso en especie) -->
+        <article class="donacion__card">
+          <div class="donacion__header">
+            <span class="donacion__recibo">#REC-002</span>
+            <span class="donacion__fecha">08 Nov 2026</span>
+          </div>
 
-		<!-- SECCION DE NOTICIAS Y COMENTARIOS -->
-		<section class="section" id="noticias">
-			<div class="section__header">
-				<h2>Noticias</h2>
-			</div>
+          <span class="donacion__badge badge--ajuar">Ajuar y Patrimonio</span>
+          <h4 class="donacion__monto">1 Túnica Bordada</h4>
+          <p class="donacion__donante">
+            <strong>Donante:</strong> María Elena Gómez
+          </p>
+          <p class="donacion__desc">
+            Túnica morada confeccionada en terciopelo con detalles en hilo
+            dorado para Jesús Nazareno.
+          </p>
 
-			<div class="comment__layout">
-				<div class="comment__text">
-					<h3>
-						Padre Humberto Portillo Párroco de Santa Catalina de
-						Alejandría
-					</h3>
-					<p class="comment__location">Usulután, El Salvador</p>
-					<p class="comment__stars">★★★★★</p>
-					<h4>Una Hermandad Fundada Por Un Santo.</h4>
-					<p>
-						La presencia de la hermandad en la parroquia es una
-						bendición de Dios. Es un grupo que trabaja todos los
-						días y en toda actividad parroquial, no solo por tiempo,
-						sino al servicio de la comunidad. Llama a todos a
-						participar y colaborar en el misterio de Jesucristo a
-						través de la religiosidad popular y de las imágenes de
-						las procesiones que ayudan a vivir mejor la fe,
-						identificándonos con nuestra cultura y manera propia de
-						vivirla. En 49 años de vida han tenido experiencias
-						bonitas y también cosas que corregir, pero han
-						perseverado y siguen caminando, incorporando nuevos
-						miembros. La hermandad ha ayudado a formar otras en
-						diferentes parroquias y ha fortalecido la pastoral en
-						lugares donde no existía. Se tuvo la bendición de
-						participar en la canonización de Monseñor Romero, con la
-						presencia del Papa Francisco, quien bendijo la primera
-						acta con la firma y sello de San Óscar Romero. No todos
-						los grupos tienen la bendición de tener como fundador a
-						un santo, y la hermandad del Santo Entierro de la
-						parroquia la tiene, con un fundador que hoy es santo y
-						que intercede para que continúe esta obra en la
-						parroquia.
-					</p>
-				</div>
+          <div class="donacion__footer">
+            <span class="donacion__estado estado--inventario"
+              >✔ En Inventario (Código V-14)</span
+            >
+          </div>
+        </article>
 
-				<div
-					class="comment__image"
-					onclick="abrirOverlay('<img src=\'IMG/noticias/49_anios_HSEC.jpg\' style=\'width:100%; height:auto;\'>')"
-				></div>
+        <!-- 3. Gastos y Compras (Refrigerio Reunión de Consejo) -->
+        <article class="donacion__card donacion__card--gasto">
+          <div class="donacion__header">
+            <span class="donacion__recibo">#EGR-001</span>
+            <span class="donacion__fecha">12 Nov 2026</span>
+          </div>
 
-				<div class="comment__media">
-					<div class="comment__video">
-						<div class="video_container">
-							<video
-								id="video_noticias"
-								src="IMG/noticias/49_anios_HSEC.mp4"
-								controls
-								preload="metadata"
-								poster="IMG/noticias/49_anios_HSEC_vp.jpg"
-							></video>
-						</div>
-					</div>
-					<p>
-						Con motivo de los 49 años de nuestra Hermandad, se
-						celebró una solemne misa en acción de gracias a Dios por
-						su guía y fidelidad a lo largo de este camino. Este
-						aniversario nos llena de esperanza y nos prepara para
-						las bodas de oro: que los 50 años no sean solo una
-						celebración, sino el inicio de una nueva etapa e imagen
-						renovada para el bien y fortalecimiento de la Hermandad.
-					</p>
-					<button
-						class="btn_verMas"
-						onclick="window.open('https://www.facebook.com/100064439209761/videos/24435546616048674','_blank')"
-					>
-						Ir a la publicacion en Facebook
-						<i class="fa-solid fa-arrow-right"></i>
-					</button>
-				</div>
-			</div>
-		</section>
+          <span class="donacion__badge badge--gastos">Gastos y Egresos</span>
+          <h4 class="donacion__monto">-$18.50 USD</h4>
+          <p class="donacion__donante">
+            <strong>Responsable:</strong> Comisión de Tesorería
+          </p>
+          <p class="donacion__desc">
+            Refrigerio para reunión ordinaria del Consejo Directivo de la
+            Hermandad (pan dulce, café y agua).
+          </p>
 
-		<!-- CONTACTO -->
-		<section class="section" id="contacto">
-			<div class="section__header">
-				<h2>Contactanos</h2>
-			</div>
-			<div class="contact__grid">
-				<!-- Columna izquierda -->
-				<div class="contact__info">
-					<h1>
-						Intenciones, agradecimientos y ofrendas para la
-						Hermandad
-					</h1>
-					<h2>
-						¿Querés dejar una intención, agradecer un favor recibido
-						o pedir oración? Podés escribirnos y con gusto la
-						presentaremos en comunidad. Asimismo, si deseás apoyar
-						con una donación para fortalecer la misión y el servicio
-						de la Hermandad, también podés contactarnos. No importa
-						la cantidad: ya sea un centavo, dos, tres o cinco, cada
-						aporte es recibido con gratitud y destinado al bien de
-						nuestra comunidad, llevando nuestra fe católica y
-						mostrando parte del calvario de Jesús en cada una de las
-						procesiones.
-					</h2>
+          <div class="donacion__footer">
+            <span class="donacion__estado estado--gasto"
+              >📤 Factura #408 • Acta N.º 14</span
+            >
+          </div>
+        </article>
 
-					<div class="contact__details">
-						<div>
-							<h4>Teléfono</h4>
-							<p>+503 6989 3415</p>
-						</div>
-					</div>
-				</div>
+        <!-- 4. Ornato y Altar (Ingreso en especie) -->
+        <article class="donacion__card">
+          <div class="donacion__header">
+            <span class="donacion__recibo">#REC-003</span>
+            <span class="donacion__fecha">15 Nov 2026</span>
+          </div>
 
-				<!-- Columna derecha (formulario) -->
-				<form class="contact__form">
-					<div class="contact__field">
-						<label for="nombre">Nombre</label>
-						<input
-							type="text"
-							id="nombre"
-							name="nombre"
-							placeholder="Juan Pérez"
-						/>
-					</div>
+          <span class="donacion__badge badge--ornato">Ornato y Altar</span>
+          <h4 class="donacion__monto">4 Arreglos Florales</h4>
+          <p class="donacion__donante">
+            <strong>Donante:</strong> Donante Anónimo
+          </p>
+          <p class="donacion__desc">
+            Arreglos naturales de lirios blancos y rosas para el altar principal
+            durante la misa mensual.
+          </p>
 
-					<div class="contact__field">
-						<label for="email">Correo electrónico</label>
-						<input
-							type="email"
-							id="email"
-							name="email"
-							placeholder="juanperez@email.com"
-						/>
-					</div>
+          <div class="donacion__footer">
+            <span class="donacion__estado estado--ok"
+              >✔ Colocados en Altar Mayor</span
+            >
+          </div>
+        </article>
 
-					<div class="contact__field">
-						<label for="motivo">Motivo</label>
-						<select id="motivo" name="motivo">
-							<option value="">Selecciona...</option>
-							<option value="intencion">
-								Intención de oración
-							</option>
-							<option value="agradecimiento">
-								Acción de gracias
-							</option>
-							<option value="informacion">
-								Información sobre la hermandad
-							</option>
-							<option value="otro">Otro</option>
-						</select>
-					</div>
+        <!-- 5. Gastos y Compras (Refrigerio Reunión de Consejo - Clase de Sinodalidad) -->
+        <article class="donacion__card donacion__card--gasto">
+          <div class="donacion__header">
+            <span class="donacion__recibo">#EGR-002</span>
+            <span class="donacion__fecha">19 Nov 2026</span>
+          </div>
 
-					<div class="contact__field">
-						<label for="mensaje">Mensaje</label>
-						<textarea
-							id="mensaje"
-							name="mensaje"
-							rows="4"
-							placeholder="Escribe tu mensaje..."
-						></textarea>
-					</div>
+          <span class="donacion__badge badge--gastos">Gastos y Egresos</span>
+          <h4 class="donacion__monto">-$24.00 USD</h4>
+          <p class="donacion__donante">
+            <strong>Responsable:</strong> Comisión de Formación
+          </p>
+          <p class="donacion__desc">
+            Refrigerio para reunión del Consejo Directivo en jornada de clase y
+            formación sobre Sinodalidad.
+          </p>
 
-					<button type="submit" class="btn_bloqueado contact__button">
-						Enviar mensaje
-						<i class="fa-solid fa-arrow-right"></i>
-					</button>
-				</form>
-			</div>
-		</section>
+          <div class="donacion__footer">
+            <span class="donacion__estado estado--gasto"
+              >📤 Factura #415 • Acta N.º 15</span
+            >
+          </div>
+        </article>
 
-		<!-- PIE DE PAGINA -->
-		<footer class="site-footer">
-			<div class="footer__top">
-				<div class="footer__column">
-					<div class="footer__logo">
-						<img
-							src="IMG/logo_50_aniversario_blanco.png"
-							alt="Logo de la Hermandad"
-						/>
-					</div>
-					<!--div class="footer__social">
-						<i class="fab fa-facebook-f"></i>
-						<i class="fab fa-youtube"></i>
-						<i class="fab fa-instagram"></i>
-					</div -->
-				</div>
+        <!-- 6. Víveres y Logística (Ingreso en especie) -->
+        <article class="donacion__card">
+          <div class="donacion__header">
+            <span class="donacion__recibo">#REC-004</span>
+            <span class="donacion__fecha">22 Nov 2026</span>
+          </div>
 
-				<div class="footer__column">
-					<h4>Sobre nosotros</h4>
-					<ul>
-						<li><a id="qsomos">¿Quiénes somos?</a></li>
-						<li>
-							<a id="tycondiciones">Términos y condiciones</a>
-						</li>
-						<li>
-							<a id="pdprivacidad">Política de privacidad</a>
-						</li>
-					</ul>
-				</div>
+          <span class="donacion__badge badge--logistica"
+            >Víveres y Logística</span
+          >
+          <h4 class="donacion__monto">10 Fardos de Agua</h4>
+          <p class="donacion__donante">
+            <strong>Donante:</strong> Hermanos Cruz
+          </p>
+          <p class="donacion__desc">
+            Fardos de agua purificada y paquetes de vasos desechables para
+            hidratación en ensayos y actividades.
+          </p>
 
-				<div class="footer__column">
-					<h4>Intereses</h4>
-					<ul>
-						<li><a id="visitas">Visitas</a></li>
-						<li><a id="altares">Altares</a></li>
-						<li><a id="proseciones">Proseciones</a></li>
-						<li>
-							<a id="nparroquia">Nuestra parroquia</a>
-						</li>
-					</ul>
-				</div>
+          <div class="donacion__footer">
+            <span class="donacion__estado estado--ok"
+              >✔ Entregado a Logística</span
+            >
+          </div>
+        </article>
 
-				<div class="footer__column">
-					<h4>Historia</h4>
-					<ul>
-						<li><a id="reliquias">Reliquias</a></li>
-						<li>
-							<a id="adquisiciones">Adquisiciones</a>
-						</li>
-						<li>
-							<a id="restauraciones">Restauraciones</a>
-						</li>
-						<li><a id="uniformes">Uniformes</a></li>
-					</ul>
-				</div>
+        <!-- 7. Gastos y Compras (Mantenimiento / Compra grande) -->
+        <article class="donacion__card donacion__card--gasto">
+          <div class="donacion__header">
+            <span class="donacion__recibo">#EGR-003</span>
+            <span class="donacion__fecha">26 Nov 2026</span>
+          </div>
 
-				<div class="footer__column">
-					<h4>Miembros</h4>
-					<ul>
-						<li><a id="fundadores">Fundadores</a></li>
-						<li>
-							<a id="mdperceverancia">Miembros De Persevecia</a>
-						</li>
-						<li>
-							<a id="reconocimientos">Reconocimientos</a>
-						</li>
-						<li>
-							<a id="mfallecidos">Miembros Fallecidos</a>
-						</li>
-					</ul>
-				</div>
-			</div>
+          <span class="donacion__badge badge--gastos">Gastos y Egresos</span>
+          <h4 class="donacion__monto">-$85.00 USD</h4>
+          <p class="donacion__donante">
+            <strong>Proveedor:</strong> Ferretería El Centro
+          </p>
+          <p class="donacion__desc">
+            Compra de barniz marino, lija, brochas y refuerzos metálicos para
+            restauración de andas.
+          </p>
 
-			<div class="footer__bottom">
-				<p>
-					© 2025 Hermandad Del Santo Entierro De Cristo, Usulután.
-					Todos los derechos reservados.
-					<a href="#">Privacidad y términos</a>
-				</p>
-			</div>
-		</footer>
+          <div class="donacion__footer">
+            <span class="donacion__estado estado--gasto"
+              >📤 Factura #892 • Autorizado en Consejo</span
+            >
+          </div>
+        </article>
 
-		<!-- VENTANAS DE INFORMACION -->
-		<div class="overlay" id="overlay">
-			<div class="overlay__content" id="overlayContent">
-				<!-- Aquí se cargará la información dinámica -->
-			</div>
-			<button class="overlay__close" id="overlayClose">Cerrar ✕</button>
-		</div>
+        <!-- 8. Otros (Ingreso en especie) -->
+        <article class="donacion__card">
+          <div class="donacion__header">
+            <span class="donacion__recibo">#REC-005</span>
+            <span class="donacion__fecha">29 Nov 2026</span>
+          </div>
 
-		<script type="text/javascript" src="JS/principal.js"></script>
-	</body>
+          <span class="donacion__badge badge--otros">Otros</span>
+          <h4 class="donacion__monto">1 Extintor Portátil ABC</h4>
+          <p class="donacion__donante">
+            <strong>Donante:</strong> Carlos Alberto Méndez
+          </p>
+          <p class="donacion__desc">
+            Equipo de seguridad contra incendios donado para el salón de
+            resguardo de patrimonio.
+          </p>
+
+          <div class="donacion__footer">
+            <span class="donacion__estado estado--inventario"
+              >✔ En Inventario (Código O-09)</span
+            >
+          </div>
+        </article>
+
+        <!-- (Aquí se cargarán dinámicamente hasta 8 tarjetas en grid) -->
+      </div>
+    </section>
+
+    <!-- SECCION DE RECURSOS -->
+    <section class="section" id="recursos">
+      <div class="section__header">
+        <h2>Recursos</h2>
+        <button class="btn_verMas" id="btnVerTodo_recursos">
+          Ver todo
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <nav class="btns_categories" id="categorias_recursos">
+        <button data-cat="andas">Andas</button>
+        <button data-cat="vestidos">Vestidos</button>
+        <button data-cat="estandartes">Estandartes</button>
+        <button data-cat="velas">Velas</button>
+        <button data-cat="otros" class="active">Otros</button>
+      </nav>
+
+      <div class="resources__grid" id="recursos_grid">
+        <!-- Aquí se cargan desde JS -->
+      </div>
+    </section>
+
+    <!-- SECCION DE ACTIVIDADES -->
+    <section class="section" id="actividades">
+      <div class="section__header">
+        <h2>Ultimas Actividades</h2>
+        <button class="btn_verMas" id="btnVerTodo_actividades">
+          Ver todo
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="video-layout" id="videoLayout">
+        <!-- Aqui se crean desde JS -->
+      </div>
+    </section>
+
+    <!-- SECCION DE CALENDARIO -->
+    <section class="section" id="calendario">
+      <div class="section__header">
+        <h2>Calendario de actividades</h2>
+        <input
+          type="text"
+          class="buscar_calendario"
+          placeholder=" Buscar Act..."
+        />
+      </div>
+
+      <nav class="btns_categories">
+        <button class="active">Mes Actual</button>
+        <button>Día Actual</button>
+        <button>Actuales <span>7</span> días</button>
+        <button>Proximos <span>7</span> días</button>
+        <button>Proximos <span>15</span> días</button>
+        <button>Proximo mes</button>
+        <button id="btnDescargarPDF">
+          Descargar en PDF
+          <i class="fa-solid fa-download"></i>
+        </button>
+      </nav>
+
+      <div class="calendar__container">
+        <div class="calendar__picker">
+          <div class="calendar__actions">
+            <button class="mes_anterior">
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            <h3>Diciembre 2025</h3>
+            <button class="mes_siguiente">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+          <div class="calendar_day_grid">
+            <h5>Dom.</h5>
+            <h5>Lun.</h5>
+            <h5>Mar.</h5>
+            <h5>Mie.</h5>
+            <h5>Jue.</h5>
+            <h5>Vie.</h5>
+            <h5>Sab.</h5>
+          </div>
+          <div class="calendar__grid" id="calendar__grid">
+            <!-- Aqui se generan los días desde JS -->
+          </div>
+        </div>
+
+        <div class="calendar__progress">
+          <h2>Actividades</h2>
+          <div class="actividades">
+            <!-- Aqui se generan los días desde JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCION DE NOTICIAS Y COMENTARIOS -->
+    <section class="section" id="noticias">
+      <div class="section__header">
+        <h2>Noticias</h2>
+      </div>
+
+      <div class="comment__layout">
+        <div class="comment__text">
+          <h3>
+            Padre Humberto Portillo Párroco de Santa Catalina de Alejandría
+          </h3>
+          <p class="comment__location">Usulután, El Salvador</p>
+          <p class="comment__stars">★★★★★</p>
+          <h4>Una Hermandad Fundada Por Un Santo.</h4>
+          <p>
+            La presencia de la hermandad en la parroquia es una bendición de
+            Dios. Es un grupo que trabaja todos los días y en toda actividad
+            parroquial, no solo por tiempo, sino al servicio de la comunidad.
+            Llama a todos a participar y colaborar en el misterio de Jesucristo
+            a través de la religiosidad popular y de las imágenes de las
+            procesiones que ayudan a vivir mejor la fe, identificándonos con
+            nuestra cultura y manera propia de vivirla. En 49 años de vida han
+            tenido experiencias bonitas y también cosas que corregir, pero han
+            perseverado y siguen caminando, incorporando nuevos miembros. La
+            hermandad ha ayudado a formar otras en diferentes parroquias y ha
+            fortalecido la pastoral en lugares donde no existía. Se tuvo la
+            bendición de participar en la canonización de Monseñor Romero, con
+            la presencia del Papa Francisco, quien bendijo la primera acta con
+            la firma y sello de San Óscar Romero. No todos los grupos tienen la
+            bendición de tener como fundador a un santo, y la hermandad del
+            Santo Entierro de la parroquia la tiene, con un fundador que hoy es
+            santo y que intercede para que continúe esta obra en la parroquia.
+          </p>
+        </div>
+
+        <div
+          class="comment__image"
+          onclick="abrirOverlay('<img src=\'IMG/noticias/49_anios_HSEC.jpg\' style=\'width:100%; height:auto;\'>')"
+        ></div>
+
+        <div class="comment__media">
+          <div class="comment__video">
+            <div class="video_container">
+              <video
+                id="video_noticias"
+                src="IMG/noticias/49_anios_HSEC.mp4"
+                controls
+                preload="metadata"
+                poster="IMG/noticias/49_anios_HSEC_vp.jpg"
+              ></video>
+            </div>
+          </div>
+          <p>
+            Con motivo de los 49 años de nuestra Hermandad, se celebró una
+            solemne misa en acción de gracias a Dios por su guía y fidelidad a
+            lo largo de este camino. Este aniversario nos llena de esperanza y
+            nos prepara para las bodas de oro: que los 50 años no sean solo una
+            celebración, sino el inicio de una nueva etapa e imagen renovada
+            para el bien y fortalecimiento de la Hermandad.
+          </p>
+          <button
+            class="btn_verMas"
+            onclick="window.open('https://www.facebook.com/100064439209761/videos/24435546616048674','_blank')"
+          >
+            Ir a la publicacion en Facebook
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contacto">
+      <div class="section__header">
+        <h2>Contactanos</h2>
+      </div>
+      <div class="contact__grid">
+        <!-- Columna izquierda -->
+        <div class="contact__info">
+          <h1>Intenciones, agradecimientos y ofrendas para la Hermandad</h1>
+          <h2>
+            ¿Querés dejar una intención, agradecer un favor recibido o pedir
+            oración? Podés escribirnos y con gusto la presentaremos en
+            comunidad. Asimismo, si deseás apoyar con una donación para
+            fortalecer la misión y el servicio de la Hermandad, también podés
+            contactarnos. No importa la cantidad: ya sea un centavo, dos, tres o
+            cinco, cada aporte es recibido con gratitud y destinado al bien de
+            nuestra comunidad, llevando nuestra fe católica y mostrando parte
+            del calvario de Jesús en cada una de las procesiones.
+          </h2>
+
+          <div class="contact__details">
+            <div>
+              <h4>Teléfono</h4>
+              <p>+503 6989 3415</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha (formulario) -->
+        <form class="contact__form">
+          <div class="contact__field">
+            <label for="nombre">Nombre</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Juan Pérez"
+            />
+          </div>
+
+          <div class="contact__field">
+            <label for="email">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="juanperez@email.com"
+            />
+          </div>
+
+          <div class="contact__field">
+            <label for="motivo">Motivo</label>
+            <select id="motivo" name="motivo">
+              <option value="">Selecciona...</option>
+              <option value="intencion">Intención de oración</option>
+              <option value="agradecimiento">Acción de gracias</option>
+              <option value="informacion">
+                Información sobre la hermandad
+              </option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="contact__field">
+            <label for="mensaje">Mensaje</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="4"
+              placeholder="Escribe tu mensaje..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn_bloqueado contact__button">
+            Enviar mensaje
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="site-footer">
+      <div class="footer__top">
+        <div class="footer__column">
+          <h4>Sobre nosotros</h4>
+          <ul>
+            <li><a id="qsomos">¿Quiénes somos?</a></li>
+            <li>
+              <a id="tycondiciones">Términos y condiciones</a>
+            </li>
+            <li>
+              <a id="pdprivacidad">Política de privacidad</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4>Intereses</h4>
+          <ul>
+            <li><a id="visitas">Visitas</a></li>
+            <li><a id="altares">Altares</a></li>
+            <li><a id="proseciones">Proseciones</a></li>
+            <li>
+              <a id="nparroquia">Nuestra parroquia</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <div class="footer__logo">
+            <img
+              src="IMG/logo_50_aniversario_blanco.png"
+              alt="Logo de la Hermandad"
+            />
+          </div>
+          <!--<div class="footer__social">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-youtube"></i>
+            <i class="fab fa-instagram"></i>
+          </div>-->
+        </div>
+
+        <div class="footer__column">
+          <h4>Historia</h4>
+          <ul>
+            <li><a id="reliquias">Reliquias</a></li>
+            <li>
+              <a id="adquisiciones">Adquisiciones</a>
+            </li>
+            <li>
+              <a id="restauraciones">Restauraciones</a>
+            </li>
+            <li><a id="uniformes">Uniformes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4>Miembros</h4>
+          <ul>
+            <li><a id="fundadores">Fundadores</a></li>
+            <li>
+              <a id="mdperceverancia">Miembros De Persevecia</a>
+            </li>
+            <li>
+              <a id="reconocimientos">Reconocimientos</a>
+            </li>
+            <li>
+              <a id="mfallecidos">Miembros Fallecidos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>
+          © 2025 Hermandad Del Santo Entierro De Cristo, Usulután. Todos los
+          derechos reservados.
+          <a href="#">Privacidad y términos</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- VENTANAS DE INFORMACION -->
+    <div class="overlay" id="overlay">
+      <div class="overlay__content" id="overlayContent">
+        <!-- Aquí se cargará la información dinámica -->
+      </div>
+      <button class="overlay__close" id="overlayClose">Cerrar ✕</button>
+    </div>
+
+    <script type="text/javascript" src="JS/principal.js"></script>
+  </body>
 </html>

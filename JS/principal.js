@@ -18,7 +18,9 @@ const btnPrev = document.querySelector(".mes_anterior");
 const btnNext = document.querySelector(".mes_siguiente");
 
 // Fecha inicial
-let currentDate = new Date(2025, 11); // Diciembre 2025 (mes 11)
+let currentDate = new Date(); // Diciembre 2025 (mes 11)
+let year = currentDate.getFullYear();
+let month = currentDate.getMonth();
 
 const meses = [
   "Enero",
@@ -77,22 +79,20 @@ const mostrarUltimos4 = async () => {
 
   // Ordenar por fecha descendente (más nuevos primero)
   recursos.sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
-
   const ultimos4 = recursos.slice(0, 4);
-
   const grid = document.getElementById("recursos_grid");
 
   grid.innerHTML = ultimos4
     .map(
       (r) => `
-    <article class="resource__card">
-      <div class="img_recurso" style="background-image: url('${r.imagen}')"></div>
-      <div class="datos_recursos">
-        <h4>${r.titulo}</h4>
-        <p>${r.descripcion_corta}</p>
-      </div>
-    </article>
-  `,
+        <article class="resource__card">
+          <div class="img_recurso" style="background-image: url('${r.imagen}')"></div>
+          <div class="datos_recursos">
+            <h4>${r.titulo}</h4>
+            <p>${r.descripcion_corta}</p>
+          </div>
+        </article>
+      `,
     )
     .join("");
 };
@@ -370,15 +370,23 @@ const mostrarActividad = (video, imagen, titulo, descripcion) => {
 /* --------------------------------------------------------------------------------------------- */
 
 // Cargar JSON
-const cargarEventosCalendario = async () => {
-  const res = await fetch("../JSON/calendario.json");
-  actividadesData = await res.json();
+// Cargar JSON según el año activo
+const cargarEventosCalendario = async (añoACargar = year) => {
+  try {
+    const res = await fetch(`../JSON/calendario_${añoACargar}.json`);
+    if (!res.ok) throw new Error("No existe el calendario para este año");
+    actividadesData = await res.json();
+  } catch (error) {
+    console.warn(`Aún no hay archivo JSON para el año ${añoACargar}`);
+    actividadesData = {}; // Deja el calendario limpio sin romper la página
+  }
 };
 
 // Renderizar calendario con conteo
 const renderCalendar = () => {
-  const year = currentDate.getFullYear();
-  const month = currentDate.getMonth();
+  // Capturamos el año y mes aunque es por estetica del orden del código.
+  year = currentDate.getFullYear();
+  month = currentDate.getMonth();
 
   monthTitle.textContent = `${meses[month]} ${year}`;
 
@@ -434,14 +442,28 @@ const renderCalendar = () => {
 };
 
 // Botón mes anterior
-btnPrev.addEventListener("click", () => {
+btnPrev.addEventListener("click", async () => {
+  const añoAnterior = currentDate.getFullYear();
   currentDate.setMonth(currentDate.getMonth() - 1);
+  const nuevoAño = currentDate.getFullYear();
+
+  // Si al retroceder cambiamos de año (ej. Ene 2027 -> Dic 2026), cargamos su JSON
+  if (nuevoAño !== añoAnterior) {
+    await cargarEventosCalendario(nuevoAño);
+  }
   renderCalendar();
 });
 
 // Botón mes siguiente
-btnNext.addEventListener("click", () => {
+btnNext.addEventListener("click", async () => {
+  const añoAnterior = currentDate.getFullYear();
   currentDate.setMonth(currentDate.getMonth() + 1);
+  const nuevoAño = currentDate.getFullYear();
+
+  // Si al avanzar cambiamos de año (ej. Dic 2026 -> Ene 2027), cargamos su JSON
+  if (nuevoAño !== añoAnterior) {
+    await cargarEventosCalendario(nuevoAño);
+  }
   renderCalendar();
 });
 
@@ -712,6 +734,8 @@ function obtenerNumeroMes(nombreMes) {
 }
 
 function obtenerNombreDia(fecha) {
+  const [año, mes, dia] = fecha.split("-").map(Number);
+  const fechaLocal = new Date(año, mes - 1, dia);
   const dias = [
     "Domingo",
     "Lunes",
@@ -721,7 +745,7 @@ function obtenerNombreDia(fecha) {
     "Viernes",
     "Sábado",
   ];
-  return dias[new Date(fecha).getDay()];
+  return dias[fechaLocal.getDay()];
 }
 
 function obtenerDiasDelMes(año, mesNumero) {
@@ -758,7 +782,7 @@ function generarPortada() {
                                 <img src="IMG/logo_50_aniversario.png" />
                             </div>
                             <h2 class="titulo_portada">
-                                Programación de actividades para el año 2026 <br> Hermandad Del Santo Entierro De Cristo, Usulután
+                                Programación de actividades para el año ${year} <br> Hermandad Del Santo Entierro De Cristo, Usulután
                             </h2>
                         </div>
                       `;
@@ -814,6 +838,7 @@ function crearPaginaMes(nombreMes, año, incluirTitulo = true) {
 }
 
 /* ------------------ ALGORITMO INTELIGENTE POR ALTURA ------------------ */
+/* ------------------ ALGORITMO INTELIGENTE POR ALTURA ------------------ */
 function generarPaginasPorAltura(nombreMes, año, datosMes) {
   const contenedor = document.getElementById("contenedor_pdf");
   const mesNumero = obtenerNumeroMes(nombreMes);
@@ -824,12 +849,13 @@ function generarPaginasPorAltura(nombreMes, año, datosMes) {
   let filasContainer = pagina.querySelector(".filas");
   contenedor.appendChild(pagina);
 
-  // Medir altura del título
+  // Medir altura real del título + margen
   const titulo = pagina.querySelector(".nombre_mes");
-  const alturaTitulo = titulo ? titulo.offsetHeight : 0;
+  const alturaTitulo = titulo ? titulo.getBoundingClientRect().height + 20 : 0;
 
-  // Altura útil para filas
-  const ALTURA_MAX_FILAS = 1056 - alturaTitulo - 120;
+  // 1056px (hoja carta) - 80px (padding arriba/abajo de .pagina) - alturaTitulo
+  let alturaMaxima = 975 - alturaTitulo;
+  let alturaAcumulada = 0;
 
   dias.forEach((fecha) => {
     const actividades = datosMes[fecha] || [];
@@ -841,21 +867,26 @@ function generarPaginasPorAltura(nombreMes, año, datosMes) {
     const filaNodo = temp.firstElementChild;
 
     filasContainer.appendChild(filaNodo);
+    // Medimos altura real + 4px del margin-bottom de .dias_mes_actividades
+    const alturaFila = filaNodo.getBoundingClientRect().height + 4;
 
-    const alturaFilas = filasContainer.offsetHeight;
-
-    if (alturaFilas > ALTURA_MAX_FILAS) {
+    if (alturaAcumulada + alturaFila > alturaMaxima) {
       filasContainer.removeChild(filaNodo);
 
+      // Nueva página SIN encabezado del mes
       const nuevaPagina = crearPaginaMes(nombreMes, año, false);
       nuevaPagina.style.pageBreakBefore = "always";
-
       contenedor.appendChild(nuevaPagina);
 
       filasContainer = nuevaPagina.querySelector(".filas");
       filasContainer.appendChild(filaNodo);
-
       pagina = nuevaPagina;
+
+      // En las hojas siguientes ya no hay título, así que cabe todo el alto útil
+      alturaMaxima = 975;
+      alturaAcumulada = alturaFila;
+    } else {
+      alturaAcumulada += alturaFila;
     }
   });
 }
@@ -872,36 +903,55 @@ function generarPDFCompleto(json) {
   const meses = agruparPorMes(json);
 
   Object.keys(meses).forEach((nombreMes) => {
-    generarPaginasPorAltura(nombreMes, 2026, meses[nombreMes]);
+    generarPaginasPorAltura(nombreMes, year, meses[nombreMes]);
   });
 }
 
 async function cargarJSON() {
-  const response = await fetch("../JSON/calendario.json");
+  const response = await fetch("../JSON/calendario_" + year + ".json");
   const json = await response.json();
+  console.log(year);
+
   generarPDFCompleto(json);
 }
 
 document
   .getElementById("btnDescargarPDF")
   .addEventListener("click", async () => {
-    const response = await fetch("../JSON/calendario.json");
-    const json = await response.json();
+    const yearSeleccionado = currentDate.getFullYear();
+    let ruta_json_fetch = "../JSON/calendario_" + yearSeleccionado + ".json";
 
-    generarPDFCompleto(json);
+    try {
+      const response = await fetch(ruta_json_fetch);
+      console.log(response);
+      if (!response.ok) {
+        alert(
+          `Aún no está disponible la programación en PDF para el año ${yearSeleccionado}.`,
+        );
+        return;
+      }
 
-    // esperar a que las imágenes carguen
-    const imgs = document.querySelectorAll("#contenedor_pdf img");
-    await Promise.all(
-      Array.from(imgs).map((img) => {
-        return new Promise((resolve) => {
-          if (img.complete) resolve();
-          else img.onload = resolve;
-        });
-      }),
-    );
+      const json = await response.json();
+      generarPDFCompleto(json, yearSeleccionado);
 
-    window.print();
+      // Esperar a que las imágenes carguen
+      const imgs = document.querySelectorAll("#contenedor_pdf img");
+      await Promise.all(
+        Array.from(imgs).map((img) => {
+          return new Promise((resolve) => {
+            if (img.complete) resolve();
+            else img.onload = resolve;
+          });
+        }),
+      );
+
+      window.print();
+    } catch (error) {
+      console.error("Detalle exacto del error:", error);
+      alert(
+        `No se pudo cargar el calendario del año ${yearSeleccionado}. Revisa la consola (F12).`,
+      );
+    }
   });
 
 /* --------------------------------------------------------------------------------------------- */
