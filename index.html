@@ -91,228 +91,37 @@
 
         <div class="resumen__card">
           <span class="resumen__label">Gastos & Egresos</span>
-          <h3 class="resumen__valor" id="totalOfrendasEspecie">0 Egresos</h3>
+          <h3 class="resumen__valor" id="totalGastosEgresos">$0.00</h3>
           <p class="resumen__detalle">
-            Compras, Ornato, Altar, procesión, ajuar y víveres
+            Compras, ornato, altar, procesión, ajuar y víveres
           </p>
         </div>
 
         <div class="resumen__card">
           <span class="resumen__label">Estado de Rendición</span>
-          <h3 class="resumen__valor resumen__valor--ok">Al Día</h3>
-          <p class="resumen__detalle">Libro abierto para toda la comunidad</p>
+          <h3 class="resumen__valor resumen__valor--ok" id="estadoRendicion">
+            Al Día
+          </h3>
+          <p class="resumen__detalle" id="detalleRendicion">
+            Libro abierto para toda la comunidad
+          </p>
         </div>
       </div>
 
       <!-- Filtros de las 4 categorías -->
       <div class="btns_categories" id="categorias_donaciones">
         <button data-cat="todas" class="active">Todas</button>
-        <button data-cat="economicos">Aportes Económicos</button>
+        <button data-cat="economicos">Aportes y Colectas</button>
+        <button data-cat="misas">Misas Mensuales</button>
+        <button data-cat="ventas">Ventas Pro-Fondos</button>
         <button data-cat="altar">Altar y Procesión</button>
         <button data-cat="ajuar">Ajuar y Patrimonio</button>
         <button data-cat="viveres">Víveres y Logística</button>
-        <button data-cat="gastos">Gastos & Egresos</button>
+        <button data-cat="gastos">Gastos y Egresos</button>
       </div>
 
       <!-- Grid de 8 tarjetas (4 columnas x 2 filas) -->
       <div class="donaciones__grid" id="donaciones_grid">
-        <!-- Ejemplo visual de cómo lucirá cada tarjeta (luego se llenará desde JSON) -->
-        <!-- 1. Aportes Económicos (Ingreso) -->
-        <article class="donacion__card">
-          <div class="donacion__header">
-            <span class="donacion__recibo">#REC-001</span>
-            <span class="donacion__fecha">02 Nov 2026</span>
-          </div>
-
-          <span class="donacion__badge badge--economicos"
-            >Aportes Económicos</span
-          >
-          <h4 class="donacion__monto">$50.00 USD</h4>
-          <p class="donacion__donante">
-            <strong>Donante:</strong> Familia Rodríguez López
-          </p>
-          <p class="donacion__desc">
-            Aporte económico destinado para el mantenimiento eléctrico e
-            iluminación LED del anda.
-          </p>
-
-          <div class="donacion__footer">
-            <span class="donacion__estado estado--ok"
-              >✔ Ingresado a Caja (Recibo #001)</span
-            >
-          </div>
-        </article>
-
-        <!-- 2. Ajuar y Patrimonio (Ingreso en especie) -->
-        <article class="donacion__card">
-          <div class="donacion__header">
-            <span class="donacion__recibo">#REC-002</span>
-            <span class="donacion__fecha">08 Nov 2026</span>
-          </div>
-
-          <span class="donacion__badge badge--ajuar">Ajuar y Patrimonio</span>
-          <h4 class="donacion__monto">1 Túnica Bordada</h4>
-          <p class="donacion__donante">
-            <strong>Donante:</strong> María Elena Gómez
-          </p>
-          <p class="donacion__desc">
-            Túnica morada confeccionada en terciopelo con detalles en hilo
-            dorado para Jesús Nazareno.
-          </p>
-
-          <div class="donacion__footer">
-            <span class="donacion__estado estado--inventario"
-              >✔ En Inventario (Código V-14)</span
-            >
-          </div>
-        </article>
-
-        <!-- 3. Gastos y Compras (Refrigerio Reunión de Consejo) -->
-        <article class="donacion__card donacion__card--gasto">
-          <div class="donacion__header">
-            <span class="donacion__recibo">#EGR-001</span>
-            <span class="donacion__fecha">12 Nov 2026</span>
-          </div>
-
-          <span class="donacion__badge badge--gastos">Gastos y Egresos</span>
-          <h4 class="donacion__monto">-$18.50 USD</h4>
-          <p class="donacion__donante">
-            <strong>Responsable:</strong> Comisión de Tesorería
-          </p>
-          <p class="donacion__desc">
-            Refrigerio para reunión ordinaria del Consejo Directivo de la
-            Hermandad (pan dulce, café y agua).
-          </p>
-
-          <div class="donacion__footer">
-            <span class="donacion__estado estado--gasto"
-              >📤 Factura #408 • Acta N.º 14</span
-            >
-          </div>
-        </article>
-
-        <!-- 4. Ornato y Altar (Ingreso en especie) -->
-        <article class="donacion__card">
-          <div class="donacion__header">
-            <span class="donacion__recibo">#REC-003</span>
-            <span class="donacion__fecha">15 Nov 2026</span>
-          </div>
-
-          <span class="donacion__badge badge--ornato">Ornato y Altar</span>
-          <h4 class="donacion__monto">4 Arreglos Florales</h4>
-          <p class="donacion__donante">
-            <strong>Donante:</strong> Donante Anónimo
-          </p>
-          <p class="donacion__desc">
-            Arreglos naturales de lirios blancos y rosas para el altar principal
-            durante la misa mensual.
-          </p>
-
-          <div class="donacion__footer">
-            <span class="donacion__estado estado--ok"
-              >✔ Colocados en Altar Mayor</span
-            >
-          </div>
-        </article>
-
-        <!-- 5. Gastos y Compras (Refrigerio Reunión de Consejo - Clase de Sinodalidad) -->
-        <article class="donacion__card donacion__card--gasto">
-          <div class="donacion__header">
-            <span class="donacion__recibo">#EGR-002</span>
-            <span class="donacion__fecha">19 Nov 2026</span>
-          </div>
-
-          <span class="donacion__badge badge--gastos">Gastos y Egresos</span>
-          <h4 class="donacion__monto">-$24.00 USD</h4>
-          <p class="donacion__donante">
-            <strong>Responsable:</strong> Comisión de Formación
-          </p>
-          <p class="donacion__desc">
-            Refrigerio para reunión del Consejo Directivo en jornada de clase y
-            formación sobre Sinodalidad.
-          </p>
-
-          <div class="donacion__footer">
-            <span class="donacion__estado estado--gasto"
-              >📤 Factura #415 • Acta N.º 15</span
-            >
-          </div>
-        </article>
-
-        <!-- 6. Víveres y Logística (Ingreso en especie) -->
-        <article class="donacion__card">
-          <div class="donacion__header">
-            <span class="donacion__recibo">#REC-004</span>
-            <span class="donacion__fecha">22 Nov 2026</span>
-          </div>
-
-          <span class="donacion__badge badge--logistica"
-            >Víveres y Logística</span
-          >
-          <h4 class="donacion__monto">10 Fardos de Agua</h4>
-          <p class="donacion__donante">
-            <strong>Donante:</strong> Hermanos Cruz
-          </p>
-          <p class="donacion__desc">
-            Fardos de agua purificada y paquetes de vasos desechables para
-            hidratación en ensayos y actividades.
-          </p>
-
-          <div class="donacion__footer">
-            <span class="donacion__estado estado--ok"
-              >✔ Entregado a Logística</span
-            >
-          </div>
-        </article>
-
-        <!-- 7. Gastos y Compras (Mantenimiento / Compra grande) -->
-        <article class="donacion__card donacion__card--gasto">
-          <div class="donacion__header">
-            <span class="donacion__recibo">#EGR-003</span>
-            <span class="donacion__fecha">26 Nov 2026</span>
-          </div>
-
-          <span class="donacion__badge badge--gastos">Gastos y Egresos</span>
-          <h4 class="donacion__monto">-$85.00 USD</h4>
-          <p class="donacion__donante">
-            <strong>Proveedor:</strong> Ferretería El Centro
-          </p>
-          <p class="donacion__desc">
-            Compra de barniz marino, lija, brochas y refuerzos metálicos para
-            restauración de andas.
-          </p>
-
-          <div class="donacion__footer">
-            <span class="donacion__estado estado--gasto"
-              >📤 Factura #892 • Autorizado en Consejo</span
-            >
-          </div>
-        </article>
-
-        <!-- 8. Otros (Ingreso en especie) -->
-        <article class="donacion__card">
-          <div class="donacion__header">
-            <span class="donacion__recibo">#REC-005</span>
-            <span class="donacion__fecha">29 Nov 2026</span>
-          </div>
-
-          <span class="donacion__badge badge--otros">Otros</span>
-          <h4 class="donacion__monto">1 Extintor Portátil ABC</h4>
-          <p class="donacion__donante">
-            <strong>Donante:</strong> Carlos Alberto Méndez
-          </p>
-          <p class="donacion__desc">
-            Equipo de seguridad contra incendios donado para el salón de
-            resguardo de patrimonio.
-          </p>
-
-          <div class="donacion__footer">
-            <span class="donacion__estado estado--inventario"
-              >✔ En Inventario (Código O-09)</span
-            >
-          </div>
-        </article>
-
         <!-- (Aquí se cargarán dinámicamente hasta 8 tarjetas en grid) -->
       </div>
     </section>

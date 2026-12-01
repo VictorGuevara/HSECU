@@ -8,6 +8,7 @@ const overlay = document.getElementById("overlay");
 const overlayContent = document.getElementById("overlayContent");
 const overlayClose = document.getElementById("overlayClose");
 
+let donacionesFiltradas = [];
 let recursosFiltrados = [];
 let indiceMiniaturas = 0;
 const cantidadMiniaturas = 20;
@@ -63,6 +64,254 @@ const mfallecidos = document.getElementById("mfallecidos");
 
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
+/*                                  DONACIONES O TRANSPARENCIA                                   */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+
+// Funcion que lee el Json de las donaciones...
+const cargarDonaciones = async () => {
+  const respuesta = await fetch("../JSON/donaciones.json");
+  const datos_transparencia = await respuesta.json();
+  return datos_transparencia;
+};
+
+// Función que muestra los ultimos 8 recursos actualizados...
+// Función auxiliar para formatear "2026-11-01" -> "01 Nov 2026"
+const formatearFechaCorta = (fechaISO) => {
+  const [anio, mes, dia] = fechaISO.split("-");
+  const mesesCortos = [
+    "Ene",
+    "Feb",
+    "Mar",
+    "Abr",
+    "May",
+    "Jun",
+    "Jul",
+    "Ago",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dic",
+  ];
+  return `${dia} ${mesesCortos[parseInt(mes, 10) - 1]} ${anio}`;
+};
+
+// Función reutilizable para armar el HTML de cada tarjeta
+const crearTarjetaDonacion = (r) => {
+  const esGasto = r.tipo_movimiento === "egreso" || r.categoria === "gastos";
+  return `
+    <article class="donacion__card ${esGasto ? "donacion__card--gasto" : ""}">
+      <div class="donacion__header">
+        <span class="donacion__recibo">#${r.id}</span>
+        <span class="donacion__fecha">${formatearFechaCorta(r.fecha)}</span>
+      </div>
+
+      <span class="donacion__badge badge--${r.categoria}">${r.etiqueta}</span>
+      <h4 class="donacion__monto">${r.ofrenda}</h4>
+      <p class="donacion__donante">
+        <strong>${esGasto ? "Rubro:" : "Donante:"}</strong> ${r.donante}
+      </p>
+      <p class="donacion__desc">${r.descripcion}</p>
+
+      <div class="donacion__footer">
+        <span class="donacion__estado ${esGasto ? "estado--gasto" : "estado--ok"}">
+          ${esGasto ? "<i class='fa-solid fa-money-bill-transfer'></i>" : "<i class='fa-solid fa-money-bill-1-wave'></i>"} ${r.respaldo}
+        </span>
+      </div>
+    </article>
+  `;
+};
+
+// Pinta los últimos 8 ingresos propios en estricto orden cronológico (excluye gastos y aportes a la parroquia)
+const mostrarUltimos8_donativos = async () => {
+  const donaciones = await cargarDonaciones();
+
+  // Filtramos únicamente ingresos propios (sin gastos ni donativos directos a la parroquia)
+  const entradasPropias = donaciones.filter(
+    (d) =>
+      d.tipo_movimiento === "ingreso" &&
+      d.categoria !== "gastos" &&
+      d.categoria !== "parroquia",
+  );
+
+  // Ordenar estrictamente por fecha (más reciente primero)
+  entradasPropias.sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
+  const ultimos8 = entradasPropias.slice(0, 8);
+
+  const grid_donaciones = document.getElementById("donaciones_grid");
+  if (!grid_donaciones) return;
+
+  grid_donaciones.innerHTML = ultimos8.map(crearTarjetaDonacion).join("");
+};
+
+// Función que filtra los donaciones en las categorías...
+const filtrarPorCategoriaDonaciones = async (categoria) => {
+  // Validadmos
+  if (categoria == "todas") {
+    // Mostramos los ultimos 8 registros de donaciones...
+    mostrarUltimos8_donativos();
+  } else {
+    const donaciones = await cargarDonaciones();
+    const filtrados = donaciones.filter((r) => r.categoria === categoria);
+    const ultimos8 = filtrados.slice(0, 8);
+
+    const grid_donaciones = document.getElementById("donaciones_grid");
+
+    grid_donaciones.innerHTML = ultimos8.map(crearTarjetaDonacion).join("");
+  }
+};
+
+// Función que abre la ventana con todas las donaciones...
+const abrirOverlayDonaciones = async () => {
+  const conteos = await obtenerConteosDonaciones();
+
+  abrirOverlay(`
+    ${generarNavbarCategoriasDonaciones(conteos)}
+    <input type="text" id="buscadorDonaciones" placeholder="Buscar..." class="overlay_buscador">
+    <div class="donaciones_grid_layout" id="overlay_donaciones_layout">
+    </div>
+  `);
+
+  cargarDonacionesOverlay("todas");
+};
+
+// Función que genera el navbar de categorias en la ventana modal...
+const generarNavbarCategoriasDonaciones = (conteos) => {
+  return `
+    <nav class="overlay_categorias_donaciones">
+      <button data-cat="todas" class="active">Todas (${conteos.todas})</button>
+      <button data-cat="economicos">Aportes y Colectas (${conteos.economicos})</button>
+      <button data-cat="misas">Misas (${conteos.misas})</button>
+      <button data-cat="ventas">Ventas (${conteos.ventas})</button>
+      <button data-cat="altar">Altar y Procesión (${conteos.altar})</button>
+      <button data-cat="ajuar">Ajuar y Patrimonio (${conteos.ajuar})</button>
+      <button data-cat="viveres">Víveres y Logística (${conteos.viveres})</button>
+      <button data-cat="gastos">Gastos y Egresos (${conteos.gastos})</button>
+    </nav>
+  `;
+};
+
+// Función que cuenta las actividades del archivo Json...
+const obtenerConteosDonaciones = async () => {
+  const donaciones = await cargarDonaciones();
+
+  return {
+    todas: donaciones.filter((r) => r.categoria === "todas").length,
+    economicos: donaciones.filter((r) => r.categoria === "economicos").length,
+    misas: donaciones.filter((r) => r.categoria === "misas").length,
+    ventas: donaciones.filter((r) => r.categoria === "ventas").length,
+    altar: donaciones.filter((r) => r.categoria === "altar").length,
+    ajuar: donaciones.filter((r) => r.categoria === "ajuar").length,
+    viveres: donaciones.filter((r) => r.categoria === "viveres").length,
+    gastos: donaciones.filter((r) => r.categoria === "gastos").length,
+  };
+};
+
+// Función que crea la vista completa en la ventana modal...
+const cargarDonacionesOverlay = async (categoria) => {
+  // Validadmos
+  if (categoria == "todas") {
+    const donaciones = await cargarDonaciones();
+    console.log(donaciones);
+    const grid_donaciones = document.getElementById(
+      "overlay_donaciones_layout",
+    );
+
+    grid_donaciones.innerHTML = donaciones.map(crearTarjetaDonacion).join("");
+  } else {
+    const donaciones = await cargarDonaciones();
+    const filtrados = donaciones.filter((r) => r.categoria === categoria);
+    const ultimos8 = filtrados.slice(0, 8);
+
+    const grid_donaciones = document.getElementById(
+      "overlay_donaciones_layout",
+    );
+
+    grid_donaciones.innerHTML = ultimos8.map(crearTarjetaDonacion).join("");
+  }
+};
+
+/* --------------------------------------------------------------------------------------------- */
+/*                        RESUMEN AUTOMÁTICO DE TRANSPARENCIA Y RENDICIÓN                        */
+/* --------------------------------------------------------------------------------------------- */
+const actualizarResumenDonaciones = async () => {
+  const donaciones = await cargarDonaciones();
+
+  // 1. Sumar todos los Aportes Económicos propios (economicos + misas + ventas)
+  const totalIngresos = donaciones
+    .filter(
+      (d) =>
+        d.tipo_movimiento === "ingreso" &&
+        ["economicos", "misas", "ventas"].includes(d.categoria),
+    )
+    .reduce((acum, item) => acum + (Number(item.monto) || 0), 0);
+
+  // 2. Contar Ofrendas en Especie (altar + ajuar + viveres + otros)
+  const cantidadEspecie = donaciones.filter((d) =>
+    ["altar", "ajuar", "viveres", "otros"].includes(d.categoria),
+  ).length;
+
+  // 3. Sumar todos los Gastos y Egresos
+  const totalEgresos = donaciones
+    .filter((d) => d.tipo_movimiento === "egreso" || d.categoria === "gastos")
+    .reduce((acum, item) => acum + (Number(item.monto) || 0), 0);
+
+  // Pintar los 3 totales en pantalla con formato moneda ($0,000.00)
+  const elIngresos = document.getElementById("totalEfectivoDonado");
+  const elEspecie = document.getElementById("totalOfrendasEspecie");
+  const elEgresos = document.getElementById("totalGastosEgresos");
+
+  if (elIngresos) {
+    elIngresos.textContent = totalIngresos.toLocaleString("en-US", {
+      style: "currency",
+      currency: "USD",
+    });
+  }
+
+  if (elEspecie) {
+    elEspecie.textContent = `${cantidadEspecie} ${cantidadEspecie === 1 ? "Ofrenda" : "Ofrendas"}`;
+  }
+
+  if (elEgresos) {
+    elEgresos.textContent = totalEgresos.toLocaleString("en-US", {
+      style: "currency",
+      currency: "USD",
+    });
+  }
+
+  // 4. Evaluar Estado de Rendición (últimos 6 días del mes -> "En Proceso")
+  const elEstado = document.getElementById("estadoRendicion");
+  const elDetalleEstado = document.getElementById("detalleRendicion");
+
+  if (elEstado) {
+    const fechaActual = new Date();
+    const anioActual = fechaActual.getFullYear();
+    const mesActual = fechaActual.getMonth();
+    const diaActual = fechaActual.getDate();
+
+    // Último día real del mes actual (28, 29, 30 o 31)
+    const ultimoDiaMes = new Date(anioActual, mesActual + 1, 0).getDate();
+    const diasRestantes = ultimoDiaMes - diaActual;
+
+    // Si faltan 6 días o menos para terminar el mes (ej. del 25 al 31)
+    if (diasRestantes <= 6) {
+      elEstado.textContent = "En Proceso";
+      elEstado.style.color = "#d97706"; // Ámbar / naranja suave de cierre
+      if (elDetalleEstado) {
+        elDetalleEstado.textContent = "Cierre contable mensual en revisión";
+      }
+    } else {
+      elEstado.textContent = "Al Día";
+      elEstado.classList.add("resumen__valor--ok");
+      if (elDetalleEstado) {
+        elDetalleEstado.textContent = "Libro abierto para toda la comunidad";
+      }
+    }
+  }
+};
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
 /*                                     RECURSOS O INVENTARIO                                     */
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
@@ -100,22 +349,20 @@ const mostrarUltimos4 = async () => {
 // Función que filtra los recursos en las categorías...
 const filtrarPorCategoria = async (categoria) => {
   const recursos = await cargarRecursos();
-
   const filtrados = recursos.filter((r) => r.categoria === categoria);
-
   const grid = document.getElementById("recursos_grid");
 
   grid.innerHTML = filtrados
     .map(
       (r) => `
-    <article class="resource__card">
-      <div class="img_recurso" style="background-image: url('${r.imagen}')"></div>
-      <div class="datos_recursos">
-        <h4>${r.titulo}</h4>
-        <p>${r.descripcion_corta}</p>
-      </div>
-    </article>
-  `,
+        <article class="resource__card">
+          <div class="img_recurso" style="background-image: url('${r.imagen}')"></div>
+          <div class="datos_recursos">
+            <h4>${r.titulo}</h4>
+            <p>${r.descripcion_corta}</p>
+          </div>
+        </article>
+      `,
     )
     .join("");
 };
@@ -369,7 +616,6 @@ const mostrarActividad = (video, imagen, titulo, descripcion) => {
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
 
-// Cargar JSON
 // Cargar JSON según el año activo
 const cargarEventosCalendario = async (añoACargar = year) => {
   try {
@@ -777,15 +1023,15 @@ function generarPortada() {
   pagina.classList.add("pagina");
 
   pagina.innerHTML = `
-                        <div class="portada">
-                            <div class="logo">
-                                <img src="IMG/logo_50_aniversario.png" />
-                            </div>
-                            <h2 class="titulo_portada">
-                                Programación de actividades para el año ${year} <br> Hermandad Del Santo Entierro De Cristo, Usulután
-                            </h2>
-                        </div>
-                      `;
+    <div class="portada">
+        <div class="logo">
+            <img src="IMG/logo_50_aniversario.png" />
+        </div>
+        <h2 class="titulo_portada">
+            Programación de actividades para el año ${year} <br> Hermandad Del Santo Entierro De Cristo, Usulután
+        </h2>
+    </div>
+  `;
 
   return pagina;
 }
@@ -798,22 +1044,22 @@ function generarFilaDia(fecha, nombreDia, actividades) {
   let actividadesHTML = actividades
     .map(
       (act) => `
-                  <div class="desglose_actividades_fecha">
-                      <h5>${act.titulo} ${act.hora ? `(${act.hora})` : ""}</h5>
-                      <p class="detalle_actividad">${act.descripcion}</p>
-                  </div>
-                `,
+        <div class="desglose_actividades_fecha">
+            <h5>${act.titulo} ${act.hora ? `(${act.hora})` : ""}</h5>
+            <p class="detalle_actividad">${act.descripcion}</p>
+        </div>
+      `,
     )
     .join("");
 
   return `
-            <div class="dias_mes_actividades">
-                <div class="fecha_nombre_dia">
-                    <h5>${formatearFecha(fecha)} - ${nombreDia}</h5>
-                </div>
-                ${actividadesHTML}
-            </div>
-          `;
+    <div class="dias_mes_actividades">
+        <div class="fecha_nombre_dia">
+            <h5>${formatearFecha(fecha)} - ${nombreDia}</h5>
+        </div>
+        ${actividadesHTML}
+    </div>
+  `;
 }
 
 function crearPaginaMes(nombreMes, año, incluirTitulo = true) {
@@ -824,11 +1070,11 @@ function crearPaginaMes(nombreMes, año, incluirTitulo = true) {
 
   if (incluirTitulo) {
     html += `
-              <div class="nombre_mes">
-                  <h1>${nombreMes} - ${año}</h1>
-                  <p>Programación de actividades para el mes de ${nombreMes}</p>
-              </div>
-            `;
+      <div class="nombre_mes">
+          <h1>${nombreMes} - ${año}</h1>
+          <p>Programación de actividades para el mes de ${nombreMes}</p>
+      </div>
+    `;
   }
 
   html += `<div class="filas"></div>`;
@@ -837,7 +1083,6 @@ function crearPaginaMes(nombreMes, año, incluirTitulo = true) {
   return pagina;
 }
 
-/* ------------------ ALGORITMO INTELIGENTE POR ALTURA ------------------ */
 /* ------------------ ALGORITMO INTELIGENTE POR ALTURA ------------------ */
 function generarPaginasPorAltura(nombreMes, año, datosMes) {
   const contenedor = document.getElementById("contenedor_pdf");
@@ -895,11 +1140,9 @@ function generarPaginasPorAltura(nombreMes, año, datosMes) {
 function generarPDFCompleto(json) {
   const contenedor = document.getElementById("contenedor_pdf");
 
-  // ✅ Limpiar antes de generar
+  // Limpiar antes de generar
   contenedor.innerHTML = "";
-
   contenedor.appendChild(generarPortada());
-
   const meses = agruparPorMes(json);
 
   Object.keys(meses).forEach((nombreMes) => {
@@ -1098,20 +1341,56 @@ overlayClose.addEventListener("click", cerrarOverlay);
 
 // Evento clic para que muestre la infomación del recurso seleccionado...
 document.addEventListener("click", (e) => {
-  if (!e.target.closest(".overlay_categorias button")) return;
-
+  if (!e.target.closest(".overlay_categorias_donaciones button")) return;
   const btn = e.target;
+  document
+    .querySelectorAll(".overlay_categorias_donaciones button")
+    .forEach((b) => b.classList.remove("active"));
 
+  btn.classList.add("active");
+  const categoria = btn.dataset.cat;
+  cargarDonacionesOverlay(categoria);
+});
+
+// Evento clic para que muestre la infomación del recurso seleccionado...
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".overlay_categorias button")) return;
+  const btn = e.target;
   document
     .querySelectorAll(".overlay_categorias button")
     .forEach((b) => b.classList.remove("active"));
 
   btn.classList.add("active");
-
   const categoria = btn.dataset.cat;
-
   cargarRecursosOverlay(categoria);
 });
+
+// Evento clic para los botones de la navbar de la ventana de recursos...
+document
+  .getElementById("categorias_donaciones")
+  .addEventListener("click", (e) => {
+    if (e.target.tagName !== "BUTTON") return;
+
+    // Quitar active de todos
+    document
+      .querySelectorAll("#categorias_donaciones button")
+      .forEach((btn) => btn.classList.remove("active"));
+
+    // Activar el botón clickeado
+    e.target.classList.add("active");
+
+    // Obtener categoría
+    const categoria = e.target.dataset.cat;
+    console.log(categoria);
+
+    // Filtrar
+    filtrarPorCategoriaDonaciones(categoria);
+  });
+
+// Evento clic para mostrar la ventana de todos los recursos...
+document
+  .getElementById("btnVerTodo_donaciones")
+  .addEventListener("click", abrirOverlayDonaciones);
 
 // Evento clic para mostrar la ventana de todos los recursos...
 document
@@ -1181,7 +1460,7 @@ pdprivacidad.addEventListener("click", () => {
 
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
-/*                                     BUSCADOR EN VENTANAS                                      */
+/*                                           BUSCADOR                                            */
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
 document.addEventListener("input", (e) => {
@@ -1241,6 +1520,8 @@ video_noticias.addEventListener("click", () => {
 /*                                        INICIALIZACIÓN                                         */
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
+mostrarUltimos8_donativos(); /* Mostrar los ultimos 8 donacioens */
+actualizarResumenDonaciones();
 mostrarUltimos4(); /* Mostrar los ultimos 4 recursos */
 filtrarPorCategoria("otros"); /* Filtramos los recursos en categoria OTROS */
 cargarVideosActividades(); /* Cargamos las actividades */
@@ -1255,6 +1536,5 @@ renderCalendar(); /* Cargamos el calendario */
 
   const fechaHoyStr = `${hoy.getFullYear()}-${String(hoy.getMonth() + 1).padStart(2, "0")}-${String(hoy.getDate()).padStart(2, "0")}`;
   mostrarActividadesDelDia(fechaHoyStr);
-
   seleccionarDiaPorFecha(fechaHoyStr);
 })();

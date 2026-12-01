@@ -261,6 +261,12 @@ input:focus {
   gap: 20px;
 }
 
+.donaciones_grid_layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
 .donacion__card {
   background: var(--color_blanco);
   border: 1px solid #eee;
@@ -282,6 +288,10 @@ input:focus {
   border-left-color: var(--color_morado);
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
   cursor: pointer;
+}
+
+.donacion__card:hover .donacion__monto {
+  color: var(--color_morado);
 }
 
 .donacion__header {
@@ -360,7 +370,7 @@ input:focus {
 
 .donacion__estado {
   font-family: var(--fuente_texto);
-  font-size: 13px;
+  font-size: 16px;
   font-weight: bold;
   display: block;
 }
@@ -1128,13 +1138,15 @@ input:focus {
 }
 
 /*--------------------------------------------------------------------------------------------------------------------*/
-.overlay_categorias {
+.overlay_categorias,
+.overlay_categorias_donaciones {
   display: flex;
   gap: 12px;
   margin-bottom: 20px;
 }
 
-.overlay_categorias button {
+.overlay_categorias button,
+.overlay_categorias_donaciones button {
   padding: 8px 16px;
   border: 1px solid var(--color_dorado);
   background: var(--color_blanco);
@@ -1144,7 +1156,8 @@ input:focus {
   text-transform: uppercase;
 }
 
-.overlay_categorias button.active {
+.overlay_categorias button.active,
+.overlay_categorias_donaciones button.active {
   background: var(--color_morado);
   color: var(--color_blanco);
 }
