@@ -48,7 +48,8 @@
   transition: all 0.2s ease-in-out;
 }
 
-.navbar__menu a:hover {
+.navbar__menu a:hover,
+.navbar__menu a.active {
   color: var(--color_morado);
   border-bottom: 2px solid var(--color_morado);
 }
@@ -329,12 +330,17 @@ input:focus {
   color: var(--color_negro);
 }
 
-.donacion__monto {
+.donacion__monto,
+.donacion__monto_gasto {
   font-family: var(--fuente_titulo);
   font-size: 22px;
   color: var(--color_dorado);
   margin: 0 0 8px 0;
   font-weight: bold;
+}
+
+.donacion__monto_gasto {
+  color: var(--color_rojo);
 }
 
 .donacion__donante strong {
@@ -385,16 +391,16 @@ input:focus {
 }
 
 .donacion__card--gasto {
-  border-left-color: #a93226;
+  border-left-color: var(--color_rojo);
 }
 
 .badge--gastos {
-  background: #f9ebea;
-  color: #a93226;
+  background: var(--color_rojo_fondo);
+  color: var(--color_rojo);
 }
 
 .estado--gasto {
-  color: #a93226;
+  color: var(--color_rojo);
 }
 
 /* ------------------------------------------------------------------------------ */
@@ -997,7 +1003,7 @@ input:focus {
 
 .footer__column h4 {
   font-family: var(--fuente_titulo);
-  font-size: 1rem;
+  font-size: 22px;
   margin-bottom: 12px;
 }
 
@@ -1014,7 +1020,7 @@ input:focus {
 .footer__column ul li a {
   color: var(--color_blanco);
   text-decoration: none;
-  font-size: 14px;
+  font-size: 18px;
   cursor: pointer;
   transition: 0.5s;
 }
@@ -1115,6 +1121,7 @@ input:focus {
   font-family: var(--fuente_texto);
   font-size: 18px;
   color: var(--color_negro);
+  text-align: justify;
 }
 
 /* Botón cerrar */

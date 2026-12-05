@@ -1,0 +1,264 @@
+{
+  "qsomos": {
+    "titulo": "¿Quiénes Somos?",
+    "bloques": [
+      {
+        "tipo": "parrafo",
+        "texto": "La Hermandad del Santo Entierro de Cristo es una comunidad de fe y servicio profundamente arraigada en la tradición católica. Desde su fundación, hemos caminado juntos como hermanos y hermanas, guiados por la esperanza en la resurrección y el amor de Dios manifestado en Jesucristo. Nuestra misión es mantener viva la devoción al misterio de la Pasión, Muerte y Resurrección del Señor, mostrando en cada procesión parte del calvario de Jesús y fortaleciendo la fe de nuestro pueblo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A lo largo de los años, la Hermandad ha sido testigo de innumerables momentos de gracia: celebraciones solemnes, encuentros comunitarios, obras de caridad y la incorporación de nuevas generaciones que han asumido con entusiasmo el compromiso de servir. Hemos perseverado en medio de dificultades, siempre con la certeza de que nuestra labor no es en vano, sino que contribuye al bien de la comunidad y a la transmisión de nuestra fe católica."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Nuestra historia está marcada por la fidelidad y la entrega. En nuestros 50 años de vida y servicio hemos acompañado a la parroquia en cada actividad, apoyando la pastoral y extendiendo nuestra misión a otras comunidades. Hemos tenido la bendición de participar en momentos históricos, como la canonización de San Óscar Romero, donde el Papa Francisco bendijo nuestra primera acta con la firma y sello de nuestro fundador, hoy santo. Este hecho nos recuerda que nuestra Hermandad tiene un origen sagrado y un llamado especial a continuar la obra de Dios en nuestra parroquia."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La Hermandad no es solo un grupo de servidores, sino una familia espiritual que acoge a todos los que desean vivir su fe de manera auténtica y comunitaria. Invitamos a cada persona a unirse, a compartir sus intenciones, a agradecer los favores recibidos y a pedir oración, porque creemos que la fuerza de la comunidad se manifiesta cuando caminamos juntos en la fe."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Asimismo, reconocemos que la misión de la Hermandad requiere esfuerzo y recursos. Por ello, con respeto y gratitud, abrimos también la posibilidad de que quienes deseen colaborar con una donación puedan hacerlo. No importa la cantidad: ya sea un centavo, dos, tres o cinco, cada aporte es recibido con gratitud y destinado al bien de nuestra comunidad, para que podamos seguir llevando nuestra fe católica y mostrando parte del calvario de Jesús en cada procesión."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hoy, mirando hacia el futuro y preparándonos para nuestras bodas de oro, nos comprometemos a que los 50 años de la Hermandad no sean solo una celebración, sino el inicio de una nueva etapa, con una imagen renovada y fortalecida, que continúe sirviendo a Dios y a la comunidad con dignidad, esperanza y amor."
+      }
+    ]
+  },
+
+  "tycondiciones": {
+    "titulo": "Términos y Condiciones",
+    "bloques": [
+      { "tipo": "subtitulo", "texto": "1. Uso del sitio web" },
+      {
+        "tipo": "parrafo",
+        "texto": "Este sitio web de la Hermandad del Santo Entierro está destinado a compartir información, noticias, actividades y mensajes de fe católica. Al acceder y utilizar este sitio, aceptás hacerlo con respeto, sin alterar ni utilizar indebidamente sus contenidos."
+      },
+      { "tipo": "subtitulo", "texto": "2. Contenido" },
+      {
+        "tipo": "parrafo",
+        "texto": "Todos los textos, imágenes, videos y materiales publicados son propiedad de la Hermandad o han sido compartidos con autorización. No está permitido copiarlos, modificarlos o distribuirlos sin consentimiento previo."
+      },
+      { "tipo": "subtitulo", "texto": "3. Intenciones y mensajes" },
+      {
+        "tipo": "parrafo",
+        "texto": "Los mensajes enviados a través de los formularios de contacto (intenciones, agradecimientos, peticiones de oración) serán tratados con respeto y presentados en comunidad. La Hermandad se reserva el derecho de moderar o no publicar mensajes que sean ofensivos, inapropiados o contrarios a la fe católica."
+      },
+      { "tipo": "subtitulo", "texto": "4. Donaciones" },
+      {
+        "tipo": "parrafo",
+        "texto": "Las donaciones recibidas, sin importar la cantidad, serán destinadas al fortalecimiento de la comunidad y a la misión de la Hermandad: llevar nuestra fe católica y mostrar parte del calvario de Jesús en cada procesión. Toda ayuda es recibida con gratitud y transparencia."
+      },
+      { "tipo": "subtitulo", "texto": "5. Privacidad" },
+      {
+        "tipo": "parrafo",
+        "texto": "La información personal compartida (nombre, correo electrónico, intenciones) será utilizada únicamente para fines comunitarios y no será divulgada a terceros sin autorización."
+      },
+      { "tipo": "subtitulo", "texto": "6. Responsabilidad" },
+      {
+        "tipo": "parrafo",
+        "texto": "La Hermandad no se hace responsable por el uso indebido del sitio ni por enlaces externos que puedan aparecer en él. El visitante es responsable de navegar con respeto y prudencia."
+      },
+      { "tipo": "subtitulo", "texto": "7. Modificaciones" },
+      {
+        "tipo": "parrafo",
+        "texto": "La Hermandad se reserva el derecho de actualizar estos Términos y Condiciones en cualquier momento, para reflejar mejor su misión y las necesidades de la comunidad."
+      }
+    ]
+  },
+
+  "pdprivacidad": {
+    "titulo": "Política de Privacidad",
+    "bloques": [
+      { "tipo": "subtitulo", "texto": "1. Información recopilada" },
+      {
+        "tipo": "parrafo",
+        "texto": "La Hermandad del Santo Entierro puede recibir información personal como nombre, correo electrónico e intenciones enviadas a través de los formularios de contacto."
+      },
+      { "tipo": "subtitulo", "texto": "2. Uso de la información" },
+      {
+        "tipo": "parrafo",
+        "texto": "La información compartida será utilizada únicamente para fines comunitarios: presentar intenciones en oración, responder mensajes y fortalecer la misión de la Hermandad."
+      },
+      { "tipo": "subtitulo", "texto": "3. Confidencialidad" },
+      {
+        "tipo": "parrafo",
+        "texto": "Los datos personales no serán divulgados a terceros sin autorización expresa. Se tratarán siempre con respeto y discreción."
+      },
+      { "tipo": "subtitulo", "texto": "4. Donaciones" },
+      {
+        "tipo": "parrafo",
+        "texto": "Los datos relacionados con donaciones serán manejados con transparencia y destinados exclusivamente al bien de la comunidad y a la misión de llevar nuestra fe católica en cada procesión."
+      },
+      { "tipo": "subtitulo", "texto": "5. Seguridad" },
+      {
+        "tipo": "parrafo",
+        "texto": "Se tomarán medidas razonables para proteger la información compartida, aunque el uso de internet nunca garantiza seguridad absoluta."
+      },
+      { "tipo": "subtitulo", "texto": "6. Enlaces externos" },
+      {
+        "tipo": "parrafo",
+        "texto": "Este sitio puede contener enlaces a páginas externas. La Hermandad no se responsabiliza por las políticas de privacidad de sitios ajenos."
+      },
+      { "tipo": "subtitulo", "texto": "7. Actualizaciones" },
+      {
+        "tipo": "parrafo",
+        "texto": "La Hermandad se reserva el derecho de actualizar esta Política de Privacidad en cualquier momento, para reflejar mejor su misión y las necesidades de la comunidad."
+      }
+    ]
+  },
+
+  "visitas": {
+    "titulo": "Visitas Fraternas y Peregrinaciones",
+    "bloques": [
+      {
+        "tipo": "parrafo",
+        "texto": "Como parte de nuestra misión evangelizadora, la Hermandad realiza visitas y acompaña celebraciones en comunidades hermanas."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/jubileo_jucuapa_2025.jpg",
+        "pie": "Participación y visita de la Hermandad en el Jubileo en Jucuapa."
+      }
+    ]
+  },
+
+  "altares": {
+    "titulo": "Altares Solemnes de la Hermandad",
+    "bloques": [
+      {
+        "tipo": "parrafo",
+        "texto": "La elaboración de altares efímeros es una de las expresiones más profundas de nuestra fe y arte sacro, donde la comunidad une creatividad, sacrificio y devoción para rendir honor a Jesús Sacramentado."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Altar Mayor del 50.° Aniversario: Una Providencia de Dios"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para la solemne Eucaristía de acción de gracias por nuestras Bodas de Oro —presidida por el señor Obispo en nuestro templo parroquial—, el presbiterio fue revestido con exuberantes arreglos florales en tonos blancos, amarillos y lilas que enmarcaron el altar mayor y el ambón, donde lucía con orgullo el escudo conmemorativo de los 50 años de la Hermandad del Santo Entierro de Cristo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En esta celebración tan íntima y trascendental estuvieron presentes únicamente nuestras dos veneradas imágenes titulares: a la derecha del presbiterio, la Santísima Virgen Dolorosa revestida con su manto azul y túnica brocada en oro, custodiada por el ruego «Sed nuestra salvación»; y a la izquierda, al pie del ambón de la Palabra, la imagen de Jesús Yacente."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Este montaje guarda una anécdota que toda la Hermandad recuerda con profundo asombro y gratitud: al preparar el sitial para Jesús Yacente, se decidió colocarlo sobre la misma Arca de la Alianza dorada que meses atrás habíamos construido para la festividad del Corpus Christi. Para sorpresa y emoción de todos, la imagen encajó con tal armonía, proporción y solemnidad sobre el Arca que parecía como si Dios mismo lo hubiera dispuesto y preescrito desde antes para ese día histórico, uniendo simbólicamente el misterio del Cuerpo Eucarístico con el Cuerpo Yacente del Redentor en nuestro jubileo de oro."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/altares/50_aniversario_2026_altar_parroquia.jpg",
+        "pie": "Solemne Eucaristía del 50.° Aniversario: Jesús Yacente reposando providencialmente sobre el Arca de la Alianza junto a Nuestra Señora de los Dolores."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Altar de Corpus Christi 2026: El Maná y el Arca de la Alianza"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante años, a nuestra Hermandad se le asignaba tradicionalmente el sector más complejo de decorar para la solemnidad del Corpus Christi: el atrio del templo parroquial. Sin embargo, gracias a la gestión de la Junta Directiva 2025-2027, se logró establecer a partir de 2026 una rotación justa y fraterna de los espacios entre todos los grupos parroquiales (manteniendo el primer altar a cargo del colegio)."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El 7 de junio de 2026, nuestra Hermandad levantó con profundo fervor un altar inspirado en el misterio eucarístico del Maná del desierto y el Arca de la Alianza, prefiguración bíblica del Cuerpo y la Sangre de Cristo. El montaje destacó por una imponente representación dorada del Arca custodiada por querubines y el monograma JHS sobre un lecho de nubes, respaldada por un majestuoso dosel rojo coronado por el Cordero de Dios (Agnus Dei), arreglos florales naturales, alfombra ceremonial, reclinatorio de adoración y nuestro estandarte oficial en Usulután."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/altares/corpus_2026_altar_2.jpg",
+        "pie": "Altar de Corpus Christi elaborado por la Hermandad el 7 de junio de 2026 bajo el misterio del Arca de la Alianza y el Maná."
+      }
+    ]
+  },
+
+  "proseciones": { "titulo": "Procesiones", "bloques": [] },
+  "nparroquia": { "titulo": "Nuestra Parroquia", "bloques": [] },
+  "reliquias": { "titulo": "Reliquias", "bloques": [] },
+  "adquisiciones": { "titulo": "Adquisiciones", "bloques": [] },
+  "restauraciones": { "titulo": "Restauraciones", "bloques": [] },
+  "uniformes": {
+    "titulo": "Nuestros Uniformes: Identidad y Tradición",
+    "bloques": [
+      {
+        "tipo": "parrafo",
+        "texto": "A lo largo de nuestros 50 años de historia, la vestimenta de la Hermandad del Santo Entierro de Cristo ha sido signo visible de reverencia, penitencia, orden y servicio al altar. Cada prenda y color litúrgico guarda un profundo significado espiritual que acompaña los distintos momentos del año."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "1. Primer Uniforme (El Fundacional)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Este es el hábito original con el que nació nuestra Hermandad hace medio siglo, bajo la bendición y firma fundacional de San Óscar Arnulfo Romero. Su diseño sobrio y solemne representa la humildad, el recogimiento y la disposición al servicio."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "<strong>Caballeros:</strong> Túnica larga de manga completa en color beige, pañoleta beige en la cabeza y cincho morado en la cintura. En el pecho porta la escarapela oficial de la Hermandad, rosario al cuello, guantes y horquilla de carga. Por debajo se viste estrictamente camisa blanca, pantalón de vestir negro y zapatos negros de lustre.",
+          "<strong>Damas:</strong> Vestido largo en color beige de manga corta con cincho morado en la cintura, escarapela oficial en el pecho, rosario, medias color piel y zapatos negros de lustre.",
+          "<strong>Variante Litúrgica (Vigilia Pascual y Tiempo Ordinario):</strong> Durante el tiempo penitencial las hermanas portan mantilla negra; al llegar la Vigilia Pascual —celebrando que Cristo ha resucitado— y en el resto del tiempo litúrgico, la mantilla negra se cambia por mantilla blanca de encaje y el cincho morado se sustituye por uno del mismo color beige de la túnica."
+        ]
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/uniformes/uniforme_1_caballero.jpg",
+        "pie": "Primer uniforme fundacional (Caballeros): túnica y pañoleta beige, cincho morado, rosario y escarapela oficial."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/uniformes/uniforme_1_dama.jpg",
+        "pie": "Primer uniforme fundacional (Damas): variante pascual con mantilla blanca de encaje, vestido beige y distintivo oficial."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "2. Segundo Uniforme (Tiempo de Cuaresma)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Este hábito penitencial es de uso exclusivo durante el tiempo de Cuaresma, acompañando los ejercicios piadosos, Vía Crucis y preparativos previos a la Semana Mayor."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "<strong>Caballeros:</strong> Túnica larga de manga completa en color morado penitencial, ceñida a la cintura con un cíngulo o lazo blanco (símbolo de pureza y conversión), escarapela oficial en el pecho, rosario, camisa blanca, pantalón de vestir negro y zapatos negros de lustre.",
+          "<strong>Damas:</strong> Vestido en color morado siguiendo el estilo tradicional de la Hermandad, con cincho morado en la cintura, mantilla negra en señal de recogimiento penitencial, escarapela oficial, rosario, medias color piel y zapatos negros de lustre."
+        ]
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/uniformes/uniforme_2_cuaresma.jpg",
+        "pie": "Segundo uniforme de Cuaresma: hábito morado con cíngulo blanco en caballeros y mantilla negra en damas."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "3. Tercer Uniforme (Presentaciones y Solemnidades)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Este hábito solemne en color blanco se utiliza en presentaciones oficiales y festividades patronales —como las celebraciones en honor a nuestra Patrona, Nuestra Señora de la Paz o el Divino Salvador del Mundo—, distinguiéndose de las procesiones penitenciales propias de nuestra Hermandad."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "<strong>Caballeros y Damas:</strong> Vestimenta íntegra en color blanco (túnica en los caballeros y vestido en las damas) manteniendo en ambos casos el cincho morado en la cintura de forma permanente como sello identitario de la Hermandad del Santo Entierro, acompañado de su escarapela oficial, rosario y calzado negro de lustre."
+        ]
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/uniformes/uniforme_3_presentaciones.jpg",
+        "pie": "Tercer uniforme de presentaciones y fiestas patronales: hábito blanco con cincho morado."
+      }
+    ]
+  },
+
+  "fundadores": { "titulo": "Fundadores", "bloques": [] },
+  "mdperceverancia": { "titulo": "Miembros de Perseverancia", "bloques": [] },
+  "reconocimientos": { "titulo": "Reconocimientos", "bloques": [] },
+  "mfallecidos": {
+    "titulo": "Miembros Fallecidos (In Memoriam)",
+    "bloques": []
+  }
+}

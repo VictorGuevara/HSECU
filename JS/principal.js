@@ -3,7 +3,8 @@
 /*                                      VARIABLES GLOBALES                                       */
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
-
+const navLinks = document.querySelectorAll(".navbar__menu a");
+const seccionesMenu = document.querySelectorAll("section[id]");
 const overlay = document.getElementById("overlay");
 const overlayContent = document.getElementById("overlayContent");
 const overlayClose = document.getElementById("overlayClose");
@@ -64,6 +65,45 @@ const mfallecidos = document.getElementById("mfallecidos");
 
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
+/*                                     NAVEGACIÓN - (NAVBAR)                                     */
+/*                                                                                               */
+/* --------------------------------------------------------------------------------------------- */
+// Validamos el item INICIO para marcarlo al cargar la página...
+if (navLinks.length > 0) {
+  navLinks[0].classList.add("active");
+}
+
+// Marcar al hacer clic en cualquier opción del menú.
+navLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    navLinks.forEach((item) => item.classList.remove("active"));
+    link.classList.add("active");
+  });
+});
+
+// Actualizar automáticamente mientras el usuario hace scroll por la página...
+window.addEventListener("scroll", () => {
+  let seccionActual = "";
+
+  seccionesMenu.forEach((seccion) => {
+    const topSeccion = seccion.offsetTop - 150; // Compensa la altura del navbar fijo
+    if (window.scrollY >= topSeccion) {
+      seccionActual = seccion.getAttribute("id");
+    }
+  });
+
+  if (seccionActual) {
+    navLinks.forEach((link) => {
+      link.classList.remove("active");
+      if (link.getAttribute("href") === `#${seccionActual}`) {
+        link.classList.add("active");
+      }
+    });
+  }
+});
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                                                                               */
 /*                                  DONACIONES O TRANSPARENCIA                                   */
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
@@ -107,7 +147,7 @@ const crearTarjetaDonacion = (r) => {
       </div>
 
       <span class="donacion__badge badge--${r.categoria}">${r.etiqueta}</span>
-      <h4 class="donacion__monto">${r.ofrenda}</h4>
+      <h4 class="${esGasto ? "donacion__monto_gasto" : "donacion__monto"}">${r.ofrenda}</h4>
       <p class="donacion__donante">
         <strong>${esGasto ? "Rubro:" : "Donante:"}</strong> ${r.donante}
       </p>
@@ -191,12 +231,12 @@ const generarNavbarCategoriasDonaciones = (conteos) => {
   `;
 };
 
-// Función que cuenta las actividades del archivo Json...
+// Función que cuenta los registros del archivo Json...
 const obtenerConteosDonaciones = async () => {
   const donaciones = await cargarDonaciones();
 
   return {
-    todas: donaciones.filter((r) => r.categoria === "todas").length,
+    todas: donaciones.length, // <-- Total real de registros
     economicos: donaciones.filter((r) => r.categoria === "economicos").length,
     misas: donaciones.filter((r) => r.categoria === "misas").length,
     ventas: donaciones.filter((r) => r.categoria === "ventas").length,
@@ -209,26 +249,27 @@ const obtenerConteosDonaciones = async () => {
 
 // Función que crea la vista completa en la ventana modal...
 const cargarDonacionesOverlay = async (categoria) => {
-  // Validadmos
-  if (categoria == "todas") {
-    const donaciones = await cargarDonaciones();
-    console.log(donaciones);
-    const grid_donaciones = document.getElementById(
-      "overlay_donaciones_layout",
-    );
+  const donaciones = await cargarDonaciones();
 
-    grid_donaciones.innerHTML = donaciones.map(crearTarjetaDonacion).join("");
+  // Ordenar siempre de más reciente a más antigua
+  donaciones.sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
+
+  if (categoria === "todas") {
+    donacionesFiltradas = donaciones;
   } else {
-    const donaciones = await cargarDonaciones();
-    const filtrados = donaciones.filter((r) => r.categoria === categoria);
-    const ultimos8 = filtrados.slice(0, 8);
-
-    const grid_donaciones = document.getElementById(
-      "overlay_donaciones_layout",
-    );
-
-    grid_donaciones.innerHTML = ultimos8.map(crearTarjetaDonacion).join("");
+    donacionesFiltradas = donaciones.filter((r) => r.categoria === categoria);
   }
+
+  // Limpiar el buscador si el usuario cambia de pestaña
+  const inputBuscador = document.getElementById("buscadorDonaciones");
+  if (inputBuscador) inputBuscador.value = "";
+
+  const grid_donaciones = document.getElementById("overlay_donaciones_layout");
+  if (!grid_donaciones) return;
+
+  grid_donaciones.innerHTML = donacionesFiltradas.length
+    ? donacionesFiltradas.map(crearTarjetaDonacion).join("")
+    : `<p>No hay registros en esta categoría.</p>`;
 };
 
 /* --------------------------------------------------------------------------------------------- */
@@ -1225,111 +1266,104 @@ const cerrarOverlay = () => {
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
 
-let quienessomos = `
-    <h2>¿Quiénes Somos?</h2>
-    <p>
-      La Hermandad del Santo Entierro de Cristo es una comunidad de fe y servicio
-      profundamente arraigada en la tradición católica. Desde su fundación, hemos
-      caminado juntos como hermanos y hermanas, guiados por la esperanza en la
-      resurrección y el amor de Dios manifestado en Jesucristo. Nuestra misión es
-      mantener viva la devoción al misterio de la Pasión, Muerte y Resurrección del
-      Señor, mostrando en cada procesión parte del calvario de Jesús y fortaleciendo
-      la fe de nuestro pueblo.
-    </p>
+/* --------------------------------------------------------------------------------------------- */
+/*                                 CONTENIDO DINÁMICO DEL FOOTER                                 */
+/* --------------------------------------------------------------------------------------------- */
+let footerDataCache = null;
 
-    <p>
-      A lo largo de los años, la Hermandad ha sido testigo de innumerables momentos
-      de gracia: celebraciones solemnes, encuentros comunitarios, obras de caridad y
-      la incorporación de nuevas generaciones que han asumido con entusiasmo el
-      compromiso de servir. Hemos perseverado en medio de dificultades, siempre con
-      la certeza de que nuestra labor no es en vano, sino que contribuye al bien de
-      la comunidad y a la transmisión de nuestra fe católica.
-    </p>
+const cargarInfoFooter = async () => {
+  if (footerDataCache) return footerDataCache;
+  try {
+    const res = await fetch("../JSON/footer_info.json");
+    if (!res.ok) throw new Error("No se encontró footer_info.json");
+    footerDataCache = await res.json();
+    return footerDataCache;
+  } catch (error) {
+    console.warn("Error cargando ../JSON/footer_info.json:", error);
+    return {};
+  }
+};
 
-    <p>
-      Nuestra historia está marcada por la fidelidad y la entrega. En 49 años de vida
-      hemos acompañado a la parroquia en cada actividad, apoyando la pastoral y
-      extendiendo nuestra misión a otras comunidades. Hemos tenido la bendición de
-      participar en momentos históricos, como la canonización de San Óscar Romero,
-      donde el Papa Francisco bendijo nuestra primera acta con la firma y sello de
-      nuestro fundador, hoy santo. Este hecho nos recuerda que nuestra Hermandad
-      tiene un origen sagrado y un llamado especial a continuar la obra de Dios en
-      nuestra parroquia.
-    </p>
+// Función universal que arma títulos, párrafos, imágenes y listas indefinidas desde el JSON
+const abrirSeccionFooter = async (idSeccion) => {
+  const datos = await cargarInfoFooter();
+  const seccion = datos[idSeccion];
 
-    <p>
-      La Hermandad no es solo un grupo de servidores, sino una familia espiritual que
-      acoge a todos los que desean vivir su fe de manera auténtica y comunitaria.
-      Invitamos a cada persona a unirse, a compartir sus intenciones, a agradecer los
-      favores recibidos y a pedir oración, porque creemos que la fuerza de la
-      comunidad se manifiesta cuando caminamos juntos en la fe.
-    </p>
+  if (!seccion || !seccion.bloques || seccion.bloques.length === 0) {
+    abrirOverlay(`
+      <h2>${seccion ? seccion.titulo : "Información de la Hermandad"}</h2>
+      <p>Próximamente compartiremos los detalles e imágenes históricas de esta sección, conmemorando nuestros 50 años de fe, servicio y tradición.</p>
+    `);
+    return;
+  }
 
-    <p>
-      Asimismo, reconocemos que la misión de la Hermandad requiere esfuerzo y
-      recursos. Por ello, con respeto y gratitud, abrimos también la posibilidad de
-      que quienes deseen colaborar con una donación puedan hacerlo. No importa la
-      cantidad: ya sea un centavo, dos, tres o cinco, cada aporte es recibido con
-      gratitud y destinado al bien de nuestra comunidad, para que podamos seguir
-      llevando nuestra fe católica y mostrando parte del calvario de Jesús en cada
-      procesión.
-    </p>
+  // Recorre cada bloque en el orden en que esté en el JSON
+  const contenidoHTML = seccion.bloques
+    .map((bloque) => {
+      switch (bloque.tipo) {
+        case "subtitulo":
+          return `<h3>${bloque.texto}</h3>`;
 
-    <p>
-      Hoy, mirando hacia el futuro y preparándonos para nuestras bodas de oro, nos
-      comprometemos a que los 50 años de la Hermandad no sean solo una celebración,
-      sino el inicio de una nueva etapa, con una imagen renovada y fortalecida, que
-      continúe sirviendo a Dios y a la comunidad con dignidad, esperanza y amor.
-    </p>
-  `;
+        case "parrafo":
+          return `<p>${bloque.texto}</p>`;
 
-let terminosycondiciones = `
-    <h2>Términos y Condiciones</h2>
-    <h3>1. Uso del sitio web</h3>
-    <p>Este sitio web de la Hermandad del Santo Entierro está destinado a compartir información, noticias, actividades y mensajes de fe católica. Al acceder y utilizar este sitio, aceptás hacerlo con respeto, sin alterar ni utilizar indebidamente sus contenidos.</p>
+        case "imagen":
+          return `
+            <figure style="margin: 24px 0; text-align: center;">
+              <img src="${bloque.ruta}" alt="${bloque.pie || seccion.titulo}" 
+                   style="width: 100%; max-height: 450px; object-fit: cover; border-radius: 10px; border: 1px solid var(--color_dorado);">
+              ${bloque.pie ? `<figcaption style="margin-top: 8px; font-size: 14px; color: #666; font-style: italic;">${bloque.pie}</figcaption>` : ""}
+            </figure>
+          `;
 
-    <h3>2. Contenido</h3>
-    <p>Todos los textos, imágenes, videos y materiales publicados son propiedad de la Hermandad o han sido compartidos con autorización. No está permitido copiarlos, modificarlos o distribuirlos sin consentimiento previo.</p>
+        case "lista":
+          return `
+            <ul style="margin: 15px 0 25px 20px; line-height: 1.8; font-size: 18px;">
+              ${bloque.items.map((item) => `<li>${item}</li>`).join("")}
+            </ul>
+          `;
 
-    <h3>3. Intenciones y mensajes</h3>
-    <p>Los mensajes enviados a través de los formularios de contacto (intenciones, agradecimientos, peticiones de oración) serán tratados con respeto y presentados en comunidad. La Hermandad se reserva el derecho de moderar o no publicar mensajes que sean ofensivos, inapropiados o contrarios a la fe católica.</p>
+        default:
+          return "";
+      }
+    })
+    .join("");
 
-    <h3>4. Donaciones</h3>
-    <p>Las donaciones recibidas, sin importar la cantidad, serán destinadas al fortalecimiento de la comunidad y a la misión de la Hermandad: llevar nuestra fe católica y mostrar parte del calvario de Jesús en cada procesión. Toda ayuda es recibida con gratitud y transparencia.</p>
+  abrirOverlay(`
+    <h2>${seccion.titulo}</h2>
+    ${contenidoHTML}
+  `);
+};
 
-    <h3>5. Privacidad</h3>
-    <p>La información personal compartida (nombre, correo electrónico, intenciones) será utilizada únicamente para fines comunitarios y no será divulgada a terceros sin autorización.</p>
+// Conectar automáticamente los 15 enlaces del footer
+const idsFooter = [
+  "qsomos",
+  "tycondiciones",
+  "pdprivacidad",
+  "visitas",
+  "altares",
+  "proseciones",
+  "nparroquia",
+  "reliquias",
+  "adquisiciones",
+  "restauraciones",
+  "uniformes",
+  "fundadores",
+  "mdperceverancia",
+  "reconocimientos",
+  "mfallecidos",
+];
 
-    <h3>6. Responsabilidad</h3>
-    <p>La Hermandad no se hace responsable por el uso indebido del sitio ni por enlaces externos que puedan aparecer en él. El visitante es responsable de navegar con respeto y prudencia.</p>
+idsFooter.forEach((id) => {
+  const enlace = document.getElementById(id);
+  if (enlace) {
+    enlace.addEventListener("click", (e) => {
+      e.preventDefault();
+      abrirSeccionFooter(id);
+    });
+  }
+});
 
-    <h3>7. Modificaciones</h3>
-    <p>La Hermandad se reserva el derecho de actualizar estos Términos y Condiciones en cualquier momento, para reflejar mejor su misión y las necesidades de la comunidad.</p>
-  `;
-
-let politicasdeprivacidad = `
-    <h2>Política de Privacidad</h2>
-    <h3>1. Información recopilada</h3>
-    <p>La Hermandad del Santo Entierro puede recibir información personal como nombre, correo electrónico e intenciones enviadas a través de los formularios de contacto.</p>
-
-    <h3>2. Uso de la información</h3>
-    <p>La información compartida será utilizada únicamente para fines comunitarios: presentar intenciones en oración, responder mensajes y fortalecer la misión de la Hermandad.</p>
-
-    <h3>3. Confidencialidad</h3>
-    <p>Los datos personales no serán divulgados a terceros sin autorización expresa. Se tratarán siempre con respeto y discreción.</p>
-
-    <h3>4. Donaciones</h3>
-    <p>Los datos relacionados con donaciones serán manejados con transparencia y destinados exclusivamente al bien de la comunidad y a la misión de llevar nuestra fe católica en cada procesión.</p>
-
-    <h3>5. Seguridad</h3>
-    <p>Se tomarán medidas razonables para proteger la información compartida, aunque el uso de internet nunca garantiza seguridad absoluta.</p>
-
-    <h3>6. Enlaces externos</h3>
-    <p>Este sitio puede contener enlaces a páginas externas. La Hermandad no se responsabiliza por las políticas de privacidad de sitios ajenos.</p>
-
-    <h3>7. Actualizaciones</h3>
-    <p>La Hermandad se reserva el derecho de actualizar esta Política de Privacidad en cualquier momento, para reflejar mejor su misión y las necesidades de la comunidad.</p>
-  `;
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
 /*                                       EVENTOS LISTENERS                                       */
@@ -1445,19 +1479,6 @@ inputBuscar.addEventListener("input", (e) => {
   buscarActividades(texto);
 });
 
-// Eventos
-qsomos.addEventListener("click", () => {
-  abrirOverlay(quienessomos);
-});
-
-tycondiciones.addEventListener("click", () => {
-  abrirOverlay(terminosycondiciones);
-});
-
-pdprivacidad.addEventListener("click", () => {
-  abrirOverlay(politicasdeprivacidad);
-});
-
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
 /*                                           BUSCADOR                                            */
@@ -1501,6 +1522,28 @@ document.addEventListener("input", (e) => {
         const titulo = card.dataset.titulo;
         card.style.display = titulo.includes(texto) ? "flex" : "none";
       });
+      break;
+    }
+
+    case "buscadorDonaciones": {
+      const filtrados = donacionesFiltradas.filter(
+        (d) =>
+          d.donante.toLowerCase().includes(texto) ||
+          d.ofrenda.toLowerCase().includes(texto) ||
+          d.descripcion.toLowerCase().includes(texto) ||
+          d.id.toLowerCase().includes(texto) ||
+          d.etiqueta.toLowerCase().includes(texto),
+      );
+
+      const grid_donaciones = document.getElementById(
+        "overlay_donaciones_layout",
+      );
+
+      if (grid_donaciones) {
+        grid_donaciones.innerHTML = filtrados.length
+          ? filtrados.map(crearTarjetaDonacion).join("")
+          : `<p>No se encontraron donaciones o movimientos que coincidan con "${e.target.value}".</p>`;
+      }
       break;
     }
   }
