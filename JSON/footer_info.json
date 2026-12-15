@@ -116,12 +116,46 @@
     "bloques": [
       {
         "tipo": "parrafo",
-        "texto": "Como parte de nuestra misión evangelizadora, la Hermandad realiza visitas y acompaña celebraciones en comunidades hermanas."
+        "texto": "Como parte de nuestra misión evangelizadora y de nuestro compromiso con la fraternidad cristiana, la Hermandad ha participado en encuentros, visitas y peregrinaciones que fortalecen los lazos de unión con otras comunidades. Cada experiencia representa una oportunidad para compartir nuestra fe, enriquecer nuestra vida espiritual y dar testimonio de nuestra identidad como hermanos."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "1. Encuentro Fraterno en Honduras (2019)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En el año 2019, nuestra Hermandad realizó una visita a Tegucigalpa, Honduras, para participar en un convivio fraterno junto a hermandades de países hermanos. Este encuentro permitió compartir experiencias, fortalecer los vínculos de amistad y renovar el espíritu de fraternidad que une a quienes viven su fe y servicio a través de estas asociaciones. Durante la visita, también peregrinamos al santuario de Nuestra Señora de Suyapa, para encomendar nuestro caminar a la protección maternal de la Santísima Virgen."
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/jubileo_jucuapa_2025.jpg",
-        "pie": "Participación y visita de la Hermandad en el Jubileo en Jucuapa."
+        "ruta": "../IMG/visitas/visita_honduras_2019.jpg",
+        "pie": "Encuentro fraterno entre hermandades de países hermanos en Tegucigalpa, Honduras, y visita a Nuestra Señora de Suyapa en 2019."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "2. Peregrinación a la Tumba de Monseñor Óscar Arnulfo Romero"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Como signo de gratitud y profundo respeto, nuestra Hermandad ha realizado una visita a la tumba de Monseñor Óscar Arnulfo Romero, fundador de nuestra institución. Este encuentro con su memoria representa una ocasión especial para recordar nuestras raíces, honrar su legado y renovar el compromiso de continuar sirviendo a la Iglesia con fe, humildad y espíritu de entrega."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/visitas/tumba_monsenor_romero.jpg",
+        "pie": "Visita de la Hermandad a la tumba de Monseñor Óscar Arnulfo Romero, fundador de nuestra institución."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "3. Participación en el Jubileo en Jucuapa (2025)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En el año 2025, nuestra Hermandad participó en la celebración del Jubileo en Jucuapa, compartiendo esta experiencia de fe junto a otras comunidades. Nuestra presencia en este encuentro reafirma la disposición de seguir acompañando las actividades de la Iglesia y fortaleciendo los lazos de fraternidad que nos unen como hermanos en Cristo."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/visitas/jubileo_jucuapa_2025.jpg",
+        "pie": "Participación y visita de la Hermandad en el Jubileo en Jucuapa, 2025."
       }
     ]
   },
@@ -174,11 +208,341 @@
     ]
   },
 
-  "proseciones": { "titulo": "Procesiones", "bloques": [] },
-  "nparroquia": { "titulo": "Nuestra Parroquia", "bloques": [] },
-  "reliquias": { "titulo": "Reliquias", "bloques": [] },
-  "adquisiciones": { "titulo": "Adquisiciones", "bloques": [] },
-  "restauraciones": { "titulo": "Restauraciones", "bloques": [] },
+  "proseciones": {
+    "titulo": "Procesiones Solemnes e Históricas",
+    "bloques": [
+      {
+        "tipo": "parrafo",
+        "texto": "Los cortejos procesionales son el corazón público de nuestra misión evangelizadora. A través del orden, la reverencia y nuestro característico paso solemne, llevamos el mensaje de la Pasión, Muerte y Resurrección de Cristo por las calles, dejando huella tanto en nuestra ciudad de Usulután como en las comunidades hermanas que nos invitan."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "1. Procesión Solemne del Santo Entierro en Usulután (Edición Especial 2026)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Cada Viernes Santo, la Hermandad cumple con su razón de ser acompañando el recorrido penitencial del Santo Entierro por las principales calles de Usulután. Aunque es una tradición que realizamos año con año con profunda devoción, la edición de 2026 revistió una solemnidad extraordinaria, reafirmando el respeto, el silencio meditativo y el fervor del pueblo usuluteco ante el misterio de Cristo Yacente y Nuestra Señora de los Dolores."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/santo_entierro_usulutan_2026.jpg",
+        "pie": "Solemne cortejo procesional del Santo Entierro de Cristo en las calles de Usulután durante la Semana Santa 2026."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "2. Procesión Magna de las Bodas de Oro (50.° Aniversario)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con motivo de nuestros 50 años de fundación, se realizó por única vez en la historia una majestuosa procesión conmemorativa que cautivó a toda la comunidad de Usulután por su belleza, mística y organización. Este acontecimiento marcó un hito inolvidable en la vida pastoral de nuestra parroquia."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Más allá de su esplendor visual, esta procesión representa un testimonio vivo de fe y superación: la Junta Directiva asumió el enorme reto de recaudar la totalidad de los recursos en menos de un año, partiendo completamente desde cero al no haberse concretado el traslado de los fondos bancarios de la administración anterior. A pesar de todas las adversidades y limitaciones, la unidad de los hermanos y la generosidad del pueblo hicieron posible una celebración digna de nuestras Bodas de Oro."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/procesion_50_aniversario_2026.jpg",
+        "pie": "Histórica procesión de las Bodas de Oro (50.° Aniversario) en Usulután, fruto del esfuerzo y unidad de toda la Hermandad."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/procesion_50_aniversario_urna_1.jpg",
+        "pie": "La venerada Santa Urna durante el recorrido conmemorativo de las Bodas de Oro por las principales calles de Usulután."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/procesion_50_aniversario_urna_2.jpg",
+        "pie": "Detalle del paso solemne portando la Santa Urna en nuestra histórica procesión del 50.° Aniversario."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "3. Procesión Solemne de Nuestra Señora de la Paz (Catedral Basílica de San Miguel, 2026)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Tras varios años sin participar en esta festividad nacional, en 2026 nuestra Hermandad recibió nuevamente la honrosa invitación para acompañar la solemne procesión de Nuestra Señora de la Paz, Reina y Patrona de El Salvador, en la Catedral Basílica de San Miguel."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Nuestra delegación se presentó con un contingente completo, impecablemente uniformado y ejecutando el paso solemne y pausado que distingue a nuestra institución. Los organizadores y fieles migueleños expresaron su profundo agradecimiento y admiración por la disciplina, gallardía y recogimiento espiritual demostrados durante todo el recorrido."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/virgen_de_la_paz_san_miguel_2026.jpg",
+        "pie": "Participación oficial de la Hermandad en la solemne procesión de Nuestra Señora de la Paz en San Miguel (2026)."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Semana Mayor: Significado Espiritual de Nuestros Cortejos Anuales"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Más allá de una tradición que se repite año tras año, cada cortejo procesional de nuestra Semana Santa encierra un profundo misterio teológico y catequético. A través de cada recorrido, la parroquia y nuestra Hermandad acompañan paso a paso los últimos días de Jesús en la tierra, invitando al pueblo a vivirlos no como simples espectadores, sino como discípulos que caminan junto al Maestro."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Lunes Santo: Procesión de Jesús Atado a la Columna"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El Lunes Santo acompañamos en oración penitencial la imagen de Jesús Atado a la Columna, meditando el doloroso momento de su flagelación. Este cortejo nos invita a contemplar la mansedumbre y el silencio del Señor, quien soportó los azotes por nuestra redención, llamándonos a la conversión sincera del corazón al iniciar la Semana Mayor."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/lunes_santo_columna.jpg",
+        "pie": "Solemne procesión de Jesús Atado a la Columna durante la noche del Lunes Santo."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Martes Santo: Procesión de Nuestra Señora de los Dolores (La Dolorosa)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El Martes Santo está dedicado a acompañar a nuestra Madre Santísima bajo la advocación de Nuestra Señora de los Dolores. En este emotivo cortejo, son las mujeres de nuestra Hermandad quienes tienen el privilegio de llevar en hombros a la Virgen Dolorosa, reflejando la fortaleza, ternura y fidelidad de María al caminar junto a su Hijo en medio del sufrimiento."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/martes_santo_dolorosa.jpg",
+        "pie": "Nuestra Señora de los Dolores portada en hombros por las hermanas de la Hermandad en Martes Santo."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Miércoles Santo: Procesión de Jesús Cautivo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El Miércoles Santo recorremos las calles junto a la venerada imagen de Jesús Cautivo, recordando el momento en que el Señor fue traicionado, aprehendido en el huerto de Getsemaní y presentado injustamente ante los tribunales. Este cortejo nos prepara espiritualmente para entrar en el Triduo Pascual con humildad y arrepentimiento."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/miercoles_santo_cautivo.jpg",
+        "pie": "Solemne cortejo penitencial de Jesús Cautivo durante el Miércoles Santo."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Jueves Santo: Adoración Eucarística y Procesión del Silencio (Madrugada)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Tras la Misa de la Cena del Señor —donde Cristo instituye la Eucaristía y el mandamiento del amor fraterno—, la parroquia vive momentos de intensa adoración ante Jesús Sacramentado en el Monumento, velando con Él como en el huerto de Getsemaní."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Al caer la noche da inicio la solemne Procesión del Silencio, uno de los testimonios de fe más profundos de nuestra parroquia, ya que somos de las pocas comunidades que mantienen este recorrido en plena madrugada, ingresando al templo alrededor de las 2:00 a. m. del Viernes Santo. Históricamente se ha pedido que sea acompañada únicamente por varones en señal de vigilia y custodia; sin embargo, como signo de unidad y entrega pastoral, en los últimos dos años nuestras hermanas mujeres también han tenido el honor de llevar en hombros la venerada imagen durante este recorrido nocturno."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/jueves_santo_adoracion.jpg",
+        "pie": "Solemne adoración a Jesús Sacramentado durante la noche del Jueves Santo."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/jueves_santo_silencio.jpg",
+        "pie": "Procesión del Silencio en horas de la madrugada, ingresando al templo cerca de las 2:00 a. m. del Viernes Santo."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Viernes Santo (10:00 a. m.): El Santo Vía Crucis"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A las 10:00 de la mañana del Viernes Santo, la comunidad se congrega para recorrer las catorce estaciones del Santo Vía Crucis bajo el sol del mediodía. Este ejercicio piadoso nos invita a meditar las caídas, el encuentro con su Madre Santísima, la ayuda del Cirineo y el camino hacia el Calvario, recordándonos que Cristo carga con el peso de nuestros pecados por amor a la humanidad, antes de dar paso por la tarde al solemne Santo Entierro."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/viernes_santo_viacrucis.jpg",
+        "pie": "Solemne Vía Crucis parroquial realizado a las 10:00 de la mañana del Viernes Santo."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Sábado Santo: Procesión de Nuestra Señora de la Soledad"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El Sábado Santo es un día de silencio profundo junto al sepulcro. Por la tarde o noche se realiza la conmovedora Procesión de la Soledad, acompañada exclusivamente por mujeres. Este cortejo simboliza la solidaridad filial de las hijas de la Iglesia con la Santísima Virgen María, quien permanece firme en la fe y la esperanza en medio del dolor por la muerte de su Hijo, aguardando la promesa de la Resurrección."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/sabado_santo_soledad.jpg",
+        "pie": "Procesión de la Soledad en Sábado Santo, acompañada exclusivamente por las mujeres de nuestra comunidad."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Domingo de Resurrección (12:00 a. m.): Los Encuentros del Resucitado"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Al concluir la solemne Vigilia Pascual alrededor de la medianoche (12:00 a. m.), el luto se transforma en júbilo desbordante con la Procesión del Domingo de Resurrección. En este recorrido festivo se realizan los tradicionales «Encuentros» entre las sagradas imágenes —donde María Santísima y los discípulos salen al encuentro de Cristo Glorioso—, proclamando con campanas, música y alegría que Jesús ha vencido a la muerte y vive para siempre."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/procesiones/domingo_resurreccion_encuentros.jpg",
+        "pie": "Procesión de Resurrección y tradicionales Encuentros celebrados a la medianoche tras la Vigilia Pascual."
+      }
+    ]
+  },
+
+  "reliquias": {
+    "titulo": "Nuestras Reliquias: Memoria, Identidad y Legado",
+    "bloques": [
+      {
+        "tipo": "parrafo",
+        "texto": "Nuestra Hermandad conserva objetos que representan mucho más que el paso del tiempo: son testimonios de nuestra fundación, de nuestra trayectoria y de las personas que han dejado una huella imborrable en nuestra historia. Estas reliquias constituyen un patrimonio histórico, espiritual y fraterno que nos recuerda nuestras raíces y nos compromete a preservar el legado recibido durante más de 50 años."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "1. Primer Libro de Actas: Testimonio de Nuestra Fundación"
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/reliquias/primer_libro_actas.jpg",
+        "pie": "Primer libro de actas de la Hermandad, con el registro de su fundación y la firma de Monseñor Óscar Arnulfo Romero. (Foto de cuando se llevo a Roma.)"
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/reliquias/primera_acta.jpg",
+        "pie": "Primera acta de la Hermandad, siendo el registro de su fundación hecha con letra y firma de Monseñor Óscar Arnulfo Romero."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Entre las piezas de mayor valor histórico se encuentra el primer libro de actas de nuestra Hermandad, en cuyas páginas quedó registrado el inicio de nuestra institución. Su importancia es especialmente significativa porque conserva la firma de Monseñor Óscar Arnulfo Romero, quien en aquel entonces era obispo y dejó escrita el acta fundacional. Este documento constituye un testimonio invaluable de nuestros orígenes y del vínculo que nos une a nuestro fundador."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Este libro representa el origen de nuestra institución y el testimonio documental de su nacimiento bajo la guía pastoral de quien hoy veneramos como santo. Sus páginas han sido conservadas cuidadosamente y transmitidas de Junta Directiva en Junta Directiva, permitiendo que las nuevas generaciones conozcan y preserven la memoria de quienes dieron inicio a esta obra."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Su conservación íntegra a lo largo de los años representa un compromiso permanente con nuestra historia. Como parte de una tradición institucional, el libro es entregado por el presidente saliente a quien asume la nueva presidencia, confiándole así la responsabilidad de custodiar este valioso testimonio de nuestros orígenes. De esta manera, cada Junta Directiva recibe no solo un documento histórico, sino también el deber de preservar la memoria y el legado de quienes dieron vida a nuestra Hermandad."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "2. Segundo Estandarte: Huellas de Nuestra Trayectoria"
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/reliquias/estandarte.jpg",
+        "pie": "Segundo estandarte de la Hermandad, portador de los distintivos que testimonian nuestra trayectoria y participación en encuentros y actividades a lo largo de los años."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Nuestro estandarte actual, el segundo en la historia de la Hermandad, representa la identidad que nos distingue y conserva las huellas de nuestro caminar. En él se han reunido numerosos pines y distintivos obtenidos durante las participaciones, encuentros y actividades a lo largo de los años. Aunque fue necesario retirar algunos para dar espacio a los distintivos más recientes, se han preservado aquellos que representan nuestra trayectoria y las experiencias compartidas con otras comunidades. Cada pin constituye un recuerdo de nuestra presencia y participación en la vida de la Iglesia."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "3. La Camándula Morada: Un Legado de Pertenencia e Identidad"
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/reliquias/Rosario_camandula_drAraujo.jpg",
+        "pie": "Camándula morada elaborada por el Dr. Araujo y entregada personalmente a los nuevos miembros como símbolo de pertenencia, identidad y fraternidad dentro de nuestra Hermandad."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Entre las piezas más representativas y significativas de nuestra identidad se encuentra la camándula morada, un elemento que forma parte del uniforme de los integrantes de nuestra Hermandad y cuya historia está estrechamente ligada al recordado Dr. Araujo. Fue él quien, con especial dedicación, confeccionaba artesanalmente estas piezas, convirtiéndolas con el paso del tiempo en un distintivo de pertenencia y fraternidad."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Su diseño, aunque sencillo en apariencia, posee características muy particulares. Está elaborado con cuentas de plástico en tonalidades moradas, cuyo acabado presenta matices difuminados e iridiscentes, semejantes a los reflejos que produce el aceite sobre la superficie del agua. Aquella combinación de tonalidades le otorgaba una apariencia especial, difícil de encontrar en otras camándulas de diseño similar. El Dr. Araujo mantenía con especial reserva la procedencia de aquellas cuentas, pues las conseguía mediante contactos personales, incluso a través de conocidos del ámbito eclesiástico, entre ellos sacerdotes y obispos, quienes podían obtenerlas o hacerlas llegar desde Roma."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sin embargo, el verdadero valor de esta pieza no residía únicamente en sus materiales o en su apariencia, sino en la tradición que el doctor creó alrededor de ella. Cada vez que un nuevo integrante realizaba su juramentación, el Dr. Araujo acostumbraba obsequiarle personalmente una camándula. Esta entrega no formaba parte del acto oficial de juramentación ni estaba sujeta a una fecha determinada; era un gesto especial que él reservaba para cada nuevo hermano."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En ocasiones, durante las procesiones o actividades a las que nuestra Hermandad era invitada, el doctor observaba a los nuevos integrantes y verificaba quiénes aún no portaban su camándula. Para ello, acostumbraba llevar consigo una o dos piezas, previendo la oportunidad de realizar aquella entrega. Cuando llegaba el momento, se acercaba al hermano y, con sus propias manos, le colocaba la camándula, convirtiendo aquel sencillo gesto en un recuerdo imborrable."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con el paso del tiempo, esta costumbre adquirió un significado muy especial dentro de nuestra institución. Aunque un hermano ya hubiera cumplido con su juramentación, recibir la camándula de manos del Dr. Araujo representaba su incorporación plena a la vida de la Hermandad. No se trataba de una disposición escrita ni de un requisito formal, sino de una tradición fraterna que nació de su entrega y que fue acogida con profundo cariño por sus integrantes. Por ello, portar una camándula similar no sustituía aquel obsequio: lo verdaderamente significativo era haberla recibido personalmente de quien había mantenido viva esta costumbre."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hoy, esta camándula continúa formando parte de nuestros uniformes y representa mucho más que un elemento distintivo. En ella permanece el recuerdo de un hombre que supo convertir una pieza sencilla en un símbolo de identidad, unidad y pertenencia. Cada hermano que la lleva consigo conserva una parte de aquella tradición y del legado que el Dr. Araujo transmitió con tanto cariño a nuestra Hermandad."
+      }
+    ]
+  },
+
+  "adquisiciones": {
+    "titulo": "Adquisiciones: Patrimonio, Devoción y Tradición",
+    "bloques": [
+      {
+        "tipo": "parrafo",
+        "texto": "A lo largo de nuestra trayectoria, la Hermandad ha incorporado distintos bienes y elementos destinados a enriquecer nuestras celebraciones religiosas, fortalecer nuestras tradiciones y brindar mayor solemnidad a las actividades en las que participamos. Algunas de estas adquisiciones surgieron de necesidades concretas, otras fueron fruto de la generosidad de personas devotas y algunas llegaron en circunstancias que, con el paso del tiempo, reconocemos como oportunidades providenciales. Cada una representa una parte del esfuerzo, la fe y el compromiso de quienes han trabajado por el crecimiento de nuestra institución."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "1. Anda de María Dolorosa: Una Obra Creada para Nuestra Madre"
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/adquisiciones/anda_maria_dolorosa.jpg",
+        "pie": "Anda confeccionada especialmente para la imagen de María Dolorosa, como parte del patrimonio procesional de nuestra Hermandad."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con el propósito de conservar y dignificar el patrimonio procesional de nuestra Hermandad, se tomó la decisión de elaborar una nueva anda destinada especialmente a la imagen de María Dolorosa. Esta obra surgió a partir de la necesidad de sustituir dos andas anteriores que, debido al desgaste acumulado por el paso del tiempo y su utilización, ya no se encontraban en las condiciones adecuadas para continuar cumpliendo su función."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para su elaboración se aprovechó la madera y las diferentes partes de aquellas dos estructuras anteriores, integrando sus elementos en una nueva obra. De esta manera, materiales que habían acompañado durante años las actividades de nuestra Hermandad recibieron una nueva utilidad y continuidad, conservando parte de la historia que representaban."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El resultado fue una anda confeccionada especialmente para María Dolorosa, que pasó a formar parte de nuestro patrimonio procesional. Su elaboración representa no solamente una mejora material, sino también el aprovechamiento responsable de los bienes de la institución y el esfuerzo por mantener dignamente nuestras tradiciones."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "2. Vestido del Resucitado: Una Donación Nacida de la Devoción"
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/adquisiciones/vestido_resucitado.jpg",
+        "pie": "Vestido del Resucitado, donado por una familia devota y confeccionado bajo su supervisión."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Entre las incorporaciones de especial significado para nuestra Hermandad se encuentra el vestido destinado a la imagen de Jesús Resucitado, una pieza que llegó gracias a la generosidad de una familia profundamente devota de Nuestro Señor, que ha preferido permanecer en el anonimato. Esta donación representa una muestra de fe y amor hacia Cristo, así como el deseo de contribuir al cuidado y la dignidad con que se presentan las imágenes sagradas durante nuestras celebraciones."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Su confección se llevó a cabo bajo la supervisión de la misma familia donante, que acompañó el proceso para procurar que el vestido respondiera a sus intenciones y al significado religioso de esta entrega. De esta manera, no se trató únicamente de recibir una prenda terminada, sino de participar en su elaboración, procurando que cada detalle reflejara el cariño y la devoción con que fue ofrecida."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para nuestra institución, esta donación constituye un testimonio de cómo la fe también se expresa mediante la generosidad y la colaboración de las familias que desean contribuir al crecimiento y la historia de nuestra Hermandad, sin buscar reconocimiento personal."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "3. El Arca de la Alianza: Una Adquisición en el Momento Providencial"
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/adquisiciones/arca_alianza.jpg",
+        "pie": "Arca de la Alianza incorporada al patrimonio de la Hermandad y utilizada en la celebración de sus 50 años de trayectoria."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con la intención de enriquecer la ornamentación y solemnidad del altar preparado para la celebración del Corpus Christi, nuestra Hermandad adquirió el Arca de la Alianza, un elemento de profundo simbolismo dentro de la tradición bíblica. Su incorporación respondía inicialmente a una finalidad concreta: formar parte de la ambientación y presentación del altar en esta importante solemnidad de la Iglesia."
+      },
+
+      {
+        "tipo": "parrafo",
+        "texto": "Con la intención de enriquecer la ornamentación y solemnidad del altar preparado para la celebración del Corpus Christi, nuestra Hermandad adquirió el Arca de la Alianza, un elemento de profundo simbolismo dentro de la tradición bíblica. Su incorporación respondía inicialmente a una finalidad concreta: formar parte de la ambientación y presentación del altar en esta importante solemnidad de la Iglesia."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sin embargo, las circunstancias permitieron que esta pieza encontrara también un lugar especial en otra celebración de gran significado para nuestra institución. La conmemoración de nuestros 50 años de trayectoria se realizó ocho días después del Domingo de Corpus Christi, y el Arca de la Alianza pudo formar parte de esta ocasión histórica. Aquello que inicialmente había sido adquirido para el altar de Corpus terminó acompañando una celebración muy significativa para nuestra Hermandad."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Al recordar esta circunstancia, no podemos dejar de contemplarla con gratitud y reconocer en ella un signo de la providencia de Dios. Muchas veces nuestros planes toman caminos distintos a los que imaginamos, pero la fe nos enseña a confiar en que el Señor dispone cada cosa en su momento. Sin duda, el Arca de la Alianza llegó a nuestra Hermandad en el momento preciso, como parte de una celebración que permanecerá en nuestra memoria."
+      }
+    ]
+  },
+
   "uniformes": {
     "titulo": "Nuestros Uniformes: Identidad y Tradición",
     "bloques": [
@@ -250,15 +614,413 @@
         "tipo": "imagen",
         "ruta": "../IMG/uniformes/uniforme_3_presentaciones.jpg",
         "pie": "Tercer uniforme de presentaciones y fiestas patronales: hábito blanco con cincho morado."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "4. Uniforme Especial de Luto (Procesión de la Soledad)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Este hábito exclusivo de las damas de la Hermandad se reserva únicamente para acompañar a Nuestra Señora de los Dolores en la solemne Procesión de la Soledad durante el Sábado Santo, expresando el duelo profundo y la compañía filial junto a la Madre al pie del sepulcro."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "<strong>Damas:</strong> Vestido largo en color negro de luto con cincho morado en la cintura, mantilla negra, medias negras y zapatos negros de lustre, acompañado de su escarapela oficial y rosario."
+        ]
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/uniformes/uniforme_4_soledad.jpg",
+        "pie": "Uniforme especial de luto de las damas para la Procesión de la Soledad en Sábado Santo: vestido, mantilla y medias negras con cincho morado."
       }
     ]
   },
 
-  "fundadores": { "titulo": "Fundadores", "bloques": [] },
-  "mdperceverancia": { "titulo": "Miembros de Perseverancia", "bloques": [] },
-  "reconocimientos": { "titulo": "Reconocimientos", "bloques": [] },
+  "fundadores": {
+    "titulo": "Nuestros Fundadores: Hombres que Dieron Vida a Nuestra Historia",
+    "bloques": [
+      {
+        "tipo": "parrafo",
+        "texto": "Nuestra Hermandad nació gracias a la iniciativa, la fe y el compromiso de personas que, con su entrega y voluntad de servicio, sentaron las bases de una institución que ha perdurado a lo largo de más de cinco décadas. Recordar a nuestros fundadores es reconocer el legado de quienes hicieron posible este camino de fe, fraternidad y tradición, y cuyo ejemplo continúa presente en nuestra historia."
+      },
+      {
+        "tipo": "fundadores",
+        "columnas": 2,
+        "personas": [
+          {
+            "nombre": "San Óscar Arnulfo Romero y Galdámez",
+            "distincion": "Fundador de nuestra Hermandad",
+            "imagen": "../IMG/fundadores/oscar_arnulfo_romero.jpg",
+            "pie": "Fotografía de Monseñor Óscar Arnulfo Romero, antes de su martirio.",
+            "descripcion": [
+              "San Óscar Arnulfo Romero y Galdámez fue una de las figuras más significativas de la Iglesia salvadoreña. Nació el 15 de agosto de 1917 en Ciudad Barrios, departamento de San Miguel. Realizó sus estudios sacerdotales y teológicos, incluyendo su formación en la Pontificia Universidad Gregoriana de Roma, donde obtuvo su título en Teología.",
+              "A lo largo de su ministerio desempeñó diversas responsabilidades dentro de la Iglesia, entre ellas las de obispo de la diócesis de Santiago de María y arzobispo de San Salvador. Su vida pastoral estuvo marcada por la defensa de la dignidad humana, la cercanía con los más necesitados y su compromiso con el Evangelio.",
+              "Para nuestra Hermandad, su recuerdo posee un significado especial, pues forma parte de nuestros orígenes como fundador. Su nombre permanece ligado a nuestra historia y constituye un referente espiritual para quienes continuamos trabajando por conservar la fe y las tradiciones que dieron vida a esta institución."
+            ]
+          },
+          {
+            "nombre": "Dr. Jorge Alberto Araujo Bautista",
+            "distincion": "Fundador de nuestra Hermandad",
+            "imagen": "../IMG/fundadores/jorge_alberto_araujo.jpg",
+            "pie": "Fotografía de Dr. Araujo Con Rigoberto Chavarria (Actual Vicepresidente 2025-2027) en Roma, cargando el Primer Libro de actas. (Bendecido por El Papa Francisco)",
+            "descripcion": [
+              "El Dr. Jorge Alberto Araujo Bautista, conocido cariñosamente dentro de nuestra Hermandad como el Dr. Araujo, fue una persona cuya entrega y dedicación dejaron una huella profunda en nuestra historia. Su compromiso no se limitó a su participación en las actividades religiosas, sino que se manifestó en una constante disposición de servicio hacia sus hermanos y hacia quienes más lo necesitaban.",
+              "Su vocación de servicio también se reflejó en su labor desinteresada con los adultos mayores de un asilo. Allí brindaba atención médica sin cobrar por sus servicios y, movido por su espíritu solidario, aprendió y colaboró en distintas tareas de cuidado: desde atender, asear y alimentar a los residentes, hasta cortarles el cabello y procurarles ropa y artículos personales. Su ayuda iba mucho más allá de su profesión, pues entregaba tiempo, atención y cariño a quienes se encontraban en una etapa vulnerable de sus vidas.",
+              "Dentro de la Hermandad, su legado permanece especialmente vivo a través de la camándula morada que confeccionaba a mano y que entregaba personalmente a los nuevos integrantes. Esta tradición, que llegó a convertirse en un símbolo de pertenencia e identidad, refleja el cariño con el que acompañaba a cada hermano. Incluso en su edad avanzada, mantuvo su deseo de continuar participando en las procesiones, demostrando que su compromiso con la Hermandad era una parte fundamental de su vida."
+            ]
+          },
+          {
+            "nombre": "Paula Elvira Medrano viuda de Recinos",
+            "distincion": "Fundadora de nuestra Hermandad",
+            "imagen": "../IMG/fundadores/paula_elvira_medrano.jpeg",
+            "pie": "Fotografía tomada en Diciembre 12 - 2026, Nia Paula Medrano con su Hija.",
+            "descripcion": [
+              "Doña Paula Elvira Medrano viuda de Recinos es una de las fundadoras de nuestra Hermandad y una de aquellas personas cuya alegría y entusiasmo dejaron una huella especial en quienes tuvieron la dicha de compartir con ella. Se distinguió por su carisma y por la alegría con la que desempeñaba el servicio de cargar en las procesiones, una entrega que no pasaba desapercibida y que, con su ejemplo, animaba también a los nuevos integrantes a vivir con entusiasmo su pertenencia a la Hermandad.",
+              "A lo largo de los años estuvo presente en distintos momentos importantes de nuestra historia, formando parte de aquellas generaciones que, con esfuerzo y devoción, contribuyeron a mantener viva esta tradición. Actualmente, debido a su avanzada edad y a su condición física, ya no puede participar como cargadora; sin embargo, su vínculo con la Hermandad permanece intacto. Gracias al acompañamiento de su hija, continúa asistiendo a las procesiones en silla de ruedas, así como a las celebraciones eucarísticas y misas solemnes, regalándonos la alegría de contar todavía con su presencia. Para quienes la recuerdan, verla entre nosotros es también reencontrarse con una parte de nuestra historia y comprobar que aquella obra a la que entregó tantos años continúa viva.",
+              "Uno de los momentos más emotivos de esta etapa llegó durante la celebración de nuestro cincuenta aniversario. Al contemplar el altar, el coro y el trabajo realizado para aquella solemne Eucaristía, doña Paula se emocionó hasta las lágrimas. A pesar de sus dificultades para escuchar, quiso expresar su felicitación a la actual Junta Directiva, reconociendo el esfuerzo realizado para que todo saliera bien, aun cuando las circunstancias parecían estar en contra. Sus palabras, nacidas de su propia experiencia y cariño por la Hermandad, tuvieron un significado muy especial: aquella celebración le permitió revivir el recuerdo de los veinticinco años de nuestra institución, otra fecha que también había quedado profundamente marcada en su memoria.",
+              "Su presencia entre nosotros constituye un motivo de alegría y gratitud. Doña Paula representa el testimonio vivo de una generación que entregó su entusiasmo, su tiempo y su servicio a esta Hermandad. Aunque hoy ya no pueda cargar sobre sus hombros, sigue acompañándonos con su presencia y nos recuerda que la historia de nuestra institución no solo se conserva en documentos y fotografías, sino también en la vida de quienes ayudaron a construirla."
+            ]
+          },
+          {
+            "nombre": "Miguel Ángel Cuéllar Centeno",
+            "distincion": "Fundador de nuestra Hermandad",
+            "nombre_popular": "Mike Centeno",
+            "imagen": "../IMG/fundadores/miguel_angel_cuellar.jpg",
+            "pie": "Mike Centeno junto con Monseñor Óscar Arnulfo Romero, a inicios de nuestra Hermandad.",
+            "descripcion": [
+              "Miguel Ángel Cuéllar Centeno, conocido popularmente como Mike Centeno, fue una figura reconocida de la vida pública de Usulután, especialmente por su vinculación con el ámbito de la radiodifusión. Se le identifica como propietario de Radio Doble C, emisora que formó parte de la historia de las comunicaciones en nuestro departamento.",
+              "Su participación en la vida comunitaria también quedó reflejada en iniciativas de colaboración con la Iglesia. En testimonios relacionados con la reconstrucción del templo El Calvario de Usulután, se recuerda su participación en la gestión y obtención de bancas para el templo, contribuyendo a los esfuerzos de renovación de este espacio de fe.",
+              "Como fundador de nuestra Hermandad, su nombre forma parte de las personas que contribuyeron a establecer los cimientos de esta institución. Su recuerdo permanece unido a una etapa importante de nuestra historia y al legado de quienes, desde sus distintas capacidades y espacios de servicio, hicieron posible el nacimiento de nuestra Hermandad."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  "reconocimientos": {
+    "titulo": "Reconocimientos: Huellas de Nuestra Historia y Fraternidad",
+    "bloques": [
+      {
+        "tipo": "parrafo",
+        "texto": "A lo largo de nuestra trayectoria, la Hermandad ha tenido la dicha de vivir experiencias que han dejado una huella especial en su historia. Algunas de ellas han representado el reconocimiento al valor de nuestro patrimonio histórico y espiritual, mientras que otras han fortalecido los lazos de fraternidad con comunidades hermanas dentro y fuera de nuestro país. Estos acontecimientos forman parte de nuestra memoria institucional y nos recuerdan que el legado recibido continúa trascendiendo generaciones y fronteras."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "1. Encuentro con el Papa Francisco: El Valor Histórico de Nuestro Primer Libro de Actas"
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/reconocimientos/encuentro_papa_francisco.jpg",
+        "pie": "El Dr. Araujo y el hermano Rigoberto Chavarría durante su encuentro con el papa Francisco en Roma, llevando consigo el primer libro de actas de nuestra Hermandad."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Uno de los acontecimientos más significativos en la historia de nuestra Hermandad tuvo lugar en Roma, cuando el recordado Dr. Araujo, acompañado por el actual vicepresidente del período 2025-2027, hermano Rigoberto Chavarría, tuvo la oportunidad de presentar ante el papa Francisco nuestro primer libro de actas, documento que conserva el registro de fundación escrito y firmado personalmente por Monseñor Óscar Arnulfo Romero."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La presentación de este libro representó un momento de profundo significado, pues permitió dar a conocer ante el Santo Padre una parte fundamental de nuestra historia: el testimonio documental del nacimiento de una Hermandad fundada por quien hoy veneramos como san Óscar Arnulfo Romero. Aunque el libro no cuenta con una antigüedad de varios siglos, su importancia radica en la excepcionalidad de aquello que conserva: el manuscrito original y la firma de un obispo latinoamericano que posteriormente fue elevado a los altares."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante aquel encuentro, el papa Francisco manifestó su admiración por el valor histórico del documento, reconociéndolo como una pieza de gran importancia para la memoria de la Iglesia y de nuestra región. El Dr. Araujo y el hermano Rigoberto Chavarría le solicitaron que plasmara también su firma en sus páginas; sin embargo, el Santo Padre explicó que prefería no hacerlo, pues consideraba que añadir otra firma podría afectar la integridad de aquella pieza histórica y el valor del testimonio original que en ella se conserva."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/reconocimientos/libro_actas_papa_francisco.jpeg",
+        "pie": "Primer libro de actas presentado al papa Francisco, que conserva el acta fundacional escrita y firmada por san Óscar Arnulfo Romero."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "De aquel momento se conserva especialmente la reflexión expresada por el papa Francisco, según el testimonio de los hermanos presentes: «No lo firmo porque sería quitarle valor a esta reliquia histórica, sería como dañar físicamente una reliquia sagrada de la Iglesia». Con estas palabras, el Santo Padre manifestó el respeto que le merecía el documento y la importancia de preservar intacta la firma original de Monseñor Romero."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por esta razón, el libro continúa conservando únicamente la firma de su fundador, san Óscar Arnulfo Romero, sin ninguna intervención posterior del Santo Padre. Aquel encuentro permanece como un reconocimiento de enorme significado para nuestra institución, pues permitió comprender aún más el valor de custodiar un documento que no solo relata nuestros orígenes, sino que conserva una huella manuscrita auténtica de quien dio vida a nuestra Hermandad."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Este acontecimiento también nos recuerda que el valor de una reliquia no depende únicamente de su antigüedad o de los materiales con los que fue elaborada, sino de la historia, el testimonio y el vínculo que representa. Nuestro primer libro de actas constituye así un patrimonio histórico de especial significado, cuya conservación ha sido confiada a las distintas generaciones de hermanos que han asumido la responsabilidad de custodiarlo."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "2. Encuentro con las Hermandades de Honduras: Fraternidad que Trasciende Fronteras"
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/reconocimientos/convivencia_honduras_2019.jpg",
+        "pie": "Convivencia de nuestra Hermandad con comunidades hermanas de Honduras, durante la visita realizada a Tegucigalpa en 2019."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Otro acontecimiento que ocupa un lugar especial en nuestra memoria fue la convivencia realizada en el año 2019 con hermandades hermanas de Honduras, durante nuestra visita a Tegucigalpa. Más que un viaje o una participación fuera de nuestras fronteras, aquella experiencia representó una oportunidad para compartir nuestra identidad, conocer otras tradiciones y fortalecer los vínculos de fraternidad que unen a quienes sirven a la Iglesia desde la devoción y el compromiso con sus respectivas comunidades."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La presencia de nuestra Hermandad despertó un sentimiento especial entre los hermanos hondureños, quienes recibieron con entusiasmo y admiración a una institución cuya fundación está vinculada a la figura de san Óscar Arnulfo Romero. Para ellos, compartir con una Hermandad fundada por quien hoy es reconocido universalmente como santo representaba una experiencia significativa, pues no se trataba únicamente de recibir a una delegación proveniente de El Salvador, sino de encontrarse con una comunidad que conserva en su historia una relación directa con el legado pastoral de Monseñor Romero."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquel encuentro permitió descubrir que la fraternidad entre hermandades no conoce fronteras. A través de la convivencia, el intercambio de experiencias y el acercamiento entre sus integrantes, se fortalecieron los lazos de respeto, amistad y comunión que caracterizan a estas comunidades. Cada saludo, cada momento compartido y cada muestra de hospitalidad contribuyeron a convertir aquella visita en un recuerdo valioso para quienes tuvieron la oportunidad de participar."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/reconocimientos/visita_virgen_suyapa.jpg",
+        "pie": "Visita a la imagen de Nuestra Señora de Suyapa, durante la convivencia fraterna en Honduras."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante la visita también se tuvo la oportunidad de acercarse a la devoción mariana hondureña mediante la visita a la imagen de Nuestra Señora de Suyapa, patrona de Honduras. Este momento añadió un significado espiritual especial a la convivencia, permitiendo compartir una expresión de fe profundamente arraigada en el pueblo hondureño y reconocer, una vez más, cómo la devoción y la vida de las hermandades pueden unir a los pueblos bajo una misma fe."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Esta experiencia permanece como uno de los recuerdos más significativos de nuestra trayectoria, porque nos permitió representar a nuestra Hermandad más allá de nuestro país y compartir con otras comunidades el legado que hemos recibido. La acogida de nuestros hermanos hondureños nos dejó una muestra de que la historia de una institución no se mide únicamente por sus años de existencia, sino también por los vínculos que construye, las personas que encuentra en su camino y la fraternidad que es capaz de transmitir."
+      }
+    ]
+  },
+
   "mfallecidos": {
-    "titulo": "Miembros Fallecidos (In Memoriam)",
-    "bloques": []
+    "titulo": "En Memoria de Nuestros Hermanos",
+    "bloques": [
+      {
+        "tipo": "parrafo",
+        "texto": "Nuestra Hermandad conserva con profundo respeto la memoria de aquellos hermanos que, durante su vida, formaron parte de esta institución y compartieron su fe, devoción y compromiso. Aunque hoy ya no se encuentran físicamente entre nosotros, sus nombres permanecen en nuestra historia y en el recuerdo de quienes continúan esta obra. A cada uno de ellos dedicamos este espacio, como expresión de gratitud y reconocimiento por su pertenencia a nuestra familia fraterna."
+      },
+      {
+        "tipo": "hermanos_caidos",
+        "personas": [
+          {
+            "id": 1,
+            "nombre": "Miguel Ángel Cuéllar Centeno",
+            "fotografia": "../IMG/hermanos_caidos/hermano_1.jpg",
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_1_f.jpg",
+            "fecha_nacimiento": "00-00-0000",
+            "lugar": "Usulután",
+            "num_cedula": "0-0-0000000",
+            "estado_civil": "-",
+            "fecha_ingreso": "27-05-1976",
+            "direccion": "-",
+            "sacramentos": "Bautismo, Comunión",
+            "nombre_padre": "-",
+            "nombre_madre": "-",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "Presidente Fundador",
+            "estado": "Fallecido 11-12-2002"
+          },
+          {
+            "id": 2,
+            "nombre": "Doc. Jorge Alberto Araujo Bautista",
+            "fotografia": "../IMG/hermanos_caidos/hermano_2.jpg",
+            "ficha": "../IMG/hermanos_caidos/hermano_2_hr.jpg",
+            "fecha_nacimiento": "00-00-0000",
+            "lugar": "Usulután",
+            "num_cedula": "0-0-0000000",
+            "estado_civil": "-",
+            "fecha_ingreso": "27-05-1976",
+            "direccion": "-",
+            "sacramentos": "Bautismo, Comunión, Confirmación, Matrimonio",
+            "nombre_padre": "-",
+            "nombre_madre": "-",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "Fundador Honorable",
+            "estado": "Fallecido 02-07-2023"
+          },
+          {
+            "id": 5,
+            "nombre": "José Luis Campos",
+            "fotografia": null,
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_5_f.jpg",
+            "fecha_nacimiento": "00-00-0000",
+            "lugar": "Usulután",
+            "num_cedula": "5-1-0001643",
+            "estado_civil": "-",
+            "fecha_ingreso": "00-00-0000",
+            "direccion": "-",
+            "sacramentos": "-",
+            "nombre_padre": "-",
+            "nombre_madre": "-",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "",
+            "estado": "Fallecido"
+          },
+          {
+            "id": 8,
+            "nombre": "Porfirio Aquiles Esperanza",
+            "fotografia": null,
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_8_f.jpg",
+            "fecha_nacimiento": "05-05-1936",
+            "lugar": "Usulután",
+            "num_cedula": "5-1-0001210",
+            "estado_civil": "-",
+            "fecha_ingreso": "00-00-0000",
+            "direccion": "Col. Saravia 2° pje casa #4 Usulután",
+            "sacramentos": "Bautismo, Comunión, Confirmación",
+            "nombre_padre": "Gonzalo Chávez",
+            "nombre_madre": "Mercedez Esperanza",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "",
+            "estado": "Fallecido 13-09-2000"
+          },
+          {
+            "id": 9,
+            "nombre": "Manuel Esquivel Serrano",
+            "fotografia": null,
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_9_f.jpg",
+            "fecha_nacimiento": "00-00-0000",
+            "lugar": "Usulután",
+            "num_cedula": "0-0-0000000",
+            "estado_civil": "-",
+            "fecha_ingreso": "00-00-0000",
+            "direccion": "-",
+            "sacramentos": "-",
+            "nombre_padre": "-",
+            "nombre_madre": "-",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "",
+            "estado": "Fallecido"
+          },
+          {
+            "id": 12,
+            "nombre": "Pilar Antonio Lagos",
+            "fotografia": null,
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_12_f.jpg",
+            "fecha_nacimiento": "00-00-0000",
+            "lugar": "Usulután",
+            "num_cedula": "5-1-0004741",
+            "estado_civil": "-",
+            "fecha_ingreso": "00-00-1999",
+            "direccion": "-",
+            "sacramentos": "-",
+            "nombre_padre": "-",
+            "nombre_madre": "-",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "",
+            "estado": "Fallecido 00-00-2002"
+          },
+          {
+            "id": 14,
+            "nombre": "Julio César Orellana Domínguez",
+            "fotografia": null,
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_14_f.jpg",
+            "fecha_nacimiento": "24-03-1923",
+            "lugar": "Usulután",
+            "num_cedula": "0-0-0000000",
+            "estado_civil": "-",
+            "fecha_ingreso": "00-00-0000",
+            "direccion": "Col. El Naranjo acceso #0 #9",
+            "sacramentos": "Bautismo",
+            "nombre_padre": "Gonzalo Domínguez",
+            "nombre_madre": "Mercedez Orellana",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "",
+            "estado": "Fallecido 27-07-1999"
+          },
+          {
+            "id": 15,
+            "nombre": "Julio César Panameño",
+            "fotografia": null,
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_15_f.jpg",
+            "fecha_nacimiento": "07-02-1930",
+            "lugar": "Usulután",
+            "num_cedula": "0-0-0000000",
+            "estado_civil": "-",
+            "fecha_ingreso": "00-00-0000",
+            "direccion": "4° Av. Nte. #22 B. La Parroquia, Usulután",
+            "sacramentos": "Bautismo, Comunión",
+            "nombre_padre": "Ramón Hernández",
+            "nombre_madre": "Angela María Panameño",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "",
+            "estado": "Fallecido"
+          },
+          {
+            "id": 17,
+            "nombre": "Jacinto Roque Peralta",
+            "fotografia": null,
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_17_f.jpg",
+            "fecha_nacimiento": "00-00-0000",
+            "lugar": "Usulután",
+            "num_cedula": "5-1-0000504",
+            "estado_civil": "-",
+            "fecha_ingreso": "00-00-0000",
+            "direccion": "-",
+            "sacramentos": "-",
+            "nombre_padre": "-",
+            "nombre_madre": "-",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "",
+            "estado": "Fallecido 00-00-2002"
+          },
+          {
+            "id": 22,
+            "nombre": "José Alejandro Vásquez",
+            "fotografia": null,
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_22_f.jpg",
+            "fecha_nacimiento": "00-00-0000",
+            "lugar": "Usulután",
+            "num_cedula": "0-0-0000000",
+            "estado_civil": "-",
+            "fecha_ingreso": "00-00-0000",
+            "direccion": "-",
+            "sacramentos": "-",
+            "nombre_padre": "-",
+            "nombre_madre": "-",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "",
+            "estado": "Fallecido"
+          },
+          {
+            "id": 43,
+            "nombre": "Moisés Heriberto Recinos",
+            "fotografia": null,
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_43_f.jpg",
+            "fecha_nacimiento": "00-00-0000",
+            "lugar": "Usulután",
+            "num_cedula": "0-0-0000000",
+            "estado_civil": "-",
+            "fecha_ingreso": "05-01-1993",
+            "direccion": "-",
+            "sacramentos": "-",
+            "nombre_padre": "-",
+            "nombre_madre": "-",
+            "nombre_padrino": "-",
+            "Castigos": 0,
+            "observaciones": "",
+            "estado": "Fallecido"
+          },
+          {
+            "id": 71,
+            "nombre": "René Maruricio Martinez",
+            "fotografia": null,
+            "ficha": "../IMG/hermanos_caidos/fichas/hermano_71_f.jpg",
+            "fecha_nacimiento": "08-08-1956",
+            "lugar": "Usulután",
+            "num_cedula": "5-1-0015048",
+            "estado_civil": "Casado",
+            "fecha_ingreso": "05-01-1997",
+            "direccion": "Col. Dta El Sol 5° pje #157",
+            "sacramentos": "Comunión",
+            "nombre_padre": "Luis Zalas",
+            "nombre_madre": "Catalina Martinez",
+            "nombre_padrino": "Adain De Jesús Orellana",
+            "Castigos": 0,
+            "observaciones": 0,
+            "estado": "Fallecido"
+          }
+        ]
+      }
+    ]
   }
 }

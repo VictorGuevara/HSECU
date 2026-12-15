@@ -1244,17 +1244,23 @@ document
 /*                                                                                               */
 /* --------------------------------------------------------------------------------------------- */
 
-// Función que abre la ventana...
+// Función que abre la ventana
 const abrirOverlay = (html) => {
+  // Restablecer el modo normal
+  overlay.classList.remove("overlay--imagen");
+
   overlayContent.innerHTML = html;
   overlay.classList.add("active");
 };
 
-// Función que cierra la ventana...
+const abrirImagenFooter = (imagen) => {
+  imagen.classList.toggle("footer__imagen--ampliada");
+};
+
+// Función que cierra la ventana
 const cerrarOverlay = () => {
   overlay.classList.remove("active");
 
-  // Limpia el contenido después de la animación
   setTimeout(() => {
     overlayContent.innerHTML = "";
   }, 400);
@@ -1284,7 +1290,7 @@ const cargarInfoFooter = async () => {
   }
 };
 
-// Función universal que arma títulos, párrafos, imágenes y listas indefinidas desde el JSON
+// Función universal que arma títulos, párrafos, imágenes.
 const abrirSeccionFooter = async (idSeccion) => {
   const datos = await cargarInfoFooter();
   const seccion = datos[idSeccion];
@@ -1309,10 +1315,23 @@ const abrirSeccionFooter = async (idSeccion) => {
 
         case "imagen":
           return `
-            <figure style="margin: 24px 0; text-align: center;">
-              <img src="${bloque.ruta}" alt="${bloque.pie || seccion.titulo}" 
-                   style="width: 100%; max-height: 450px; object-fit: cover; border-radius: 10px; border: 1px solid var(--color_dorado);">
-              ${bloque.pie ? `<figcaption style="margin-top: 8px; font-size: 14px; color: #666; font-style: italic;">${bloque.pie}</figcaption>` : ""}
+            <figure class="footer__figura">
+              <img
+                class="footer__imagen"
+                src="${bloque.ruta}"
+                data-full="${bloque.ruta}"
+                data-caption="${bloque.pie || seccion.titulo}"
+                alt="${bloque.pie || seccion.titulo}"
+                loading="lazy"
+              >
+
+              ${
+                bloque.pie
+                  ? `<figcaption style="margin-top: 8px; font-size: 14px; color: #666; font-style: italic;">
+                      ${bloque.pie}
+                    </figcaption>`
+                  : ""
+              }
             </figure>
           `;
 
@@ -1322,6 +1341,74 @@ const abrirSeccionFooter = async (idSeccion) => {
               ${bloque.items.map((item) => `<li>${item}</li>`).join("")}
             </ul>
           `;
+
+        // NUEVO BLOQUE: FUNDADORES
+        case "fundadores":
+          return `
+            <div class="fundadores__contenedor">
+              ${bloque.personas
+                .map(
+                  (persona) => `
+                <article class="fundador__tarjeta">
+
+                  <figure class="fundador__figura">
+                    <img
+                      class="fundador__imagen"
+                      src="${persona.imagen}"
+                      data-full="${persona.imagen}"
+                      data-caption="${persona.nombre}"
+                      alt="${persona.nombre}"
+                      loading="lazy"
+                    >
+                    ${
+                      persona.pie
+                        ? `<figcaption class="fundador_pie_imagen">
+                            ${persona.pie}
+                          </figcaption>`
+                        : ""
+                    }
+                  </figure>
+
+                  <div class="fundador__contenido">
+
+                    <h3 class="fundador__nombre">
+                      ${persona.nombre}
+                    </h3>
+
+                    ${
+                      persona.nombre_popular
+                        ? `<p class="fundador__nombre-popular">
+                            ${persona.nombre_popular}
+                          </p>`
+                        : ""
+                    }
+
+                    ${
+                      persona.distincion
+                        ? `<p class="fundador__distincion">
+                            ${persona.distincion}
+                          </p>`
+                        : ""
+                    }
+
+                    <div class="fundador__descripcion">
+                      ${persona.descripcion
+                        .map((parrafo) => `<p>${parrafo}</p>`)
+                        .join("")}
+                    </div>
+
+                  </div>
+                </article>
+              `,
+                )
+                .join("")}
+            </div>
+          `;
+
+        // NUEVO BLOQUE: HERMANOS CAÍDOS
+        case "hermanos_caidos":
+          hermanoExpandidoId = null;
+          return generarHermanosCaidos(bloque.personas);
 
         default:
           return "";
@@ -1335,6 +1422,231 @@ const abrirSeccionFooter = async (idSeccion) => {
   `);
 };
 
+/* =========================================================
+   HERMANOS CAÍDOS
+   ========================================================= */
+
+let hermanoExpandidoId = null;
+let hermanosCaidosDatosActuales = [];
+
+// Evita que los datos del JSON puedan alterar el HTML generado.
+const escaparHTML = (valor) => {
+  return String(valor ?? "").replace(/[&<>"']/g, (caracter) => {
+    const entidades = {
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;",
+    };
+
+    return entidades[caracter];
+  });
+};
+
+// Genera los datos opcionales del hermano.
+const generarDatosHermano = (persona) => {
+  const campos = [
+    {
+      etiqueta: "Fecha de nacimiento",
+      valor: persona.fecha_nacimiento,
+    },
+    {
+      etiqueta: "Lugar",
+      valor: persona.lugar,
+    },
+    {
+      etiqueta: "Estado civil",
+      valor: persona.estado_civil,
+    },
+    {
+      etiqueta: "Fecha de ingreso a la Hermandad",
+      valor: persona.fecha_ingreso,
+    },
+    {
+      etiqueta: "Sacramentos",
+      valor: persona.sacramentos,
+    },
+    {
+      etiqueta: "Estado",
+      valor: persona.estado,
+    },
+  ];
+
+  return campos
+    .filter(
+      (campo) =>
+        campo.valor !== null && campo.valor !== undefined && campo.valor !== "",
+    )
+    .map(
+      (campo) => `
+      <div class="hermanos-caidos__dato">
+        <span class="hermanos-caidos__dato-etiqueta">
+          ${campo.etiqueta}
+        </span>
+
+        <span class="hermanos-caidos__dato-valor">
+          ${escaparHTML(campo.valor)}
+        </span>
+      </div>
+    `,
+    )
+    .join("");
+};
+
+// Genera la tarjeta normal o la tarjeta expandida.
+const generarTarjetaHermano = (persona) => {
+  const id = escaparHTML(persona.id);
+  const nombre = escaparHTML(persona.nombre);
+
+  const estaExpandido = String(persona.id) === String(hermanoExpandidoId);
+
+  // TARJETA NORMAL
+  if (!estaExpandido) {
+    return `
+      <article
+        class="hermanos-caidos__tarjeta"
+        data-hermano-id="${id}"
+      >
+        <div class="hermanos-caidos__fotografia-contenedor">
+          ${
+            persona.fotografia
+              ? `
+                <img
+                  class="hermanos-caidos__fotografia"
+                  src="${escaparHTML(persona.fotografia)}"
+                  alt="Fotografía de ${nombre}"
+                  loading="lazy"
+                >
+              `
+              : `
+                <div class="hermanos-caidos__sin-fotografia">
+                  <i class="fa-solid fa-cross"></i>
+                </div>
+              `
+          }
+        </div>
+
+        <div class="hermanos-caidos__contenido">
+          <h3 class="hermanos-caidos__nombre">${nombre}</h3>
+          <p class="hermanos-caidos__recordacion">
+            Grata recordación
+          </p>
+        </div>
+      </article>
+    `;
+  }
+
+  // TARJETA EXPANDIDA
+  return `
+    <article
+      class="hermanos-caidos__tarjeta hermanos-caidos__tarjeta--expandida"
+      data-hermano-id="${id}"
+    >
+
+      <div class="hermanos-caidos__perfil">
+        <div class="hermanos-caidos__fotografia-contenedor">
+          ${
+            persona.fotografia
+              ? `
+                <img
+                  class="hermanos-caidos__fotografia"
+                  src="${escaparHTML(persona.fotografia)}"
+                  alt="Fotografía de ${nombre}"
+                >
+              `
+              : `
+                <div class="hermanos-caidos__sin-fotografia">
+                  <i class="fa-solid fa-cross"></i>
+                </div>
+              `
+          }
+        </div>
+        <div class="hermanos-caidos__contenido">
+          <h3 class="hermanos-caidos__nombre">${nombre}</h3>
+          <p class="hermanos-caidos__recordacion">
+            Grata recordación
+          </p>
+
+          <div class="hermanos-caidos__datos">
+            ${generarDatosHermano(persona)}
+          </div>
+        </div>
+      </div>
+
+      <div class="hermanos-caidos__documento">
+        ${
+          persona.ficha
+            ? `
+              <figure class="hermanos-caidos__figura-ficha">
+                <img
+                  class="hermanos-caidos__ficha"
+                  src="${escaparHTML(persona.ficha)}"
+                  alt="Ficha de registro de ${nombre}"
+                  loading="lazy"
+                >
+                <figcaption>
+                  Ficha original de registro
+                </figcaption>
+              </figure>
+            `
+            : `
+              <div class="hermanos-caidos__sin-ficha">
+                <i class="fa-regular fa-file-image"></i>
+                <p>Ficha de registro no disponible.</p>
+              </div>
+            `
+        }
+      </div>
+    </article>
+  `;
+};
+
+// Genera el conjunto completo de tarjetas.
+const generarHermanosCaidos = (personas = []) => {
+  hermanosCaidosDatosActuales = personas;
+  let personasOrdenadas = [...personas];
+
+  if (hermanoExpandidoId !== null) {
+    const indice = personas.findIndex(
+      (persona) => String(persona.id) === String(hermanoExpandidoId),
+    );
+
+    if (indice !== -1) {
+      const inicioFila = Math.floor(indice / 4) * 4;
+      const fila = personas.slice(inicioFila, inicioFila + 4);
+      const seleccionada = fila.find(
+        (persona) => String(persona.id) === String(hermanoExpandidoId),
+      );
+
+      const restantes = fila.filter(
+        (persona) => String(persona.id) !== String(hermanoExpandidoId),
+      );
+
+      personasOrdenadas = [
+        ...personas.slice(0, inicioFila),
+        seleccionada,
+        ...restantes,
+        ...personas.slice(inicioFila + 4),
+      ];
+    }
+  }
+
+  if (!personas.length) {
+    return `
+      <div class="hermanos-caidos__vacio">
+        <p>No hay registros disponibles.</p>
+      </div>
+    `;
+  }
+
+  return `
+    <div class="hermanos-caidos__grid">
+      ${personasOrdenadas.map(generarTarjetaHermano).join("")}
+    </div>
+  `;
+};
+
 // Conectar automáticamente los 15 enlaces del footer
 const idsFooter = [
   "qsomos",
@@ -1343,13 +1655,10 @@ const idsFooter = [
   "visitas",
   "altares",
   "proseciones",
-  "nparroquia",
   "reliquias",
   "adquisiciones",
-  "restauraciones",
   "uniformes",
   "fundadores",
-  "mdperceverancia",
   "reconocimientos",
   "mfallecidos",
 ];
@@ -1362,6 +1671,31 @@ idsFooter.forEach((id) => {
       abrirSeccionFooter(id);
     });
   }
+});
+
+document.addEventListener("click", (e) => {
+  // Evitar que al hacer clic en una imagen se cierre la tarjeta
+  const imagen = e.target.closest(".footer__imagen, .fundador__figura");
+
+  if (imagen) {
+    e.preventDefault();
+    abrirImagenFooter(imagen);
+    return;
+  }
+
+  const tarjeta = e.target.closest(".hermanos-caidos__tarjeta");
+
+  if (!tarjeta) return;
+
+  const id = tarjeta.dataset.hermanoId;
+
+  // Si se vuelve a pulsar la tarjeta abierta, se cierra
+  hermanoExpandidoId = String(hermanoExpandidoId) === String(id) ? null : id;
+
+  // Volver a generar el grid
+  const seccion = tarjeta.closest(".hermanos-caidos__grid");
+
+  seccion.outerHTML = generarHermanosCaidos(hermanosCaidosDatosActuales);
 });
 
 /* --------------------------------------------------------------------------------------------- */

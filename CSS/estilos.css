@@ -1362,23 +1362,359 @@ input:focus {
   border-radius: 12px; /* asegura que el video también se redondee */
 }
 
-/* ----------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* =========================================================
+   IMÁGENES DEL FOOTER
+   ========================================================= */
 
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
+.footer__figura {
+  width: 100%;
+  margin: 24px 0;
+  text-align: center;
+}
+
+/* Imagen en su tamaño normal */
+.footer__imagen {
+  display: block;
+  width: 100%;
+  height: 450px;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--color_dorado);
+  cursor: zoom-in;
+  transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+.footer__imagen:hover {
+  transform: scale(1.01);
+}
+
+/* Imagen ampliada */
+.footer__imagen.footer__imagen--ampliada {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  margin: 15px auto;
+  cursor: zoom-out;
+  transform: none;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 650px) {
+  .footer__imagen {
+    height: 300px;
+  }
+
+  .footer__imagen.footer__imagen--ampliada {
+    max-height: 70vh;
+  }
+}
+
+/* Imagen normal dentro de la ventana del footer */
+.footer__imagen {
+  display: block;
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  cursor: zoom-in;
+  transition: all 0.3s ease;
+  border-radius: 10px;
+}
+
+/* Imagen ampliada dentro de la misma ventana */
+.footer__imagen.footer__imagen--ampliada {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  margin: 15px auto;
+  cursor: zoom-out;
+  transform: none;
+}
+
+/* =========================================================
+   FUNDADORES
+   ========================================================= */
+.fundadores__contenedor {
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+  width: 100%;
+  margin: 30px 0;
+}
+
+/* Tarjeta individual */
+.fundador__tarjeta {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: 30px;
+
+  width: 100%;
+  min-width: 0;
+  padding: 25px;
+
+  background: #fff;
+  border: 1px solid #d8c9a5;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Alternar fotografía y contenido */
+.fundador__tarjeta:nth-child(even) .fundador__figura {
+  order: 2;
+}
+
+.fundador__tarjeta:nth-child(even) .fundador__contenido {
+  order: 1;
+}
+
+/* Fotografía */
+.fundador__figura {
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  align-self: center;
+  border-radius: 6px;
+}
+
+.fundador__imagen {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+
+.fundador__imagen:hover {
+  transform: scale(1.04);
+}
+
+.fundador_pie_imagen {
+  margin-top: 8px;
+  font-size: 14px;
+  background: var(--color_blanco);
+  color: var(--color_gris);
+  font-style: italic;
+  text-align: center;
+  border: 1px solid var(--color_dorado_claro);
+  border-radius: 10px;
+  padding: 5px;
+}
+
+/* Contenido */
+.fundador__contenido {
+  min-width: 0;
+  padding: 10px;
+}
+
+.fundador__nombre {
+  margin: 0 0 8px;
+  color: #49351f;
+  font-size: 21px;
+  text-align: center;
+}
+
+.fundador__nombre-popular {
+  margin: 0 0 8px;
+  color: #765b36;
+  font-size: 16px;
+  font-style: italic;
+  text-align: center;
+}
+
+.fundador__distincion {
+  margin: 0 0 20px;
+  color: #92713d;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.fundador__descripcion p {
+  margin: 0 0 15px;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 768px) {
+  .fundador__tarjeta {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 18px;
+  }
+
+  .fundador__tarjeta:nth-child(even) .fundador__figura,
+  .fundador__tarjeta:nth-child(even) .fundador__contenido {
+    order: initial;
+  }
+
+  .fundador__figura {
+    height: 280px;
+  }
+
+  .fundador__contenido {
+    padding: 5px;
+  }
+}
+
+/* =========================================================
+   HERMANOS CAÍDOS
+   ========================================================= */
+
+.hermanos-caidos__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+}
+
+.hermanos-caidos__tarjeta {
+  width: 100%;
+  text-align: center;
+}
+
+.hermanos-caidos__fotografia-contenedor {
+  width: auto;
+  height: 280px;
+  overflow: hidden;
+  border: 1px solid var(--color_dorado);
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.hermanos-caidos__fotografia {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.hermanos-caidos__sin-fotografia {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  transition: 0.5s;
+}
+
+.hermanos-caidos__fotografia:hover,
+.hermanos-caidos__sin-fotografia:hover {
+  transform: scale(1.54);
+  transition: 0.5s;
+}
+
+.hermanos-caidos__sin-fotografia i {
+  font-size: 55px;
+  color: var(--color_dorado);
+}
+
+.hermanos-caidos__contenido {
+  width: 100%;
+  padding: 12px 8px;
+  text-align: center;
+}
+
+.hermanos-caidos__nombre {
+  margin: 0;
+}
+
+p.hermanos-caidos__recordacion {
+  margin: 6px 0 0;
+  text-align: center;
+}
+
+/* =========================================================
+   TARJETA EXPANDIDA
+   ========================================================= */
+
+.hermanos-caidos__tarjeta--expandida {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: 25px;
+  width: 100%;
+  text-align: center;
+}
+
+/* PERFIL DEL HERMANO - 25% */
+.hermanos-caidos__perfil {
+  width: 100%;
+}
+
+.hermanos-caidos__perfil .hermanos-caidos__fotografia-contenedor {
+  margin: 0;
+  height: 280px;
+}
+
+/* DOCUMENTO ESCANEADO - 75% */
+.hermanos-caidos__documento {
+  width: 100%;
+  min-width: 0;
+}
+
+.hermanos-caidos__figura-ficha {
+  width: 100%;
+  margin: 0;
+}
+
+.hermanos-caidos__ficha {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color_dorado);
+  border-radius: 10px;
+}
+
+.hermanos-caidos__figura-ficha figcaption {
+  margin-top: 8px;
+  text-align: center;
+}
+
+/* TABLET Y MÓVIL */
+@media (max-width: 768px) {
+  .hermanos-caidos__tarjeta--expandida {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hermanos-caidos__datos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+  text-align: left;
+}
+
+.hermanos-caidos__dato {
+  /* display: flex;
+  flex-direction: column;
+  gap: 3px; */
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--color_dorado);
+}
+
+.hermanos-caidos__dato-etiqueta {
+  font-weight: bold;
+  color: var(--color_dorado);
+}
+
+.hermanos-caidos__dato-valor {
+  color: var(--color_negro);
+  font-weight: 600;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------------------------- */
 
 /* ============================
    PDF — Estilos generales
