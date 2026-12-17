@@ -20,23 +20,37 @@
       <div class="navbar__logo">
         <img src="IMG/logo_50_aniversario.png" alt="Logo Hermandad" />
       </div>
-      <nav class="navbar__menu">
-        <ul>
-          <li><a href="#inicio">INICIO</a></li>
-          <li><a href="#donaciones">DONACIONES</a></li>
-          <li><a href="#recursos">RECURSOS</a></li>
-          <li><a href="#actividades">ACTIVIDADES</a></li>
-          <li><a href="#calendario">CALENDARIO</a></li>
-          <li><a href="#noticias">NOTICIAS</a></li>
-          <li><a href="#contacto">CONTACTO</a></li>
-        </ul>
-      </nav>
-      <div class="navbar__actions">
-        <button class="navbar__search">
-          Nuestra parroquia
-          <i class="fa-solid fa-right-to-bracket"></i>
+      <div class="navbar">
+        <!-- Tu logo actual -->
+        <button
+          class="navbar__toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
 
+        <nav class="navbar__menu">
+          <ul>
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#donaciones">DONACIONES</a></li>
+            <li><a href="#recursos">RECURSOS</a></li>
+            <li><a href="#actividades">ACTIVIDADES</a></li>
+            <li><a href="#calendario">CALENDARIO</a></li>
+            <li><a href="#noticias">NOTICIAS</a></li>
+            <li><a href="#contacto">CONTACTO</a></li>
+          </ul>
+        </nav>
+
+        <!-- Tus acciones actuales, si las tienes -->
+      </div>
+      <div class="navbar__actions">
+        <!-- <button class="navbar__search" tooltip="s">
+          <i class="fa-solid fa-church"></i>
+        </button> -->
         <!--button class="navbar__studio">Studio</button-->
       </div>
     </header>
@@ -110,7 +124,7 @@
       </div>
 
       <!-- Filtros de las 4 categorías -->
-      <div class="btns_categories" id="categorias_donaciones">
+      <nav class="btns_categories" id="categorias_donaciones">
         <button data-cat="todas" class="active">Todas</button>
         <button data-cat="economicos">Aportes y Colectas</button>
         <button data-cat="misas">Misas Mensuales</button>
@@ -119,7 +133,7 @@
         <button data-cat="ajuar">Ajuar y Patrimonio</button>
         <button data-cat="viveres">Víveres y Logística</button>
         <button data-cat="gastos">Gastos y Egresos</button>
-      </div>
+      </nav>
 
       <!-- Grid de 8 tarjetas (4 columnas x 2 filas) -->
       <div class="donaciones__grid" id="donaciones_grid">

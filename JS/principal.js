@@ -102,6 +102,29 @@ window.addEventListener("scroll", () => {
   }
 });
 
+const navbarToggle = document.querySelector(".navbar__toggle");
+const navbarMenu = document.querySelector(".navbar__menu");
+
+navbarToggle.addEventListener("click", () => {
+  const abierto = navbarMenu.classList.toggle("menu-abierto");
+  navbarToggle.classList.toggle("menu-activo", abierto);
+  navbarToggle.setAttribute("aria-expanded", abierto);
+  navbarToggle.setAttribute(
+    "aria-label",
+    abierto ? "Cerrar menú" : "Abrir menú",
+  );
+});
+
+// Cerrar el menú al seleccionar una sección
+navbarMenu.querySelectorAll("a").forEach((enlace) => {
+  enlace.addEventListener("click", () => {
+    navbarMenu.classList.remove("menu-abierto");
+    navbarToggle.classList.remove("menu-activo");
+    navbarToggle.setAttribute("aria-expanded", "false");
+    navbarToggle.setAttribute("aria-label", "Abrir menú");
+  });
+});
+
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
 /*                                  DONACIONES O TRANSPARENCIA                                   */

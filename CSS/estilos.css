@@ -65,7 +65,7 @@
   color: var(--color_dorado);
   padding: 8px 14px;
   border-radius: 8px;
-  font-size: 0.95rem;
+  font-size: 25px;
   cursor: pointer;
   transition: all 0.2s ease-in-out;
 }
@@ -74,6 +74,32 @@
   border-color: var(--color_morado);
   color: var(--color_morado);
   transform: scale(1.05);
+}
+
+/* =========================================================
+   BOTÓN HAMBURGUESA
+   ========================================================= */
+
+.navbar__toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 42px;
+  height: 42px;
+  padding: 8px;
+  background: transparent;
+  border: 1px solid var(--color_dorado);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.navbar__toggle span {
+  width: 100%;
+  height: 2px;
+  background: var(--color_dorado);
+  border-radius: 5px;
+  transition: 0.3s ease;
 }
 
 /* ---------------------------------------------------------------------------- */
@@ -1402,17 +1428,6 @@ input:focus {
   transform: none;
 }
 
-/* Adaptación para celulares */
-@media (max-width: 650px) {
-  .footer__imagen {
-    height: 300px;
-  }
-
-  .footer__imagen.footer__imagen--ampliada {
-    max-height: 70vh;
-  }
-}
-
 /* Imagen normal dentro de la ventana del footer */
 .footer__imagen {
   display: block;
@@ -1544,28 +1559,6 @@ input:focus {
   text-align: justify;
 }
 
-/* Adaptación para celulares */
-@media (max-width: 768px) {
-  .fundador__tarjeta {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    padding: 18px;
-  }
-
-  .fundador__tarjeta:nth-child(even) .fundador__figura,
-  .fundador__tarjeta:nth-child(even) .fundador__contenido {
-    order: initial;
-  }
-
-  .fundador__figura {
-    height: 280px;
-  }
-
-  .fundador__contenido {
-    padding: 5px;
-  }
-}
-
 /* =========================================================
    HERMANOS CAÍDOS
    ========================================================= */
@@ -1679,13 +1672,6 @@ p.hermanos-caidos__recordacion {
 .hermanos-caidos__figura-ficha figcaption {
   margin-top: 8px;
   text-align: center;
-}
-
-/* TABLET Y MÓVIL */
-@media (max-width: 768px) {
-  .hermanos-caidos__tarjeta--expandida {
-    grid-template-columns: 1fr;
-  }
 }
 
 .hermanos-caidos__datos {
@@ -1915,16 +1901,1334 @@ section.pagina + section.pagina {
   }
 }
 
-/* Adaptable a Tablets y Celulares */
-@media (max-width: 1100px) {
-  .donaciones__grid {
-    grid-template-columns: repeat(2, 1fr);
+/* ---------------------------- RESPONSIVE DESIGN ---------------------------- */
+
+/* TABLETS */
+@media screen and (max-width: 1024px) {
+  /* 01. Encabezado */
+  /* 02. Navegación */
+  /* 03. Sección principal */
+  /* 04. Contenido */
+  /* ... */
+}
+
+/* MÓVILES */
+@media screen and (max-width: 600px) {
+  /* 01. Encabezado */
+  /* 02. Navegación */
+  /* 03. Sección principal */
+  /* 04. Contenido */
+  /* ... */
+}
+
+/* =========================================================
+   DISEÑO RESPONSIVE
+   Adaptación para tablets y dispositivos móviles
+
+   IMPORTANTE:
+   - No modifica los estilos de escritorio.
+   - No modifica las reglas de impresión PDF.
+   - Mantiene el orden de las secciones del HTML.
+   ========================================================= */
+
+/* =========================================================
+   TABLETS
+   Pantallas de hasta 1024px
+   ========================================================= */
+
+@media screen and (max-width: 1024px) {
+  /* ---------------------------------------------------------
+     1. NAVBAR
+     --------------------------------------------------------- */
+
+  .navbar {
+    padding: 14px 22px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .navbar__logo img {
+    height: 65px;
+    top: -20px;
+  }
+
+  .navbar__menu ul {
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navbar__menu a {
+    font-size: 12px;
+  }
+
+  .navbar__actions {
+    gap: 8px;
+  }
+
+  /* ---------------------------------------------------------
+     2. INICIO
+     --------------------------------------------------------- */
+
+  .hero {
+    padding: 75px 25px 45px;
+    gap: 25px;
+  }
+
+  .hero__content {
+    max-width: 48%;
+  }
+
+  .hero__content h1 {
+    font-size: clamp(38px, 5vw, 55px);
+  }
+
+  .hero__content p {
+    font-size: 18px;
+  }
+
+  .hero__grid {
+    gap: 12px;
+  }
+
+  .hero__image--large {
+    height: 55vh;
+  }
+
+  .hero__image--large_2 {
+    height: 30vh;
+  }
+
+  .hero__image--small {
+    height: 23vh;
+  }
+
+  /* ---------------------------------------------------------
+     3. SECCIONES GENERALES
+     --------------------------------------------------------- */
+
+  .section {
+    padding: 60px 25px;
+  }
+
+  .section__header h2 {
+    font-size: 26px;
+  }
+
+  .btn_verMas {
+    padding: 9px 14px;
+    font-size: 12px;
+  }
+
+  /* ---------------------------------------------------------
+     4. DONACIONES
+     --------------------------------------------------------- */
+
+  .donaciones__resumen {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .donaciones__grid,
+  .donaciones_grid_layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .resumen__card {
+    padding: 16px;
+  }
+
+  .resumen__valor {
+    font-size: 27px;
+  }
+
+  /* ---------------------------------------------------------
+     5. RECURSOS
+     --------------------------------------------------------- */
+
+  .resources__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .img_recurso {
+    height: 45vh;
+  }
+
+  /* ---------------------------------------------------------
+     6. ACTIVIDADES
+     --------------------------------------------------------- */
+
+  .video-layout {
+    grid-template-columns: 1.2fr 1fr;
+    gap: 18px;
+  }
+
+  .video-main .video-thumbnail {
+    height: 420px;
+  }
+
+  .video-thumb {
+    width: 125px;
+    height: 125px;
+    flex-shrink: 0;
+  }
+
+  .video-info h4 {
+    font-size: 18px;
+  }
+
+  .video-info p {
+    font-size: 16px;
+  }
+
+  /* ---------------------------------------------------------
+     7. CALENDARIO
+     --------------------------------------------------------- */
+
+  .calendar__container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .calendar__day {
+    min-width: 0;
+    min-height: 75px;
+    padding: 8px;
+  }
+
+  .calendar_day_grid,
+  .calendar__grid {
+    gap: 5px;
+  }
+
+  .calendar_day_grid h5 {
+    margin: 5px;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .calendar__day .contador {
+    font-size: 12px;
+    padding: 2px 7px;
+  }
+
+  /* ---------------------------------------------------------
+     8. NOTICIAS Y COMENTARIOS
+     --------------------------------------------------------- */
+
+  .comment__layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .comment__text {
+    grid-column: 1 / -1;
+  }
+
+  .comment__image,
+  .comment__media {
+    min-width: 0;
+  }
+
+  .comment__image {
+    min-height: 300px;
+  }
+
+  /* ---------------------------------------------------------
+     9. CONTACTO
+     --------------------------------------------------------- */
+
+  .contact__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .contact__info h1 {
+    font-size: 28px;
+  }
+
+  .contact__info h2 {
+    font-size: 18px;
+  }
+
+  .contact__field input,
+  .contact__field select,
+  .contact__field textarea {
+    font-size: 17px;
+  }
+
+  /* ---------------------------------------------------------
+     10. FOOTER
+     --------------------------------------------------------- */
+
+  .footer__top {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .footer__logo img {
+    width: 70%;
+  }
+
+  /* ---------------------------------------------------------
+     11. VENTANAS DE INFORMACIÓN
+     --------------------------------------------------------- */
+
+  .overlay {
+    padding: 35px 25px;
+  }
+
+  .overlay__content {
+    width: 100%;
+    max-width: 90%;
+  }
+
+  .overlay_recursos_layout {
+    grid-template-columns: 35% 65%;
+    gap: 12px;
+  }
+
+  .overlay_actividades_layout {
+    gap: 15px;
+  }
+
+  .card_thumb {
+    width: 85px;
+    height: 85px;
+    flex-shrink: 0;
+  }
+
+  .overlay__content h2 {
+    font-size: 23px;
+  }
+
+  .overlay__content h3 {
+    font-size: 21px;
+  }
+
+  .overlay__content p {
+    font-size: 16px;
+  }
+
+  .overlay_categorias,
+  .overlay_categorias_donaciones {
+    flex-wrap: wrap;
+  }
+
+  .overlay_recursos_layout {
+    grid-template-columns: 40% 60%;
+    height: auto;
+    min-height: 60vh;
+  }
+
+  /* ---------------------------------------------------------
+     12. IMÁGENES DEL FOOTER
+     --------------------------------------------------------- */
+
+  .footer__imagen {
+    height: 380px;
+  }
+
+  .footer__imagen.footer__imagen--ampliada {
+    max-height: 70vh;
+  }
+
+  /* ---------------------------------------------------------
+     13. FUNDADORES
+     --------------------------------------------------------- */
+
+  .fundador__tarjeta {
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .fundador__nombre {
+    font-size: 19px;
+  }
+
+  .fundador__descripcion p {
+    font-size: 15px;
+  }
+
+  /* ---------------------------------------------------------
+     14. HERMANOS CAÍDOS
+     --------------------------------------------------------- */
+
+  .hermanos-caidos__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .hermanos-caidos__fotografia-contenedor {
+    height: 240px;
+  }
+
+  .hermanos-caidos__tarjeta--expandida {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 18px;
   }
 }
 
-@media (max-width: 650px) {
-  .donaciones__resumen,
-  .donaciones__grid {
+/* =========================================================
+   MÓVILES
+   Pantallas de hasta 768px
+   ========================================================= */
+
+@media screen and (max-width: 768px) {
+  /* ---------------------------------------------------------
+     1. NAVBAR
+     --------------------------------------------------------- */
+
+  @media (max-width: 768px) {
+    /* BARRA DE NAVEGACIÓN */
+    .navbar {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      min-height: 75px;
+      padding: 10px 15px;
+      box-sizing: border-box;
+
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    /* LOGO */
+    .navbar__logo {
+      width: auto;
+      min-width: 0;
+      min-height: 55px;
+      flex-shrink: 0;
+    }
+
+    .navbar__logo img {
+      position: relative;
+      top: auto;
+      height: 55px;
+      max-width: 100%;
+      width: auto;
+      transform: none;
+      border-radius: 0 0 10px 10px;
+    }
+
+    /* BOTÓN HAMBURGUESA */
+    .navbar__toggle {
+      display: flex;
+      flex-shrink: 0;
+      margin-left: auto;
+      z-index: 1002;
+    }
+
+    /* ACCIONES */
+    .navbar__actions {
+      display: flex;
+      flex-shrink: 0;
+      margin-left: 0;
+      gap: 8px;
+    }
+
+    /* MENÚ DESPLEGABLE */
+    .navbar__menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+
+      background: var(--color_blanco);
+      border-top: 1px solid var(--color_dorado);
+      border-bottom: 2px solid var(--color_dorado);
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+      padding: 12px 0;
+      z-index: 1001;
+    }
+
+    .navbar__menu.menu-abierto {
+      display: block;
+    }
+
+    .navbar__menu ul {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar__menu li {
+      width: 100%;
+      margin: 0;
+    }
+
+    .navbar__menu a {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 13px 25px;
+      font-size: 14px;
+      border-bottom: 1px solid rgba(185, 151, 39, 0.15);
+    }
+
+    .navbar__menu a:hover,
+    .navbar__menu a.active {
+      background: rgba(185, 151, 39, 0.08);
+      border-bottom: 1px solid var(--color_morado);
+    }
+
+    /* ANIMACIÓN HAMBURGUESA */
+    .navbar__toggle.menu-activo span:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+
+    .navbar__toggle.menu-activo span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .navbar__toggle.menu-activo span:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+  }
+
+  /* ---------------------------------------------------------
+     2. INICIO
+     --------------------------------------------------------- */
+
+  .hero {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .hero__content {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero__content h1 {
+    font-size: clamp(32px, 8vw, 46px);
+    margin-bottom: 15px;
+  }
+
+  .hero__content p {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .hero__cta {
+    font-size: 12px;
+    padding: 12px 18px;
+  }
+
+  .hero__grid {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "large large"
+      "small1 small2";
+    gap: 10px;
+  }
+
+  .hero__image--large {
+    grid-area: large;
+    height: 300px;
+  }
+
+  .hero__image--large_2 {
+    grid-area: small1;
+    height: 160px;
+  }
+
+  .hero__image--small {
+    grid-area: small2;
+    height: 160px;
+  }
+
+  /* ---------------------------------------------------------
+     3. SECCIONES GENERALES
+     --------------------------------------------------------- */
+
+  .section {
+    padding: 35px 18px;
+  }
+
+  .section__header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .section__header h2 {
+    width: 100%;
+    font-size: 23px;
+    margin: 0;
+  }
+
+  .btn_verMas {
+    font-size: 11px;
+    padding: 9px 12px;
+  }
+
+  /* ---------------------------------------------------------
+     4. DONACIONES
+     --------------------------------------------------------- */
+
+  .donaciones__resumen {
     grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .donaciones__grid,
+  .donaciones_grid_layout {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .resumen__card {
+    padding: 15px;
+  }
+
+  .resumen__valor {
+    font-size: 25px;
+  }
+
+  .donacion__card {
+    padding: 15px;
+  }
+
+  .donacion__header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* ---------------------------------------------------------
+     5. RECURSOS
+     --------------------------------------------------------- */
+
+  .btns_categories {
+    gap: 8px;
+    margin-bottom: 22px;
+  }
+
+  .btns_categories button {
+    padding: 8px 11px;
+    font-size: 12px;
+  }
+
+  .resources__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .img_recurso {
+    height: 350px;
+  }
+
+  /* ---------------------------------------------------------
+     6. ACTIVIDADES
+     --------------------------------------------------------- */
+
+  .video-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .video-main .video-thumbnail {
+    height: 300px;
+  }
+
+  .video-list {
+    gap: 14px;
+  }
+
+  .video-item {
+    gap: 12px;
+    align-items: center;
+  }
+
+  .video-thumb {
+    width: 110px;
+    height: 95px;
+    flex-shrink: 0;
+  }
+
+  .video-info h4 {
+    font-size: 16px;
+  }
+
+  .video-info p {
+    font-size: 15px;
+  }
+
+  .video-main h3 {
+    font-size: 21px;
+  }
+
+  .video-main p {
+    font-size: 16px;
+  }
+
+  /* ---------------------------------------------------------
+     7. CALENDARIO
+     --------------------------------------------------------- */
+
+  #calendario .section__header {
+    align-items: stretch;
+  }
+
+  .buscar_calendario {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  nav.btns_categories,
+  nav.overlay_categorias,
+  nav.overlay_categorias_donaciones,
+  #calendario > .btns_categories {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+  }
+
+  #calendario > .btns_categories button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .calendar__container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .calendar__picker,
+  .calendar__progress {
+    padding: 12px;
+  }
+
+  .calendar__actions h3 {
+    font-size: 17px;
+    text-align: center;
+  }
+
+  .calendar__actions button {
+    font-size: 16px;
+    padding: 6px;
+  }
+
+  .calendar_day_grid,
+  .calendar__grid {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 3px;
+  }
+
+  .calendar_day_grid h5 {
+    font-size: 10px;
+    margin: 5px 0;
+  }
+
+  .calendar__day {
+    min-width: 0;
+    min-height: 55px;
+    padding: 5px 2px;
+    font-size: 11px;
+  }
+
+  .calendar__day .contador {
+    font-size: 9px;
+    padding: 2px 4px;
+    bottom: -2px;
+  }
+
+  .card_activity_calendario {
+    padding: 10px;
+  }
+
+  .card_activity_calendario h5 {
+    font-size: 12px;
+  }
+
+  .card_activity_calendario p {
+    font-size: 16px;
+  }
+
+  /* ---------------------------------------------------------
+     8. NOTICIAS Y COMENTARIOS
+     --------------------------------------------------------- */
+
+  .comment__layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .comment__text,
+  .comment__image,
+  .comment__media {
+    grid-column: auto;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .comment__text {
+    padding: 15px;
+  }
+
+  .comment__text h3 {
+    font-size: 18px;
+  }
+
+  .comment__text p {
+    font-size: 15px;
+  }
+
+  .comment__image {
+    min-height: 260px;
+  }
+
+  .comment__media {
+    gap: 12px;
+  }
+
+  .comment__video,
+  .video_container {
+    height: 230px;
+    min-height: 230px;
+    max-height: 230px;
+  }
+
+  .comment__media p {
+    font-size: 15px;
+  }
+
+  .comment__media .btn_verMas {
+    align-self: flex-start;
+  }
+
+  /* ---------------------------------------------------------
+     9. CONTACTO
+     --------------------------------------------------------- */
+
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .contact__info h1 {
+    font-size: 25px;
+  }
+
+  .contact__info h2 {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .contact__details h4 {
+    font-size: 17px;
+  }
+
+  .contact__details p {
+    font-size: 18px;
+  }
+
+  .contact__form {
+    padding: 15px;
+  }
+
+  .contact__field label {
+    font-size: 17px;
+  }
+
+  .contact__field input,
+  .contact__field select,
+  .contact__field textarea {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .contact__button {
+    padding: 15px;
+    font-size: 17px;
+  }
+
+  /* ---------------------------------------------------------
+     10. FOOTER
+     --------------------------------------------------------- */
+
+  .site-footer {
+    padding: 30px 15px;
+  }
+
+  .footer__top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 15px;
+  }
+
+  .footer__column h4 {
+    font-size: 17px;
+  }
+
+  .footer__column ul li a {
+    font-size: 15px;
+  }
+
+  .footer__logo img {
+    width: 85%;
+  }
+
+  .footer__bottom {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  /* ---------------------------------------------------------
+     11. VENTANAS DE INFORMACIÓN
+     --------------------------------------------------------- */
+  .overlay {
+    padding: 50px;
+    align-items: flex-start;
+    overflow-x: hidden;
+  }
+
+  .overlay__content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .overlay__content h2 {
+    font-size: 21px;
+    line-height: 1.3;
+    margin: 10px 0 15px;
+  }
+
+  .overlay__content h3 {
+    font-size: 19px;
+    line-height: 1.3;
+  }
+
+  .overlay__content p {
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: left;
+  }
+
+  .overlay__close {
+    top: 12px;
+    right: 12px;
+    padding: 9px 14px;
+    font-size: 14px;
+    z-index: 10000;
+  }
+
+  /* Categorías y botones */
+  .overlay_categorias,
+  .overlay_categorias_donaciones {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .overlay_categorias button,
+  .overlay_categorias_donaciones button {
+    padding: 8px 11px;
+    font-size: 12px;
+  }
+
+  /* Distribución de recursos */
+  .overlay_recursos_layout {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+  }
+
+  .overlay_recursos_lista,
+  .overlay_recursos_detalle {
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    padding: 0;
+  }
+
+  .overlay_buscador {
+    font-size: 14px;
+  }
+
+  /* Videos */
+  .overlay_video_principal,
+  .overlay_actividades_lista {
+    width: 100%;
+    flex: none;
+  }
+
+  .overlay_video_principal .video-area {
+    padding-bottom: 56.25%;
+  }
+
+  .card_thumb {
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+  }
+
+  /* ---------------------------------------------------------
+     12. IMÁGENES DEL FOOTER
+     --------------------------------------------------------- */
+
+  .footer__figura {
+    margin: 18px 0;
+  }
+
+  .footer__imagen {
+    height: 280px;
+  }
+
+  .footer__imagen.footer__imagen--ampliada {
+    max-height: 65vh;
+  }
+
+  /* ---------------------------------------------------------
+     13. FUNDADORES
+     --------------------------------------------------------- */
+
+  .fundadores__contenedor {
+    gap: 25px;
+    margin: 20px 0;
+  }
+
+  .fundador__tarjeta {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .fundador__tarjeta:nth-child(even) .fundador__figura,
+  .fundador__tarjeta:nth-child(even) .fundador__contenido {
+    order: initial;
+  }
+
+  .fundador__figura {
+    height: 280px;
+  }
+
+  .fundador__contenido {
+    padding: 5px;
+  }
+
+  .fundador__nombre {
+    font-size: 19px;
+  }
+
+  .fundador__descripcion p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .fundador_pie_imagen {
+    font-size: 12px;
+  }
+
+  /* ---------------------------------------------------------
+     14. HERMANOS CAÍDOS
+     --------------------------------------------------------- */
+
+  .hermanos-caidos__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .hermanos-caidos__fotografia-contenedor {
+    height: 190px;
+    margin: 5px;
+  }
+
+  .hermanos-caidos__contenido {
+    padding: 10px 5px;
+  }
+
+  .hermanos-caidos__nombre {
+    font-size: 14px;
+  }
+
+  .hermanos-caidos__tarjeta--expandida {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .hermanos-caidos__perfil .hermanos-caidos__fotografia-contenedor {
+    height: 260px;
+  }
+
+  .hermanos-caidos__datos {
+    font-size: 14px;
+  }
+}
+
+/* =========================================================
+   MÓVILES PEQUEÑOS
+   Pantallas de hasta 480px
+   ========================================================= */
+
+@media screen and (max-width: 480px) {
+  /* ---------------------------------------------------------
+     1. NAVBAR
+     --------------------------------------------------------- */
+
+  .navbar {
+    padding: 8px 10px;
+  }
+
+  .navbar__logo img {
+    height: 48px;
+  }
+
+  .navbar__menu ul {
+    gap: 8px 11px;
+  }
+
+  .navbar__menu a {
+    font-size: 10px;
+  }
+
+  /* ---------------------------------------------------------
+     2. INICIO
+     --------------------------------------------------------- */
+
+  .hero {
+    padding: 35px 12px 25px;
+  }
+
+  .hero__content h1 {
+    font-size: 32px;
+  }
+
+  .hero__content p {
+    font-size: 16px;
+  }
+
+  .hero__image--large {
+    height: 230px;
+  }
+
+  .hero__image--large_2,
+  .hero__image--small {
+    height: 125px;
+  }
+
+  /* ---------------------------------------------------------
+     3. SECCIONES GENERALES
+     --------------------------------------------------------- */
+
+  .section {
+    padding: 35px 12px;
+  }
+
+  .section__header h2 {
+    font-size: 20px;
+  }
+
+  /* ---------------------------------------------------------
+     4. DONACIONES
+     --------------------------------------------------------- */
+
+  .resumen__label {
+    font-size: 11px;
+  }
+
+  .resumen__valor {
+    font-size: 23px;
+  }
+
+  .donacion__monto,
+  .donacion__monto_gasto {
+    font-size: 20px;
+  }
+
+  /* ---------------------------------------------------------
+     5. RECURSOS
+     --------------------------------------------------------- */
+
+  .img_recurso {
+    height: 280px;
+  }
+
+  /* ---------------------------------------------------------
+     6. ACTIVIDADES
+     --------------------------------------------------------- */
+
+  .video-main .video-thumbnail {
+    height: 230px;
+  }
+
+  .video-thumb {
+    width: 90px;
+    height: 80px;
+  }
+
+  .video-info h4 {
+    font-size: 14px;
+  }
+
+  .video-info p {
+    font-size: 13px;
+  }
+
+  /* ---------------------------------------------------------
+     7. CALENDARIO
+     --------------------------------------------------------- */
+
+  .calendar__picker,
+  .calendar__progress {
+    padding: 8px;
+  }
+
+  .calendar__actions h3 {
+    font-size: 15px;
+  }
+
+  .calendar_day_grid,
+  .calendar__grid {
+    gap: 2px;
+  }
+
+  .calendar_day_grid h5 {
+    font-size: 9px;
+  }
+
+  .calendar__day {
+    min-height: 47px;
+    font-size: 10px;
+    padding: 4px 1px;
+  }
+
+  .calendar__day .contador {
+    font-size: 8px;
+    padding: 1px 3px;
+  }
+
+  /* ---------------------------------------------------------
+     8. NOTICIAS Y COMENTARIOS
+     --------------------------------------------------------- */
+
+  .comment__image {
+    min-height: 220px;
+  }
+
+  .comment__video,
+  .video_container {
+    height: 200px;
+    min-height: 200px;
+    max-height: 200px;
+  }
+
+  /* ---------------------------------------------------------
+     9. CONTACTO
+     --------------------------------------------------------- */
+
+  .contact__info h1 {
+    font-size: 22px;
+  }
+
+  .contact__info h2 {
+    font-size: 16px;
+  }
+
+  /* ---------------------------------------------------------
+     10. FOOTER
+     --------------------------------------------------------- */
+
+  .footer__top {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 10px;
+  }
+
+  .footer__column h4 {
+    font-size: 15px;
+  }
+
+  .footer__column ul li a {
+    font-size: 13px;
+  }
+
+  /* ---------------------------------------------------------
+     11. VENTANAS DE INFORMACIÓN
+     --------------------------------------------------------- */
+
+  .overlay {
+    padding: 50px;
+  }
+
+  .overlay__content h2 {
+    font-size: 19px;
+  }
+
+  .overlay__content h3 {
+    font-size: 17px;
+  }
+
+  .overlay__content p {
+    font-size: 14px;
+  }
+
+  .overlay__close {
+    top: 10px;
+    right: 10px;
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .btns_categories button {
+    font-size: 10px;
+  }
+
+  .overlay_categorias button,
+  .overlay_categorias_donaciones button {
+    font-size: 7.5px;
+    padding: 7px 9px;
+  }
+
+  /* ---------------------------------------------------------
+     12. IMÁGENES DEL FOOTER
+     --------------------------------------------------------- */
+
+  .footer__imagen {
+    height: 220px;
+  }
+
+  /* ---------------------------------------------------------
+     13. FUNDADORES
+     --------------------------------------------------------- */
+
+  .fundador__figura {
+    height: 230px;
+  }
+
+  .fundador__nombre {
+    font-size: 17px;
+  }
+
+  /* ---------------------------------------------------------
+     14. HERMANOS CAÍDOS
+     --------------------------------------------------------- */
+
+  .hermanos-caidos__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hermanos-caidos__fotografia-contenedor {
+    height: 260px;
+  }
+
+  .hermanos-caidos__perfil .hermanos-caidos__fotografia-contenedor {
+    height: 230px;
   }
 }

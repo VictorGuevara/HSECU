@@ -133,20 +133,48 @@
       },
       {
         "tipo": "subtitulo",
-        "texto": "2. Peregrinación a la Tumba de Monseñor Óscar Arnulfo Romero"
+        "texto": "2. Peregrinaciones a la Cripta de San Óscar Arnulfo Romero"
       },
       {
         "tipo": "parrafo",
-        "texto": "Como signo de gratitud y profundo respeto, nuestra Hermandad ha realizado una visita a la tumba de Monseñor Óscar Arnulfo Romero, fundador de nuestra institución. Este encuentro con su memoria representa una ocasión especial para recordar nuestras raíces, honrar su legado y renovar el compromiso de continuar sirviendo a la Iglesia con fe, humildad y espíritu de entrega."
+        "texto": "Como Hermandad del Santo Entierro de Cristo, hemos tenido en numerosas ocasiones la oportunidad y el privilegio de visitar la Cripta de la Catedral Metropolitana de San Salvador, lugar donde descansan los restos de nuestro fundador, San Óscar Arnulfo Romero. Cada visita representa un momento de profundo significado para nuestra institución, pues nos permite acercarnos a la memoria de quien forma parte esencial de nuestros orígenes y reconocer el legado espiritual que dejó a la Iglesia y a nuestro pueblo. En el marco del 46.º aniversario de su martirio, estas experiencias cobran un significado aún más especial. Al recordar su vida y entrega, renovamos nuestro compromiso de mantener viva su memoria y continuar caminando con fe y espíritu de servicio. De manera particular, en este año 2026, estas visitas adquieren un valor histórico para nuestra Hermandad, que, con la bendición de Dios y la intercesión de San Óscar Romero, celebra sus 50 años de fundación."
       },
       {
         "tipo": "imagen",
         "ruta": "../IMG/visitas/tumba_monsenor_romero.jpg",
-        "pie": "Visita de la Hermandad a la tumba de Monseñor Óscar Arnulfo Romero, fundador de nuestra institución."
+        "pie": "Hermanos durante sus visitas a la Cripta de la Catedral Metropolitana de San Salvador, donde descansan los restos de nuestro fundador, San Óscar Arnulfo Romero."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/visitas/tumba_monsenor_romero_2.jpg",
+        "pie": "Hermanos reunidos en oración alrededor de la Cripta de nuestro fundador, San Óscar Arnulfo Romero, elevando sus plegarias y encomendando a Dios el caminar y la misión de nuestra Hermandad."
       },
       {
         "tipo": "subtitulo",
-        "texto": "3. Participación en el Jubileo en Jucuapa (2025)"
+        "texto": "3. Visita a la Capilla del Hospital Divina Providencia (46.º Aniversario Martirial)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En el marco del 46.º aniversario martirial de nuestro fundador, San Óscar Arnulfo Romero, nuestra Hermandad tuvo la oportunidad y el privilegio de visitar la Capilla del Hospital Divina Providencia, en San Salvador, lugar donde nuestro santo fundador fue martirizado el 24 de marzo de 1980, mientras celebraba la Santa Eucaristía. Para nuestros hermanos, encontrarse en este recinto representa una experiencia de profundo significado histórico, espiritual y fraterno. Estar en el mismo lugar donde San Óscar Romero ejerció su ministerio pastoral, celebró la Eucaristía y entregó su vida en defensa de la fe y de su pueblo, nos invita a recordar con respeto y admiración su testimonio de entrega. Esta visita nos permitió compartir como Hermandad un momento de recogimiento y reflexión, reconociendo que el legado de nuestro fundador continúa siendo parte fundamental de nuestra identidad. Más que conocer un lugar histórico, fue una oportunidad para acercarnos a su memoria, fortalecer nuestra fe y renovar el compromiso de vivir con entrega nuestro servicio a la Iglesia."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/visitas/capilla_hospital_divina_providencia.jpg",
+        "pie": "Hermanos reunidos durante la visita a la Capilla del Hospital Divina Providencia, en conmemoración del 46.º aniversario martirial de nuestro fundador, San Óscar Arnulfo Romero."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/visitas/capilla_hospital_divina_providencia_2.jpg",
+        "pie": "Visita de los hermanos a la Capilla del Hospital Divina Providencia, lugar del martirio de nuestro fundador, San Óscar Arnulfo Romero, durante la conmemoración de su 46.º aniversario martirial."
+      },
+      {
+        "tipo": "imagen",
+        "ruta": "../IMG/visitas/capilla_hospital_divina_providencia_3.jpg",
+        "pie": "Hermanos reunidos durante su visita a la Cripta de la Catedral Metropolitana de San Salvador, donde descansan los restos de nuestro fundador, San Óscar Arnulfo Romero."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "4. Participación en el Jubileo en Jucuapa (2025)"
       },
       {
         "tipo": "parrafo",
