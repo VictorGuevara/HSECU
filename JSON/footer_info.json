@@ -73,40 +73,77 @@
   "pdprivacidad": {
     "titulo": "Política de Privacidad",
     "bloques": [
-      { "tipo": "subtitulo", "texto": "1. Información recopilada" },
+      {
+        "tipo": "subtitulo",
+        "texto": "1. Información recopilada"
+      },
       {
         "tipo": "parrafo",
-        "texto": "La Hermandad del Santo Entierro puede recibir información personal como nombre, correo electrónico e intenciones enviadas a través de los formularios de contacto."
+        "texto": "La Hermandad del Santo Entierro puede recibir información personal como nombre, correo electrónico e intenciones enviadas a través de los formularios de contacto. Asimismo, conserva información institucional e histórica relacionada con sus integrantes, incluyendo nombres, fotografías, fichas de inscripción, registros y documentos que forman parte de su archivo."
       },
-      { "tipo": "subtitulo", "texto": "2. Uso de la información" },
+      {
+        "tipo": "subtitulo",
+        "texto": "2. Uso de la información"
+      },
       {
         "tipo": "parrafo",
-        "texto": "La información compartida será utilizada únicamente para fines comunitarios: presentar intenciones en oración, responder mensajes y fortalecer la misión de la Hermandad."
+        "texto": "La información compartida será utilizada para fines comunitarios e institucionales: presentar intenciones en oración, responder mensajes, fortalecer la misión de la Hermandad, documentar sus actividades, conservar su memoria histórica y dar a conocer la trayectoria y participación de sus integrantes."
       },
-      { "tipo": "subtitulo", "texto": "3. Confidencialidad" },
+      {
+        "tipo": "subtitulo",
+        "texto": "3. Fotografías, documentos y consentimiento"
+      },
       {
         "tipo": "parrafo",
-        "texto": "Los datos personales no serán divulgados a terceros sin autorización expresa. Se tratarán siempre con respeto y discreción."
+        "texto": "El sitio web puede incluir fotografías de hermanos, directivos, actividades religiosas, procesiones y acontecimientos relacionados con la historia de la Hermandad. También puede contener reproducciones digitalizadas de fichas de inscripción, actas y otros documentos históricos. La publicación de estos materiales se realiza considerando las autorizaciones y consentimientos correspondientes, con el propósito de preservar y divulgar la memoria institucional. La Hermandad procurará respetar la integridad de los documentos y utilizar la información únicamente para los fines institucionales establecidos."
       },
-      { "tipo": "subtitulo", "texto": "4. Donaciones" },
+      {
+        "tipo": "subtitulo",
+        "texto": "4. Confidencialidad"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los datos personales y la documentación bajo resguardo de la Hermandad serán tratados con respeto y discreción. No se compartirán con terceros para fines comerciales ni se divulgarán fuera de los propósitos institucionales y de las autorizaciones correspondientes."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "5. Donaciones"
+      },
       {
         "tipo": "parrafo",
         "texto": "Los datos relacionados con donaciones serán manejados con transparencia y destinados exclusivamente al bien de la comunidad y a la misión de llevar nuestra fe católica en cada procesión."
       },
-      { "tipo": "subtitulo", "texto": "5. Seguridad" },
       {
-        "tipo": "parrafo",
-        "texto": "Se tomarán medidas razonables para proteger la información compartida, aunque el uso de internet nunca garantiza seguridad absoluta."
+        "tipo": "subtitulo",
+        "texto": "6. Seguridad"
       },
-      { "tipo": "subtitulo", "texto": "6. Enlaces externos" },
       {
         "tipo": "parrafo",
-        "texto": "Este sitio puede contener enlaces a páginas externas. La Hermandad no se responsabiliza por las políticas de privacidad de sitios ajenos."
+        "texto": "Se tomarán medidas razonables para proteger la información compartida y los archivos bajo administración de la Hermandad, procurando evitar su pérdida, alteración o uso no autorizado. Sin embargo, el uso de internet nunca garantiza seguridad absoluta."
       },
-      { "tipo": "subtitulo", "texto": "7. Actualizaciones" },
+      {
+        "tipo": "subtitulo",
+        "texto": "7. Solicitudes de modificación o retiro de información"
+      },
       {
         "tipo": "parrafo",
-        "texto": "La Hermandad se reserva el derecho de actualizar esta Política de Privacidad en cualquier momento, para reflejar mejor su misión y las necesidades de la comunidad."
+        "texto": "Los hermanos o personas que consideren necesario corregir, actualizar o solicitar la revisión de alguna fotografía, dato personal o documento publicado podrán comunicarlo a la Junta Directiva de la Hermandad mediante sus canales oficiales. Cada solicitud será evaluada considerando las autorizaciones existentes, la naturaleza del material y su importancia para el archivo histórico institucional."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "8. Enlaces externos y servicios de terceros"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Este sitio puede contener enlaces a páginas externas y utilizar servicios de alojamiento y publicación web, como GitHub Pages. La Hermandad no controla las políticas de privacidad ni las prácticas de tratamiento de información de dichos servicios o sitios ajenos."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "9. Actualizaciones"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La Hermandad se reserva el derecho de actualizar esta Política de Privacidad en cualquier momento, para reflejar mejor su misión, las necesidades de la comunidad y los cambios relacionados con la administración y publicación de información institucional."
       }
     ]
   },

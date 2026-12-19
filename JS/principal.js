@@ -1445,6 +1445,176 @@ const abrirSeccionFooter = async (idSeccion) => {
   `);
 };
 
+/* --------------------------------------------------------------------------------------------- */
+/*                                  JUNTA DIRECTIVA Y REGLAMENTO                                 */
+/* --------------------------------------------------------------------------------------------- */
+
+let directivaDataCache = null;
+
+const cargarInfoDirectiva = async () => {
+  if (directivaDataCache) return directivaDataCache;
+
+  try {
+    const res = await fetch("../JSON/directivaA_estatutos.json");
+
+    if (!res.ok) {
+      throw new Error("No se encontró directivaA_estatutos.json");
+    }
+
+    directivaDataCache = await res.json();
+    return directivaDataCache;
+  } catch (error) {
+    console.warn("Error cargando información de la Directiva:", error);
+    return null;
+  }
+};
+
+// Función principal que abre la información institucional
+const abrirDirectiva = async () => {
+  const datos = await cargarInfoDirectiva();
+
+  if (!datos || !datos.directiva || !datos.reglamento) {
+    abrirOverlay(`
+      <h2>Junta Directiva</h2>
+      <p>No fue posible cargar la información institucional. Por favor, inténtelo nuevamente.</p>
+    `);
+    return;
+  }
+
+  const contenidoHTML = `
+    <section class="directiva">
+      <header class="directiva__encabezado">
+        <h2>${datos.directiva.titulo}</h2>
+        <h3>${datos.directiva.subtitulo}</h3>
+        <p>Período ${datos.directiva.periodo}</p>
+      </header>
+      <div class="directiva__miembros">
+        ${generarTarjetasDirectiva(datos.directiva.miembros)}
+      </div>
+      <div class="directiva__nota">
+        <p>${datos.directiva.nota_institucional}</p>
+      </div>
+    </section>
+
+    <section class="reglamento">
+      <header class="reglamento__encabezado">
+        <h2>${datos.reglamento.titulo}</h2>
+        <h3>${datos.reglamento.subtitulo}</h3>
+      </header>
+
+      ${generarReglamento(datos.reglamento)}
+    </section>
+  `;
+
+  abrirOverlay(contenidoHTML);
+};
+
+// Genera las tarjetas de los miembros de la Junta Directiva
+const generarTarjetasDirectiva = (miembros) => {
+  return miembros
+    .map((miembro) => {
+      // Caso especial: cargo de Tesorería sin titular
+      if (miembro.estado === "Cargo sin titular") {
+        return `
+          <article class="directiva__tarjeta directiva__tarjeta--sin-titular">
+            <h3 class="directiva__cargo">
+              ${miembro.cargo}
+            </h3>
+            <figure class="directiva__figura">
+              <div class="directiva__imagen directiva__imagen--vacia"></div>
+            </figure>
+            <div class="directiva__personas">
+              ${miembro.personas
+                .map(
+                  (persona) => `
+                    <div class="directiva__persona">
+                      <h4>${persona.nombre}</h4>
+                      <p>${persona.estado}</p>
+                    </div>
+                  `,
+                )
+                .join("")}
+            </div>
+          </article>
+        `;
+      }
+
+      // Tarjetas de los cargos con titular
+      return `
+        <article class="directiva__tarjeta">
+          <h3 class="directiva__cargo">
+            ${miembro.cargo}
+          </h3>
+          <figure class="directiva__figura">
+            ${
+              miembro.fotografia
+                ? `
+                  <img
+                    class="directiva__imagen"
+                    src="${miembro.fotografia}"
+                    alt="${miembro.nombre}"
+                    loading="lazy"
+                  >
+                `
+                : `
+                  <div class="directiva__imagen directiva__imagen--vacia"></div>
+                `
+            }
+          </figure>
+          <div class="directiva__contenido">
+            <h4>${miembro.nombre}</h4>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+};
+
+// Genera el contenido completo del Reglamento Interno
+const generarReglamento = (reglamento) => {
+  return `
+    <div class="reglamento__contenido">
+      ${reglamento.capitulos
+        .map(
+          (capitulo) => `
+            <section class="reglamento__capitulo">
+              <h3 class="reglamento__titulo-capitulo">
+                ${capitulo.titulo}
+              </h3>
+              <div class="reglamento__articulos">
+                ${capitulo.articulos
+                  .map(
+                    (articulo) => `
+                      <article class="reglamento__articulo">
+                        <h4>
+                          Artículo ${articulo.numero}
+                        </h4>
+                        <p>
+                          ${articulo.texto}
+                        </p>
+                      </article>
+                    `,
+                  )
+                  .join("")}
+              </div>
+            </section>
+          `,
+        )
+        .join("")}
+
+      ${
+        reglamento.nota_transcripcion
+          ? `
+            <div class="reglamento__nota">
+              <p>${reglamento.nota_transcripcion}</p>
+            </div>
+          `
+          : ""
+      }
+    </div>
+  `;
+};
+
 /* =========================================================
    HERMANOS CAÍDOS
    ========================================================= */

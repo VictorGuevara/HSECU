@@ -1,0 +1,353 @@
+{
+  "directiva": {
+    "titulo": "Junta Directiva",
+    "subtitulo": "Hermanos al servicio de nuestra Hermandad",
+    "periodo": "2025-2027",
+    "miembros": [
+      {
+        "orden": 1,
+        "cargo": "Presidente",
+        "nombre": "Gerardo Pineda",
+        "fotografia": "../IMG/directivos_a/presidente.jpg",
+        "estado": "En funciones"
+      },
+      {
+        "orden": 2,
+        "cargo": "Vicepresidente",
+        "nombre": "Rigoberto Chavarría",
+        "fotografia": "../IMG/directivos_a/vicepresidente.jpg",
+        "estado": "En funciones"
+      },
+      {
+        "orden": 3,
+        "cargo": "Vocal",
+        "nombre": "Fredy Paiz",
+        "fotografia": "../IMG/directivos_a/vocal.jpg",
+        "estado": "En funciones"
+      },
+      {
+        "orden": 4,
+        "cargo": "Tesorero",
+        "nombre": null,
+        "fotografia": null,
+        "personas": [
+          {
+            "nombre": "Geovannry Rodríguez / Pablo de Jesús",
+            "estado": "Renunciaron al cargo"
+          }
+        ],
+        "estado": "Cargo sin titular"
+      },
+      {
+        "orden": 5,
+        "cargo": "Protesorera",
+        "nombre": "Valerie Durán",
+        "fotografia": "../IMG/directivos_a/protesorera.jpg",
+        "estado": "En funciones"
+      },
+      {
+        "orden": 6,
+        "cargo": "Prosecretaria",
+        "nombre": "Estela de Rodríguez",
+        "fotografia": "../IMG/directivos_a/prosecretaria.jpg",
+        "estado": "En funciones"
+      },
+      {
+        "orden": 7,
+        "cargo": "Secretario",
+        "nombre": "Víctor Guevara",
+        "fotografia": "../IMG/directivos_a/secretario.png",
+        "estado": "En funciones"
+      }
+    ],
+    "nota_institucional": "Debido a la renuncia de quienes ocuparon el cargo de Tesorero, y siguiendo la indicación del párroco, la Hermandad continuará sus labores únicamente con la Protesorera, sin realizar un nuevo nombramiento para dicho cargo durante el período vigente."
+  },
+  "reglamento": {
+    "titulo": "Reglamento Interno de la Hermandad del Santo Entierro de Cristo",
+    "subtitulo": "De la Parroquia Santa Catarina de Usulután",
+    "documento_original": "ESTATUTOS (según escritura original).pdf",
+    "capitulos": [
+      {
+        "numero": 1,
+        "titulo": "De la Hermandad, Denominación, Objeto y Disolución",
+        "articulos": [
+          {
+            "numero": 1,
+            "texto": "Se constituye una Asociación denominada “Hermandad del Santo Entierro de Cristo de Usulután”, compuesta de personas que profesan la Religión Católica y Apostólica dedicada a celebrar anualmente con toda solemnidad la Cuaresma, efectuando los actos que se realizan en la Parroquia Santa Catarina a partir del miércoles de Ceniza hasta el domingo de Resurrección, además otros actos religiosos durante el transcurso del año litúrgico, lo mismo que el socorro espiritual y económico a los socios en caso de defunción."
+          },
+          {
+            "numero": 2,
+            "texto": "El domicilio de la Hermandad será la Ciudad de Usulután, teniendo como sede la Parroquia Santa Catarina de Alejandría."
+          },
+          {
+            "numero": 3,
+            "texto": "El período administrativo de la Junta Directiva será de DOS AÑOS, comenzando y terminando las labores de su función el domingo de Pentecostés, siendo la elección de la misma quince días antes del domingo mencionado anteriormente."
+          },
+          {
+            "numero": 4,
+            "texto": "El período de cancelación de cuotas de los cargadores y cargadoras será anual y deberán estar solventes el domingo de Ramos de cada año."
+          },
+          {
+            "numero": 5,
+            "texto": "La duración de la Hermandad será indefinida y sólo podrá ser disuelta en los casos de circunstancias siguientes: a) Cuando el número de socios cargadores descienda al grado de no completar la cantidad de cargadores que necesita la Santa Urna para ser llevada en hombros."
+          },
+          {
+            "numero": 6,
+            "texto": "En el caso de disolución de la Hermandad por cualquiera de las causales enumeradas en el artículo anterior, el dinero de la misma deberá ser entregado a las instituciones benéficas de la Ciudad de Usulután que más lo necesitan, determinando esta necesidad el mínimo de miembros de la Hermandad."
+          }
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "De los socios",
+        "articulos": [
+          {
+            "numero": 7,
+            "texto": "Los miembros de la Hermandad estarán divididos por categorías así: Cargadores; de dieciocho años en adelante, Incensadores; entre diez y dieciocho años, Incensadores Infantiles: entre cero y diez años y Cargadoras; de dieciocho años en adelante. Los Cargadores serán los únicos que llevarán en hombros la Imagen de Jesús de Nazareno en el recorrido de las diferentes procesiones de la Cuaresma y la Semana Santa. Los incensadores son los encargados de incensar la Imagen de Jesús en las procesiones, los incensadores infantiles son los colaboradores de los incensadores, las Cargadoras son quienes llevarán en hombros las imágenes de los hombres y mujeres que acompañan a Jesús en las procesiones."
+          },
+          {
+            "numero": 8,
+            "texto": "De las categorías de los socios se forman grupos que tienen su función demarcada en la organización de la Hermandad y pertenecen a ellos los socios que conforme a lo que establece el reglamento interno, sean electos, nombrados o ascendidos por la Asamblea General o por la Junta de Directivos."
+          },
+          {
+            "numero": 9,
+            "texto": "Los grupos son los siguientes: Crucificadores, Descendedores, Cargadores, Cargadoras e Incensadores."
+          },
+          {
+            "numero": 10,
+            "texto": "Las solicitudes de ingreso serán recibidas por la Junta Directiva durante todo el año, teniendo como fecha límite el domingo de Ramos."
+          }
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Obligación de los socios",
+        "articulos": [
+          {
+            "numero": 11,
+            "texto": "Todos los socios están obligados a: A) Concurrir con puntualidad a las procesiones que se realizan a partir del primer viernes de Cuaresma hasta el domingo de Resurrección, incluyendo la Vigilia Pascual, así también a todas las reuniones ordinarias y extraordinarias. B) Respetar y cumplir el reglamento Interno de la Hermandad, como también los acuerdos de la Asamblea General y Directiva. C) Desempeñar cualquier cargo o comisión que se le encomiende, ya sea de elección o de acuerdo de la Asamblea General o Directiva. D) Exponer verbalmente o por escrito ante la Junta Directiva las razones que se le asistan para no aceptar cargo o comisión que por la índole de sus ocupaciones no pueda desempeñar a satisfacción."
+          },
+          {
+            "numero": 12,
+            "texto": "Es obligación de los socios asistir correctamente uniformado a los diferentes actos religiosos o los que la Hermandad estime conveniente, de acuerdo a las siguientes situaciones: A) El uniforme para los cargadores será túnica y pañoleta morada de dacrón, cíngulo blanco ceñido en la cintura, zapatos negros de vestir, escarapela de la Hermandad, guantes blancos el Viernes Santo, camándula o Rosario color morado claro y horquilla de madera color negro. Este uniforme se utilizará los siete viernes de Cuaresma de los Vía Crucis y los días lunes y miércoles Santo. B) La túnica color amarillo crema de Sincatex con su respectiva pañoleta y banda de igual color a un lado y morado de dacrón al otro que se usará ceñida en la cintura, guantes blancos, camándula o Rosario color morado claro, zapatos negros de vestir, escarapela y horquilla; se utilizará el Viernes Santo durante el Santo Entierro y en la Vigilia Pascual que se usará sin horquilla, así también en la Procesión de Resurrección. Y siempre que se represente formalmente a la Hermandad en cualquier acto religioso. C) Uniforme para los descendedores será túnica y pañoleta blanca de dacrón, guantes blancos, zapatos negros de vestir, camándula o Rosario color morado claro, escarapela y cíngulo blanco. D) El uniforme diario consistente en pantalón negro de vestir y camisa blanca con la escarapela y zapatos negros de vestir, se usará el domingo de Ramos, martes Santo, jueves Santo y siempre que se represente formalmente a la Hermandad en cualquier acto religioso o social. E) El uniforme para los incensadores será el mismo de los cargadores de acuerdo a las diferentes situaciones. F) El uniforme para las hermanas cargadoras será: vestido morado claro de dacrón ceñido en la cintura con una cinta morado oscuro, del color y tela de la túnica de los cargadores, zapatos negros de vestir, camándula o Rosario color morado claro, mantilla de color negro (Viernes Santo) y la escarapela de la Hermandad. Este uniforme lo utilizarán los siete viernes de Cuaresma y los días lunes, martes y miércoles Santo. G) Vestido y color amarillo crema de Sincatex, mantilla negra usada en la cabeza, medias color piel y zapatos negros de vestir, usarán también en la cintura una banda al cual se incluirá el color morado oscuro de dacrón a un lado y al otro el color crema de Sincatex, camándula o Rosario color morado claro. Vestirán además la escarapela de la Hermandad, este uniforme lo utilizarán en el Santo Entierro, en la Vigilia Pascual y en la Procesión de Resurrección. H) Las señoras cargadoras tendrán un uniforme diario consistente en falda color negro, camisa blanca con escarapela y zapatos negros de vestir, este uniforme lo vestirán solamente el domingo de Ramos y siempre que se represente formalmente a la Hermandad en cualquier acto religioso o social."
+          },
+          {
+            "numero": 13,
+            "texto": "Queda terminantemente prohibido que los uniformes antes mencionados sean utilizados o prestados para actos que no pertenecen a la manifestación religiosa de la Hermandad; en el caso de las señoras cargadoras, no deberán usarlo como un vestido diario."
+          },
+          {
+            "numero": 14,
+            "texto": "El hermano que por cualquier circunstancia deja de cancelar su cuota anual, deberá cancelar el siguiente año en el período que se establece en el artículo cuatro. Pero si dejara de cancelar por DOS AÑOS consecutivos quedará excluido de la Hermandad."
+          }
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "De la Asamblea General",
+        "articulos": [
+          {
+            "numero": 15,
+            "texto": "La reunión de los socios constituye la Asamblea General y sus sesiones serán ordinarias y extraordinarias."
+          },
+          {
+            "numero": 16,
+            "texto": "Las sesiones ordinarias de la Hermandad deberán celebrarse el primer domingo de cada mes, y las extraordinarias cuando la Junta Directiva lo crea necesario o un grupo no menos de diez hermanos firmen la solicitud de convocatoria y sólo se tratarán asuntos específicos en la agenda."
+          },
+          {
+            "numero": 17,
+            "texto": "No se celebrará reunión de Asamblea General ordinaria, cuando la fecha establecida para ella coincida con el domingo de Resurrección."
+          },
+          {
+            "numero": 18,
+            "texto": "Para que haya reunión de Asamblea General ordinaria o extraordinaria bastará que concurran la mitad más uno de los socios, incluyendo los miembros de la Junta Directiva."
+          },
+          {
+            "numero": 19,
+            "texto": "Para que haya resolución de la Asamblea General, ya sea ordinaria o extraordinaria, es necesario el voto de la mayoría, pero en caso de empate el Presidente tendrá doble voto."
+          },
+          {
+            "numero": 20,
+            "texto": "Para tener voz y voto el socio necesita tener dieciocho años cumplidos, estar solvente en todos los aspectos y no estar sancionado por la Hermandad."
+          }
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Gobierno de la Hermandad",
+        "articulos": [
+          {
+            "numero": 21,
+            "texto": "El gobierno de la Hermandad será ejercido por: a) La Asamblea General. b) La Junta Directiva. c) El Párroco de la Parroquia Santa Catarina."
+          }
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "De la Junta Directiva",
+        "articulos": [
+          {
+            "numero": 22,
+            "texto": "La Junta Directiva la forman: un Presidente, un Vice-presidente, un Tesorero, un Pro-Tesorero, un Secretario, un Pro-Secretario y un vocal."
+          },
+          {
+            "numero": 23,
+            "texto": "Para ser miembro de la Junta Directiva, es necesario ser mayor de veintiún años, a excepción de Presidente y Vice-Presidente, que deberán ser mayores de treinta años, estar solventes y con domicilio en el departamento Usulután, tener tres años cumplidos y consecutivos en la Hermandad en la categoría de cargador; tener discernimiento; ser de buena conducta y moralidad irreprochable."
+          },
+          {
+            "numero": 24,
+            "texto": "Para ser Presidente y Vice-Presidente, además de los requisitos anteriores, es necesario haber cumplido con el Sacramento del Matrimonio o ser verdaderamente soltero."
+          },
+          {
+            "numero": 25,
+            "texto": "Para ser Tesorero, Pro-Tesorero, Secretario, Pro-Secretario y Vocal, se necesita tener la preparación suficiente para el desempeño de dichos cargos, haber cumplido con el Sacramento del Matrimonio o ser verdaderamente soltero."
+          },
+          {
+            "numero": 26,
+            "texto": "Los miembros de la Junta Directiva pueden ser reelectos a excepción del Presidente que no debe hacer más de dos períodos consecutivos."
+          },
+          {
+            "numero": 27,
+            "texto": "Serán reuniones de la Junta Directiva, todas aquellas que se celebren a iniciativa del Presidente o por alguno de sus miembros."
+          },
+          {
+            "numero": 28,
+            "texto": "Las reuniones de la Junta Directiva serán de carácter ordinario y extraordinario, y se celebrarán en la Casa Parroquial o en la casa de alguno de los socios directivos."
+          },
+          {
+            "numero": 29,
+            "texto": "Para que haya reunión de Junta Directiva, bastará que concurran la mitad más uno de sus miembros, pero cuando por falta de quórum no pueda verificarse la reunión, se verificará treinta minutos después de la hora indicada, con los directivos presentes."
+          },
+          {
+            "numero": 30,
+            "texto": "Para que haya resolución de la Junta Directiva, es necesario el voto de la mayoría, pero en caso de empate el Presidente tendrá doble voto."
+          }
+        ]
+      },
+      {
+        "numero": 7,
+        "titulo": "Del director religioso",
+        "articulos": [
+          {
+            "numero": 31,
+            "texto": "El director espiritual de la Hermandad es el Cura párroco que tiene su sede en la Parroquia Santa Catarina de la Ciudad de Usulután y su misión en el seno de la Hermandad es la siguiente: A) Velar por el estricto cumplimiento del reglamento interno y acuerdos de la Junta Directiva y Junta General de conformidad a lo que indica el artículo veintiuno del presente reglamento. B) Verificar las ceremonias religiosas inherentes a la Hermandad directamente o por medio de otro Sacerdote que designe. C) Cuando lo estime conveniente, podrá asistir a las reuniones de la Junta General o Directiva, participando de acuerdo a las facultades que le confieren el artículo 21. D) Dar instrucción religiosa durante las reuniones para ilustrar el criterio de los concurrentes y acrecentar la fe cristiana. E) Exhortar a todos los hermanos a que cumplan con todos los deberes cristianos y católicos muy especialmente con el sacramento de la confesión y la santa comunión, además con el sacramento del matrimonio. F) De común acuerdo con la Junta Directiva, se realizará un día de Retiro espiritual durante la Cuaresma y cuando se estime conveniente. G) Proporcionar a los socios enfermos y principalmente a los que estén en paso de muerte los sacramentos, tanto como se tenga conocimiento de esos casos."
+          }
+        ]
+      },
+      {
+        "numero": 8,
+        "titulo": "Obligaciones y atribuciones de los miembros de la Junta Directiva",
+        "articulos": [
+          {
+            "numero": 32,
+            "texto": "El Presidente es la autoridad máxima de la Hermandad, en consecuencia, todos los grupos formados entre los socios se subordinarán a su mandato y sugerencias y tiene como obligaciones y deberes: A) Presidir las reuniones de la Asamblea General y Junta Directiva, tomando parte en las discusiones. B) Cumplir y hacer cumplir lo dispuesto en el reglamento interno y acuerdos de la Asamblea General. C) Firmar en el libro respectivo las actas de reuniones celebradas por la Asamblea General y Directiva, sean estas ordinarias y extraordinarias. D) Llamar al orden a todo socio que no se comporte decentemente ya sea en las procesiones, en el acto de Crucifixión, Descendimiento y Vigilia Pascual o cualquier otro acto religioso en el cual tome parte la Hermandad. E) Autorizar en caso de urgencia a la tesorería la erogación hasta por la cantidad de VEINTICINCO DÓLARES, sin necesidad de aprobación de la Junta Directiva. F) En caso de discusión acalorada, no ceder la palabra más a dicho miembro, pero en caso de reincidir será sancionado de acuerdo a la escala de castigo. G) Cuando tenga que ausentarse de Usulután, ya sea fuera de nuestro país o dentro de él, avisar por escrito a la secretaría con tres días de anticipación, haciendo constar el tiempo que estará ausente, para que se haga del conocimiento del Vicepresidente, o en su defecto al vocal. H) Convocar a reuniones extraordinarias de Asamblea General o Junta Directiva, por medio del secretario, cuando lo creyere conveniente. I) Cuidar las imágenes e inmuebles y demás enseres que pertenecen a la Hermandad o que están bajo el cuidado de la misma. J) Tomar la protesta de ley a los nuevos socios, lo mismo que a los nuevos miembros de la Junta Directiva. K) Queda a opción del Presidente cumplir sus obligaciones de cargar en las procesiones de Cuaresma y en las mismas debe comunicar al Jefe de grupo cuando por circunstancias especiales de su cargo no pueda cumplir con algunos de los turnos a cargar. L) Pedir en cada caso, en las reuniones, que las exposiciones sean lo más breves posibles, quedando a su consideración el tiempo de cada intervención."
+          },
+          {
+            "numero": 33,
+            "texto": "Son atribuciones del Vicepresidente: A) Sustituir al presidente cuando este faltare, con los mismos deberes y obligaciones. B) Cumplir con las comisiones que se le encomienden. C) En el recorrido de las procesiones, prestar ayuda al Presidente en el recorrido de las mismas."
+          },
+          {
+            "numero": 34,
+            "texto": "Son atribuciones del Tesorero: A) Guardar escrupulosamente los fondos económicos de la Hermandad y tener bajo su custodia los libros y documentos de la Tesorería, pues será él quien responda por ellos. B) Depositar las cuotas anuales de los socios en un banco de la localidad a nombre de la Hermandad del Santo Entierro de Cristo de Usulután, depósitos que deberán efectuarse antes de rendir su informe anual, pudiéndose hacer retiros de los fondos con la firma del Tesorero y el Presidente. C) Tendrá el poder de una CAJA CHICA, que no exceda de la cantidad de SESENTA DÓLARES, que servirán para gastos fijos o eventuales. D) Firmar los recibos y recibir el valor de las cuotas de los socios y cualquier otra cantidad de ingreso proveniente de socios o particulares. E) Pagar los recibos que le presenten, siempre y cuando sean justificados. F) Presentar anualmente un informe detallado de cuentas en la reunión de la Asamblea General del primer domingo del mes después del domingo de Resurrección, del cual se emitirán las copias necesarias para repartirlas a la Asamblea General. G) En compañía del Presidente y Secretario, levantará y entregará por inventario los muebles y enseres pertenecientes a la Hermandad, lo cual se hará quince días después de la toma de posesión de la nueva Junta Directiva. H) Llevará los libros siguientes: contables, control de socios, inventarios, control de pólizas, defunción y los que crea convenientes. I) Cuando tenga que ausentarse de la ciudad de Usulután, ya sea dentro de nuestro país o fuera de él, avisará por escrito al secretario para que se haga del conocimiento al Pro-Tesorero, a quien entregará en carácter temporal la caja chica y la cuenta de ahorro a la vista."
+          },
+          {
+            "numero": 35,
+            "texto": "Son atribuciones del Pro-Tesorero: A) Sustituir al Tesorero cuando éste por fuerza mayor faltare. B) Colaborar con el Tesorero siempre que éste necesite de sus servicios o cuando la Junta Directiva lo crea conveniente. C) En ausencia del Tesorero, recibir en carácter temporal la Caja Chica y la cuenta de ahorro a la vista; para esta última deberá registrar su firma."
+          },
+          {
+            "numero": 36,
+            "texto": "Son atribuciones del Secretario: A) Recibir y despachar correspondencia, dando cuenta a la Asamblea General o Junta Directiva, lo mismo que asentar las actas de las sesiones celebradas por la misma y comunicar sus resoluciones a los interesados. B) Llevar un libro de actas, uno de minutas, uno para control de ingresos, uno para control de permisos, otro para control de asistencia de los miembros directivos y los que crea convenientes. C) Revisar las solicitudes de ingreso, ascensos y permisos que reciba, para comprobar que todos los datos y documentos se encuentran correctos. D) Dar trámite a toda solicitud de ingreso, ascenso y permiso ante la Junta Directiva. E) Cuidar el archivo para que los documentos se encuentren en orden. F) Asistir con puntualidad a las reuniones, avisando por escrito al Presidente cuando por algún motivo no pueda presentarse. G) Transcribir a la mayor brevedad a la Tesorería los permisos concedidos y la aceptación de nuevos socios."
+          },
+          {
+            "numero": 37,
+            "texto": "Son atribuciones del Pro-Secretario: A) Sustituir al Secretario, cuando por algún motivo éste faltare. B) Elaborar un libro respectivo para la minuta del desarrollo de las sesiones. C) Ayudar al Secretario, siempre que éste solicite de sus servicios o cuando la Junta Directiva lo crea conveniente."
+          },
+          {
+            "numero": 38,
+            "texto": "Son atribuciones del vocal: A) Sustituir al Presidente o al Vicepresidente, respectivamente, cuando estos faltaren a las reuniones. B) Cumplir con las comisiones que les encomienden."
+          }
+        ]
+      },
+      {
+        "numero": 9,
+        "titulo": "Tesoro de la Hermandad",
+        "articulos": [
+          {
+            "numero": 39,
+            "texto": "Constituye tesoro social: A) El fondo social de la Hermandad que lo forman las cuotas de ingreso de los socios, cuotas anuales, donaciones y los intereses que devenguen el capital de la Hermandad. B) Las imágenes, los bienes muebles o inmuebles que tenga y adquiera la Hermandad."
+          },
+          {
+            "numero": 40,
+            "texto": "Las imágenes de la Hermandad son inalienables. Los bienes muebles de la Hermandad serán enajenables cuando por causa justificada la Asamblea General lo crea conveniente hacer algunas negociaciones, pudiendo en este caso autorizar la Junta Directiva."
+          },
+          {
+            "numero": 41,
+            "texto": "Queda terminantemente prohibido que los fondos de la Hermandad se tomen para hacer negocios o préstamos entre los asociados, personas particulares o instituciones."
+          }
+        ]
+      },
+      {
+        "numero": 10,
+        "titulo": "De la institución del fondo de defunción",
+        "articulos": [
+          {
+            "numero": 42,
+            "texto": "En el año de 1978, se instituyó el fondo de defunción con el objeto de beneficiar a los familiares o aquellos que mediante la voluntad del socio fallecido, aparezcan registrados como beneficiarios en su respectiva póliza de defunción."
+          },
+          {
+            "numero": 43,
+            "texto": "El fondo de defunción está regido por un articulado que expresa las facultades y obligaciones de la Junta Directiva, los requisitos, procedimientos y circunstancias para hacerlo llegar a los beneficiarios. Entre otros se menciona que el presente artículo se reformó en el año mil novecientos noventa y cinco estableciendo que los socios tendrán derecho a la póliza de acuerdo a la siguiente escala: de cero a tres años de ingreso, SETENTA Y CINCO DÓLARES; de tres a cinco años de ingreso, CIEN DÓLARES; de cinco años en adelante, CIENTO CINCUENTA DÓLARES."
+          },
+          {
+            "numero": 44,
+            "texto": "Para tener derecho a la póliza de defunción se requiere estar solvente en las cuotas anuales y demás obligaciones con la Hermandad."
+          },
+          {
+            "numero": 45,
+            "texto": "Son beneficiarios los que el socio designe en la póliza, que firme con el Presidente y Tesorero de la Junta Directiva."
+          }
+        ]
+      },
+      {
+        "numero": 11,
+        "titulo": "Sanciones a los miembros y medidas disciplinarias",
+        "articulos": [
+          {
+            "numero": 46,
+            "texto": "Toda falta cometida por los componentes de esta categoría, que sea informada por los jefes de grupos, directivos o cualquier miembro de la Hermandad, será sancionada por la Junta Directiva de la Hermandad en la Asamblea correspondiente conforme a la escala de sanciones y castigos del reglamento interno. Se sancionará con un año de suspensión las faltas siguientes: a) Cuando el socio con su mal proceder interrumpa el orden de la asamblea. b) Por caminar acompañado de cualquier persona en el transcurso de la procesión, salvo al momento de ingerir líquidos. c) Por resistirse a formar la valla o salirse de ella sin el debido permiso. d) Cuando el socio sin causa justificada no cumpla con la función que le ha sido encomendada. e) Cuando el cargador o cargadora ceda cualquier turno de cargada a otro socio o persona ajena a la Hermandad. Se sancionará con dos años de suspensión las faltas siguientes: a) Por falta de respeto a los socios o a los miembros de la Junta Directiva u otro miembro investido de algún cargo. b) Por retirarse definitivamente de la procesión sin permiso del Presidente. c) Cuando se pruebe cualquier denuncia de que el socio ha engañado al Presidente, al solicitarle permiso de abandonar la procesión. d) Cuando por alguna razón se comprobara que algún socio tuviere una relación extramarital. Las sanciones disciplinarias que conllevan a expulsión de la Hermandad son: a) Por tratar asuntos políticos en el seno de la Hermandad. b) Cuando se presente ebrio a las procesiones y en cualquier actividad donde tenga representación la Hermandad. c) Cuando sea retirado de la procesión por realizar señales obscenas. d) Por insultar, injuriar o amenazar gravemente a los sacerdotes de la Parroquia Santa Catarina de Alejandría de Usulután o a cualquier miembro de la Hermandad. e) Por dar o intentar golpear a cualquier miembro de la Hermandad o de la jerarquía de la Iglesia. f) Cuando el tesorero o cualquier miembro de la Hermandad haga usos indebidos de los fondos de la Hermandad. g) Cuando a cualquier miembro se le comprobara la pertenencia a cualquier grupo delictivo o de manera individual. h) Todo socio que sea expulsado de la Hermandad no podrá ser admitido nuevamente."
+          },
+          {
+            "numero": 47,
+            "texto": "Todo aquello que no está contemplado en el reglamento interno, será resuelto por la Junta Directiva, jerarquía de la Iglesia y la Asamblea General."
+          }
+        ]
+      },
+      {
+        "numero": 12,
+        "titulo": "Disposiciones Generales",
+        "articulos": [
+          {
+            "numero": 48,
+            "texto": "El Presidente, Tesorero y Secretario integrarán una Junta que se denominará “Junta Extraordinaria” y asumirá sus funciones desde el lunes Santo al domingo de Resurrección y quedan autorizados para resolver cualquier caso imprevisto que ocurra en el transcurso de estos días."
+          },
+          {
+            "numero": 49,
+            "texto": "A la Junta Extraordinaria le queda terminantemente prohibido aceptar como socios a personas que quieran pertenecer a la Hermandad, pues esta atribución es exclusivamente de la Junta Directiva."
+          },
+          {
+            "numero": 50,
+            "texto": "La Hermandad del Santo Entierro de Cristo, además de sus actividades propias, participará en las actividades apostólicas, diocesanas y parroquiales; y de acuerdo con las normas del Santo Concilio Ecuménico Vaticano II, puede dedicarse a obras sociales aprobadas por el Obispo Diocesano."
+          },
+          {
+            "numero": 51,
+            "texto": "Todo socio que ingrese a otra religión, secta o asociación contraria o sea excomulgado por la Iglesia Católica, quedará excluido de la Hermandad."
+          },
+          {
+            "numero": 52,
+            "texto": "La Hermandad del Santo Entierro de Cristo de Usulután se regirá por el presente reglamento interno."
+          }
+        ]
+      }
+    ],
+    "nota_transcripcion": "Transcripción digital del documento original. Se normalizaron algunos errores tipográficos y de acentuación para facilitar la lectura; para efectos de validez y consulta oficial prevalece el documento original firmado."
+  }
+}

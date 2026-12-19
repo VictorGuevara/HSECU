@@ -11,7 +11,7 @@
   border-bottom: 1px solid #ddd;
   position: sticky;
   top: 0;
-  z-index: 1000;
+  z-index: 10;
 }
 
 .navbar__logo {
@@ -190,6 +190,172 @@ input:focus {
 .hero__image--small {
   height: 30vh;
   background-image: url("../IMG/jubileo_jucuapa_2025.jpg");
+}
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                      JUNTA DIRECTIVA                                          */
+/* --------------------------------------------------------------------------------------------- */
+
+.directiva {
+  width: 100%;
+  margin: 0 auto 60px;
+}
+
+.directiva__encabezado,
+.reglamento__encabezado {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.directiva__encabezado h2,
+.reglamento__encabezado h2 {
+  font-family: "Cinzel", serif;
+  color: var(--color_dorado);
+  margin-bottom: 10px;
+}
+
+.directiva__encabezado h3,
+.reglamento__encabezado h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  color: var(--color_morado);
+}
+
+.directiva__encabezado p {
+  font-size: 17px;
+  font-weight: 600;
+  text-align: center !important;
+}
+
+/* Distribución de tarjetas */
+
+.directiva__miembros {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 25px;
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+.directiva__tarjeta {
+  grid-column: span 2;
+  border: 1px solid rgba(185, 151, 39, 0.35);
+  border-radius: 12px;
+  text-align: center;
+  background: rgba(185, 151, 39, 0.04);
+  padding-bottom: 30px;
+}
+
+.directiva__tarjeta:nth-child(n + 4) {
+  grid-column: span 3;
+}
+
+.directiva__cargo {
+  font-family: "Cinzel", serif;
+  font-size: 16px;
+  color: var(--color_morado);
+  margin-bottom: 15px;
+}
+
+.directiva__figura {
+  width: 100%;
+  max-width: 80%;
+  margin: 0 auto 15px;
+}
+
+.directiva__imagen {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid var(--color_dorado);
+}
+
+.directiva__imagen--vacia {
+  background: rgba(185, 151, 39, 0.08);
+}
+
+.directiva__contenido h4,
+.directiva__persona h4 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 21px;
+  color: var(--color_negro);
+  margin-bottom: 0;
+}
+
+.directiva__personas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.directiva__persona p {
+  color: var(--color_morado);
+  font-size: 14px;
+  font-style: italic;
+  text-align: center !important;
+  margin-top: 0;
+}
+
+.directiva__nota,
+.reglamento__nota {
+  margin: 35px auto;
+  padding: 20px;
+  max-width: 850px;
+  border-left: 4px solid var(--color_dorado);
+  background: rgba(185, 151, 39, 0.07);
+  line-height: 1.7;
+  text-align: justify;
+}
+
+/* --------------------------------------------------------------------------------------------- */
+/*                                      REGLAMENTO INTERNO                                       */
+/* --------------------------------------------------------------------------------------------- */
+
+.reglamento {
+  width: 100%;
+  margin-top: 60px;
+}
+
+.reglamento__contenido {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.reglamento__capitulo {
+  margin-bottom: 40px;
+}
+
+.reglamento__titulo-capitulo {
+  font-family: "Cinzel", serif;
+  color: var(--color_morado);
+  font-size: 20px;
+  text-align: center;
+  padding: 15px;
+  margin-bottom: 25px;
+  border-top: 1px solid var(--color_dorado);
+  border-bottom: 1px solid var(--color_dorado);
+}
+
+.reglamento__articulo {
+  margin-bottom: 22px;
+  padding: 0 15px;
+}
+
+.reglamento__articulo h4 {
+  font-family: "Cinzel", serif;
+  color: var(--color_dorado);
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.reglamento__articulo p {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 19px;
+  line-height: 1.65;
+  text-align: justify;
+  color: var(--color_negro);
 }
 
 /* ----------------------------------------------------------------------------------------- */
@@ -1175,7 +1341,7 @@ input:focus {
 .overlay_categorias_donaciones {
   display: flex;
   gap: 12px;
-  margin-bottom: 20px;
+  margin-bottom: 10px;
 }
 
 .overlay_categorias button,
@@ -1902,40 +2068,6 @@ section.pagina + section.pagina {
 }
 
 /* ---------------------------- RESPONSIVE DESIGN ---------------------------- */
-
-/* TABLETS */
-@media screen and (max-width: 1024px) {
-  /* 01. Encabezado */
-  /* 02. Navegación */
-  /* 03. Sección principal */
-  /* 04. Contenido */
-  /* ... */
-}
-
-/* MÓVILES */
-@media screen and (max-width: 600px) {
-  /* 01. Encabezado */
-  /* 02. Navegación */
-  /* 03. Sección principal */
-  /* 04. Contenido */
-  /* ... */
-}
-
-/* =========================================================
-   DISEÑO RESPONSIVE
-   Adaptación para tablets y dispositivos móviles
-
-   IMPORTANTE:
-   - No modifica los estilos de escritorio.
-   - No modifica las reglas de impresión PDF.
-   - Mantiene el orden de las secciones del HTML.
-   ========================================================= */
-
-/* =========================================================
-   TABLETS
-   Pantallas de hasta 1024px
-   ========================================================= */
-
 @media screen and (max-width: 1024px) {
   /* ---------------------------------------------------------
      1. NAVBAR
@@ -1950,6 +2082,7 @@ section.pagina + section.pagina {
   .navbar__logo img {
     height: 65px;
     top: -20px;
+    z-index: 11;
   }
 
   .navbar__menu ul {
@@ -2172,6 +2305,18 @@ section.pagina + section.pagina {
     width: 70%;
   }
 
+  .footer__column--logo {
+    grid-column: 3;
+    grid-row: 1 / 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .footer__logo img {
+    width: 70%;
+  }
+
   /* ---------------------------------------------------------
      11. VENTANAS DE INFORMACIÓN
      --------------------------------------------------------- */
@@ -2192,6 +2337,7 @@ section.pagina + section.pagina {
 
   .overlay_actividades_layout {
     gap: 15px;
+    display: inline;
   }
 
   .card_thumb {
@@ -2270,11 +2416,6 @@ section.pagina + section.pagina {
     gap: 18px;
   }
 }
-
-/* =========================================================
-   MÓVILES
-   Pantallas de hasta 768px
-   ========================================================= */
 
 @media screen and (max-width: 768px) {
   /* ---------------------------------------------------------
@@ -2484,8 +2625,8 @@ section.pagina + section.pagina {
      --------------------------------------------------------- */
 
   .donaciones__resumen {
-    grid-template-columns: 1fr;
-    gap: 12px;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
   }
 
   .donaciones__grid,
@@ -2600,6 +2741,7 @@ section.pagina + section.pagina {
     overflow-x: auto;
     padding-bottom: 10px;
     scrollbar-width: thin;
+    white-space: nowrap;
   }
 
   #calendario > .btns_categories button {
@@ -2764,31 +2906,24 @@ section.pagina + section.pagina {
   /* ---------------------------------------------------------
      10. FOOTER
      --------------------------------------------------------- */
-
-  .site-footer {
-    padding: 30px 15px;
-  }
-
   .footer__top {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px 15px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 10px;
   }
 
-  .footer__column h4 {
-    font-size: 17px;
+  /* Logo centrado ocupando las dos columnas */
+  .footer__column--logo {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
   }
 
-  .footer__column ul li a {
-    font-size: 15px;
-  }
-
-  .footer__logo img {
-    width: 85%;
-  }
-
-  .footer__bottom {
-    font-size: 12px;
-    line-height: 1.6;
+  .footer__column--logo .footer__logo img {
+    max-width: 180px;
+    width: 100%;
+    height: auto;
   }
 
   /* ---------------------------------------------------------
@@ -2798,6 +2933,10 @@ section.pagina + section.pagina {
     padding: 50px;
     align-items: flex-start;
     overflow-x: hidden;
+  }
+
+  .overlay.active {
+    padding: 60px 30px;
   }
 
   .overlay__content {
@@ -2851,7 +2990,10 @@ section.pagina + section.pagina {
     gap: 20px;
   }
 
-  .overlay_recursos_lista,
+  .overlay_recursos_lista {
+    display: none;
+  }
+
   .overlay_recursos_detalle {
     width: 100%;
     max-height: none;
@@ -2861,6 +3003,7 @@ section.pagina + section.pagina {
 
   .overlay_buscador {
     font-size: 14px;
+    max-width: 97%;
   }
 
   /* Videos */
@@ -2875,9 +3018,14 @@ section.pagina + section.pagina {
   }
 
   .card_thumb {
-    width: 75px;
-    height: 75px;
+    width: 175px;
+    height: 175px;
     flex-shrink: 0;
+  }
+
+  .card_activity h5,
+  .card_activity p {
+    font-size: 20px;
   }
 
   /* ---------------------------------------------------------
@@ -2973,10 +3121,43 @@ section.pagina + section.pagina {
   }
 }
 
-/* =========================================================
-   MÓVILES PEQUEÑOS
-   Pantallas de hasta 480px
-   ========================================================= */
+@media (max-width: 600px) {
+  .directiva__miembros {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 15px;
+  }
+
+  .directiva__tarjeta,
+  .directiva__tarjeta:nth-child(n + 4) {
+    grid-column: span 1;
+    padding: 15px 8px;
+  }
+
+  .directiva__cargo {
+    font-size: 13px;
+  }
+
+  .directiva__figura {
+    max-width: 80%;
+  }
+
+  .directiva__contenido h4,
+  .directiva__persona h4 {
+    font-size: 18px;
+  }
+
+  .reglamento__titulo-capitulo {
+    font-size: 17px;
+  }
+
+  .reglamento__articulo {
+    padding: 0 5px;
+  }
+
+  .reglamento__articulo p {
+    font-size: 18px;
+  }
+}
 
 @media screen and (max-width: 480px) {
   /* ---------------------------------------------------------
@@ -3146,17 +3327,29 @@ section.pagina + section.pagina {
      10. FOOTER
      --------------------------------------------------------- */
 
-  .footer__top {
-    grid-template-columns: 1fr 1fr;
-    gap: 20px 10px;
+  .footer__column h4 {
+    font-size: 16px;
+    margin: 0;
   }
 
-  .footer__column h4 {
-    font-size: 15px;
+  .footer__column ul {
+    margin: 5px;
+  }
+
+  .footer__column ul li {
+    margin: 0;
   }
 
   .footer__column ul li a {
-    font-size: 13px;
+    font-size: 12px;
+  }
+
+  .footer__column--logo .footer__logo img {
+    width: 80%;
+  }
+
+  .footer__bottom {
+    font-size: 10px;
   }
 
   /* ---------------------------------------------------------
@@ -3194,6 +3387,18 @@ section.pagina + section.pagina {
   .overlay_categorias_donaciones button {
     font-size: 7.5px;
     padding: 7px 9px;
+  }
+
+  .card_thumb {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+  }
+
+  .card_activity h5,
+  .card_activity p {
+    font-size: 15px;
+    margin: 0;
   }
 
   /* ---------------------------------------------------------
