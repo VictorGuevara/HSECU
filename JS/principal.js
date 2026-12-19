@@ -683,7 +683,7 @@ const mostrarActividad = (video, imagen, titulo, descripcion) => {
 // Cargar JSON según el año activo
 const cargarEventosCalendario = async (añoACargar = year) => {
   try {
-    const res = await fetch(`../JSON/calendario_${añoACargar}.json`);
+    const res = await fetch(`./JSON/calendario_${añoACargar}.json`);
     if (!res.ok) throw new Error("No existe el calendario para este año");
     actividadesData = await res.json();
   } catch (error) {
