@@ -165,7 +165,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/visitas/visita_honduras_2019.jpg",
+        "ruta": "./IMG/visitas/visita_honduras_2019.jpg",
         "pie": "Encuentro fraterno entre hermandades de países hermanos en Tegucigalpa, Honduras, y visita a Nuestra Señora de Suyapa en 2019."
       },
       {
@@ -178,12 +178,12 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/visitas/tumba_monsenor_romero.jpg",
+        "ruta": "./IMG/visitas/tumba_monsenor_romero.jpg",
         "pie": "Hermanos durante sus visitas a la Cripta de la Catedral Metropolitana de San Salvador, donde descansan los restos de nuestro fundador, San Óscar Arnulfo Romero."
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/visitas/tumba_monsenor_romero_2.jpg",
+        "ruta": "./IMG/visitas/tumba_monsenor_romero_2.jpg",
         "pie": "Hermanos reunidos en oración alrededor de la Cripta de nuestro fundador, San Óscar Arnulfo Romero, elevando sus plegarias y encomendando a Dios el caminar y la misión de nuestra Hermandad."
       },
       {
@@ -196,17 +196,17 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/visitas/capilla_hospital_divina_providencia.jpg",
+        "ruta": "./IMG/visitas/capilla_hospital_divina_providencia.jpg",
         "pie": "Hermanos reunidos durante la visita a la Capilla del Hospital Divina Providencia, en conmemoración del 46.º aniversario martirial de nuestro fundador, San Óscar Arnulfo Romero."
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/visitas/capilla_hospital_divina_providencia_2.jpg",
+        "ruta": "./IMG/visitas/capilla_hospital_divina_providencia_2.jpg",
         "pie": "Visita de los hermanos a la Capilla del Hospital Divina Providencia, lugar del martirio de nuestro fundador, San Óscar Arnulfo Romero, durante la conmemoración de su 46.º aniversario martirial."
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/visitas/capilla_hospital_divina_providencia_3.jpg",
+        "ruta": "./IMG/visitas/capilla_hospital_divina_providencia_3.jpg",
         "pie": "Hermanos reunidos durante su visita a la Cripta de la Catedral Metropolitana de San Salvador, donde descansan los restos de nuestro fundador, San Óscar Arnulfo Romero."
       },
       {
@@ -219,7 +219,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/visitas/jubileo_jucuapa_2025.jpg",
+        "ruta": "./IMG/visitas/jubileo_jucuapa_2025.jpg",
         "pie": "Participación y visita de la Hermandad en el Jubileo en Jucuapa, 2025."
       }
     ]
@@ -250,7 +250,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/altares/50_aniversario_2026_altar_parroquia.jpg",
+        "ruta": "./IMG/altares/50_aniversario_2026_altar_parroquia.jpg",
         "pie": "Solemne Eucaristía del 50.° Aniversario: Jesús Yacente reposando providencialmente sobre el Arca de la Alianza junto a Nuestra Señora de los Dolores."
       },
       {
@@ -267,7 +267,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/altares/corpus_2026_altar_2.jpg",
+        "ruta": "./IMG/altares/corpus_2026_altar_2.jpg",
         "pie": "Altar de Corpus Christi elaborado por la Hermandad el 7 de junio de 2026 bajo el misterio del Arca de la Alianza y el Maná."
       }
     ]
@@ -290,7 +290,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/santo_entierro_usulutan_2026.jpg",
+        "ruta": "./IMG/procesiones/santo_entierro_usulutan_2026.jpg",
         "pie": "Solemne cortejo procesional del Santo Entierro de Cristo en las calles de Usulután durante la Semana Santa 2026."
       },
       {
@@ -307,17 +307,17 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/procesion_50_aniversario_2026.jpg",
+        "ruta": "./IMG/procesiones/procesion_50_aniversario_2026.jpg",
         "pie": "Histórica procesión de las Bodas de Oro (50.° Aniversario) en Usulután, fruto del esfuerzo y unidad de toda la Hermandad."
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/procesion_50_aniversario_urna_1.jpg",
+        "ruta": "./IMG/procesiones/procesion_50_aniversario_urna_1.jpg",
         "pie": "La venerada Santa Urna durante el recorrido conmemorativo de las Bodas de Oro por las principales calles de Usulután."
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/procesion_50_aniversario_urna_2.jpg",
+        "ruta": "./IMG/procesiones/procesion_50_aniversario_urna_2.jpg",
         "pie": "Detalle del paso solemne portando la Santa Urna en nuestra histórica procesión del 50.° Aniversario."
       },
       {
@@ -334,7 +334,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/virgen_de_la_paz_san_miguel_2026.jpg",
+        "ruta": "./IMG/procesiones/virgen_de_la_paz_san_miguel_2026.jpg",
         "pie": "Participación oficial de la Hermandad en la solemne procesión de Nuestra Señora de la Paz en San Miguel (2026)."
       },
       {
@@ -355,7 +355,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/lunes_santo_columna.jpg",
+        "ruta": "./IMG/procesiones/lunes_santo_columna.jpg",
         "pie": "Solemne procesión de Jesús Atado a la Columna durante la noche del Lunes Santo."
       },
       {
@@ -368,7 +368,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/martes_santo_dolorosa.jpg",
+        "ruta": "./IMG/procesiones/martes_santo_dolorosa.jpg",
         "pie": "Nuestra Señora de los Dolores portada en hombros por las hermanas de la Hermandad en Martes Santo."
       },
       {
@@ -381,7 +381,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/miercoles_santo_cautivo.jpg",
+        "ruta": "./IMG/procesiones/miercoles_santo_cautivo.jpg",
         "pie": "Solemne cortejo penitencial de Jesús Cautivo durante el Miércoles Santo."
       },
       {
@@ -398,12 +398,12 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/jueves_santo_adoracion.jpg",
+        "ruta": "./IMG/procesiones/jueves_santo_adoracion.jpg",
         "pie": "Solemne adoración a Jesús Sacramentado durante la noche del Jueves Santo."
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/jueves_santo_silencio.jpg",
+        "ruta": "./IMG/procesiones/jueves_santo_silencio.jpg",
         "pie": "Procesión del Silencio en horas de la madrugada, ingresando al templo cerca de las 2:00 a. m. del Viernes Santo."
       },
       {
@@ -416,7 +416,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/viernes_santo_viacrucis.jpg",
+        "ruta": "./IMG/procesiones/viernes_santo_viacrucis.jpg",
         "pie": "Solemne Vía Crucis parroquial realizado a las 10:00 de la mañana del Viernes Santo."
       },
       {
@@ -429,7 +429,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/sabado_santo_soledad.jpg",
+        "ruta": "./IMG/procesiones/sabado_santo_soledad.jpg",
         "pie": "Procesión de la Soledad en Sábado Santo, acompañada exclusivamente por las mujeres de nuestra comunidad."
       },
       {
@@ -442,7 +442,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/procesiones/domingo_resurreccion_encuentros.jpg",
+        "ruta": "./IMG/procesiones/domingo_resurreccion_encuentros.jpg",
         "pie": "Procesión de Resurrección y tradicionales Encuentros celebrados a la medianoche tras la Vigilia Pascual."
       }
     ]
@@ -461,12 +461,12 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/reliquias/primer_libro_actas.jpg",
+        "ruta": "./IMG/reliquias/primer_libro_actas.jpg",
         "pie": "Primer libro de actas de la Hermandad, con el registro de su fundación y la firma de Monseñor Óscar Arnulfo Romero. (Foto de cuando se llevo a Roma.)"
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/reliquias/primera_acta.jpg",
+        "ruta": "./IMG/reliquias/primera_acta.jpg",
         "pie": "Primera acta de la Hermandad, siendo el registro de su fundación hecha con letra y firma de Monseñor Óscar Arnulfo Romero."
       },
       {
@@ -487,7 +487,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/reliquias/estandarte.jpg",
+        "ruta": "./IMG/reliquias/estandarte.jpg",
         "pie": "Segundo estandarte de la Hermandad, portador de los distintivos que testimonian nuestra trayectoria y participación en encuentros y actividades a lo largo de los años."
       },
       {
@@ -500,7 +500,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/reliquias/Rosario_camandula_drAraujo.jpg",
+        "ruta": "./IMG/reliquias/Rosario_camandula_drAraujo.jpg",
         "pie": "Camándula morada elaborada por el Dr. Araujo y entregada personalmente a los nuevos miembros como símbolo de pertenencia, identidad y fraternidad dentro de nuestra Hermandad."
       },
       {
@@ -543,7 +543,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/adquisiciones/anda_maria_dolorosa.jpg",
+        "ruta": "./IMG/adquisiciones/anda_maria_dolorosa.jpg",
         "pie": "Anda confeccionada especialmente para la imagen de María Dolorosa, como parte del patrimonio procesional de nuestra Hermandad."
       },
       {
@@ -564,7 +564,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/adquisiciones/vestido_resucitado.jpg",
+        "ruta": "./IMG/adquisiciones/vestido_resucitado.jpg",
         "pie": "Vestido del Resucitado, donado por una familia devota y confeccionado bajo su supervisión."
       },
       {
@@ -585,7 +585,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/adquisiciones/arca_alianza.jpg",
+        "ruta": "./IMG/adquisiciones/arca_alianza.jpg",
         "pie": "Arca de la Alianza incorporada al patrimonio de la Hermandad y utilizada en la celebración de sus 50 años de trayectoria."
       },
       {
@@ -633,12 +633,12 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/uniformes/uniforme_1_caballero.jpg",
+        "ruta": "./IMG/uniformes/uniforme_1_caballero.jpg",
         "pie": "Primer uniforme fundacional (Caballeros): túnica y pañoleta beige, cincho morado, rosario y escarapela oficial."
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/uniformes/uniforme_1_dama.jpg",
+        "ruta": "./IMG/uniformes/uniforme_1_dama.jpg",
         "pie": "Primer uniforme fundacional (Damas): variante pascual con mantilla blanca de encaje, vestido beige y distintivo oficial."
       },
       {
@@ -658,7 +658,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/uniformes/uniforme_2_cuaresma.jpg",
+        "ruta": "./IMG/uniformes/uniforme_2_cuaresma.jpg",
         "pie": "Segundo uniforme de Cuaresma: hábito morado con cíngulo blanco en caballeros y mantilla negra en damas."
       },
       {
@@ -677,7 +677,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/uniformes/uniforme_3_presentaciones.jpg",
+        "ruta": "./IMG/uniformes/uniforme_3_presentaciones.jpg",
         "pie": "Tercer uniforme de presentaciones y fiestas patronales: hábito blanco con cincho morado."
       },
       {
@@ -696,7 +696,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/uniformes/uniforme_4_soledad.jpg",
+        "ruta": "./IMG/uniformes/uniforme_4_soledad.jpg",
         "pie": "Uniforme especial de luto de las damas para la Procesión de la Soledad en Sábado Santo: vestido, mantilla y medias negras con cincho morado."
       }
     ]
@@ -716,7 +716,7 @@
           {
             "nombre": "San Óscar Arnulfo Romero y Galdámez",
             "distincion": "Fundador de nuestra Hermandad",
-            "imagen": "../IMG/fundadores/oscar_arnulfo_romero.jpg",
+            "imagen": "./IMG/fundadores/oscar_arnulfo_romero.jpg",
             "pie": "Fotografía de Monseñor Óscar Arnulfo Romero, antes de su martirio.",
             "descripcion": [
               "San Óscar Arnulfo Romero y Galdámez fue una de las figuras más significativas de la Iglesia salvadoreña. Nació el 15 de agosto de 1917 en Ciudad Barrios, departamento de San Miguel. Realizó sus estudios sacerdotales y teológicos, incluyendo su formación en la Pontificia Universidad Gregoriana de Roma, donde obtuvo su título en Teología.",
@@ -727,7 +727,7 @@
           {
             "nombre": "Dr. Jorge Alberto Araujo Bautista",
             "distincion": "Fundador de nuestra Hermandad",
-            "imagen": "../IMG/fundadores/jorge_alberto_araujo.jpg",
+            "imagen": "./IMG/fundadores/jorge_alberto_araujo.jpg",
             "pie": "Fotografía de Dr. Araujo Con Rigoberto Chavarria (Actual Vicepresidente 2025-2027) en Roma, cargando el Primer Libro de actas. (Bendecido por El Papa Francisco)",
             "descripcion": [
               "El Dr. Jorge Alberto Araujo Bautista, conocido cariñosamente dentro de nuestra Hermandad como el Dr. Araujo, fue una persona cuya entrega y dedicación dejaron una huella profunda en nuestra historia. Su compromiso no se limitó a su participación en las actividades religiosas, sino que se manifestó en una constante disposición de servicio hacia sus hermanos y hacia quienes más lo necesitaban.",
@@ -738,7 +738,7 @@
           {
             "nombre": "Paula Elvira Medrano viuda de Recinos",
             "distincion": "Fundadora de nuestra Hermandad",
-            "imagen": "../IMG/fundadores/paula_elvira_medrano.jpeg",
+            "imagen": "./IMG/fundadores/paula_elvira_medrano.jpeg",
             "pie": "Fotografía tomada en Diciembre 12 - 2026, Nia Paula Medrano con su Hija.",
             "descripcion": [
               "Doña Paula Elvira Medrano viuda de Recinos es una de las fundadoras de nuestra Hermandad y una de aquellas personas cuya alegría y entusiasmo dejaron una huella especial en quienes tuvieron la dicha de compartir con ella. Se distinguió por su carisma y por la alegría con la que desempeñaba el servicio de cargar en las procesiones, una entrega que no pasaba desapercibida y que, con su ejemplo, animaba también a los nuevos integrantes a vivir con entusiasmo su pertenencia a la Hermandad.",
@@ -751,7 +751,7 @@
             "nombre": "Miguel Ángel Cuéllar Centeno",
             "distincion": "Fundador de nuestra Hermandad",
             "nombre_popular": "Mike Centeno",
-            "imagen": "../IMG/fundadores/miguel_angel_cuellar.jpg",
+            "imagen": "./IMG/fundadores/miguel_angel_cuellar.jpg",
             "pie": "Mike Centeno junto con Monseñor Óscar Arnulfo Romero, a inicios de nuestra Hermandad.",
             "descripcion": [
               "Miguel Ángel Cuéllar Centeno, conocido popularmente como Mike Centeno, fue una figura reconocida de la vida pública de Usulután, especialmente por su vinculación con el ámbito de la radiodifusión. Se le identifica como propietario de Radio Doble C, emisora que formó parte de la historia de las comunicaciones en nuestro departamento.",
@@ -777,7 +777,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/reconocimientos/encuentro_papa_francisco.jpg",
+        "ruta": "./IMG/reconocimientos/encuentro_papa_francisco.jpg",
         "pie": "El Dr. Araujo y el hermano Rigoberto Chavarría durante su encuentro con el papa Francisco en Roma, llevando consigo el primer libro de actas de nuestra Hermandad."
       },
       {
@@ -794,7 +794,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/reconocimientos/libro_actas_papa_francisco.jpeg",
+        "ruta": "./IMG/reconocimientos/libro_actas_papa_francisco.jpeg",
         "pie": "Primer libro de actas presentado al papa Francisco, que conserva el acta fundacional escrita y firmada por san Óscar Arnulfo Romero."
       },
       {
@@ -815,7 +815,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/reconocimientos/convivencia_honduras_2019.jpg",
+        "ruta": "./IMG/reconocimientos/convivencia_honduras_2019.jpg",
         "pie": "Convivencia de nuestra Hermandad con comunidades hermanas de Honduras, durante la visita realizada a Tegucigalpa en 2019."
       },
       {
@@ -832,7 +832,7 @@
       },
       {
         "tipo": "imagen",
-        "ruta": "../IMG/reconocimientos/visita_virgen_suyapa.jpg",
+        "ruta": "./IMG/reconocimientos/visita_virgen_suyapa.jpg",
         "pie": "Visita a la imagen de Nuestra Señora de Suyapa, durante la convivencia fraterna en Honduras."
       },
       {
@@ -859,8 +859,8 @@
           {
             "id": 1,
             "nombre": "Miguel Ángel Cuéllar Centeno",
-            "fotografia": "../IMG/hermanos_caidos/hermano_1.jpg",
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_1_f.jpg",
+            "fotografia": "./IMG/hermanos_caidos/hermano_1.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_1_f.jpg",
             "fecha_nacimiento": "00-00-0000",
             "lugar": "Usulután",
             "num_cedula": "0-0-0000000",
@@ -878,8 +878,8 @@
           {
             "id": 2,
             "nombre": "Doc. Jorge Alberto Araujo Bautista",
-            "fotografia": "../IMG/hermanos_caidos/hermano_2.jpg",
-            "ficha": "../IMG/hermanos_caidos/hermano_2_hr.jpg",
+            "fotografia": "./IMG/hermanos_caidos/hermano_2.jpg",
+            "ficha": "./IMG/hermanos_caidos/hermano_2_hr.jpg",
             "fecha_nacimiento": "00-00-0000",
             "lugar": "Usulután",
             "num_cedula": "0-0-0000000",
@@ -898,7 +898,7 @@
             "id": 5,
             "nombre": "José Luis Campos",
             "fotografia": null,
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_5_f.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_5_f.jpg",
             "fecha_nacimiento": "00-00-0000",
             "lugar": "Usulután",
             "num_cedula": "5-1-0001643",
@@ -917,7 +917,7 @@
             "id": 8,
             "nombre": "Porfirio Aquiles Esperanza",
             "fotografia": null,
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_8_f.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_8_f.jpg",
             "fecha_nacimiento": "05-05-1936",
             "lugar": "Usulután",
             "num_cedula": "5-1-0001210",
@@ -936,7 +936,7 @@
             "id": 9,
             "nombre": "Manuel Esquivel Serrano",
             "fotografia": null,
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_9_f.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_9_f.jpg",
             "fecha_nacimiento": "00-00-0000",
             "lugar": "Usulután",
             "num_cedula": "0-0-0000000",
@@ -955,7 +955,7 @@
             "id": 12,
             "nombre": "Pilar Antonio Lagos",
             "fotografia": null,
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_12_f.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_12_f.jpg",
             "fecha_nacimiento": "00-00-0000",
             "lugar": "Usulután",
             "num_cedula": "5-1-0004741",
@@ -974,7 +974,7 @@
             "id": 14,
             "nombre": "Julio César Orellana Domínguez",
             "fotografia": null,
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_14_f.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_14_f.jpg",
             "fecha_nacimiento": "24-03-1923",
             "lugar": "Usulután",
             "num_cedula": "0-0-0000000",
@@ -993,7 +993,7 @@
             "id": 15,
             "nombre": "Julio César Panameño",
             "fotografia": null,
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_15_f.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_15_f.jpg",
             "fecha_nacimiento": "07-02-1930",
             "lugar": "Usulután",
             "num_cedula": "0-0-0000000",
@@ -1012,7 +1012,7 @@
             "id": 17,
             "nombre": "Jacinto Roque Peralta",
             "fotografia": null,
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_17_f.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_17_f.jpg",
             "fecha_nacimiento": "00-00-0000",
             "lugar": "Usulután",
             "num_cedula": "5-1-0000504",
@@ -1031,7 +1031,7 @@
             "id": 22,
             "nombre": "José Alejandro Vásquez",
             "fotografia": null,
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_22_f.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_22_f.jpg",
             "fecha_nacimiento": "00-00-0000",
             "lugar": "Usulután",
             "num_cedula": "0-0-0000000",
@@ -1050,7 +1050,7 @@
             "id": 43,
             "nombre": "Moisés Heriberto Recinos",
             "fotografia": null,
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_43_f.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_43_f.jpg",
             "fecha_nacimiento": "00-00-0000",
             "lugar": "Usulután",
             "num_cedula": "0-0-0000000",
@@ -1069,7 +1069,7 @@
             "id": 71,
             "nombre": "René Maruricio Martinez",
             "fotografia": null,
-            "ficha": "../IMG/hermanos_caidos/fichas/hermano_71_f.jpg",
+            "ficha": "./IMG/hermanos_caidos/fichas/hermano_71_f.jpg",
             "fecha_nacimiento": "08-08-1956",
             "lugar": "Usulután",
             "num_cedula": "5-1-0015048",

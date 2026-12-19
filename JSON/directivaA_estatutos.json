@@ -8,21 +8,21 @@
         "orden": 1,
         "cargo": "Presidente",
         "nombre": "Gerardo Pineda",
-        "fotografia": "../IMG/directivos_a/presidente.jpg",
+        "fotografia": "./IMG/directivos_a/presidente.jpg",
         "estado": "En funciones"
       },
       {
         "orden": 2,
         "cargo": "Vicepresidente",
         "nombre": "Rigoberto Chavarría",
-        "fotografia": "../IMG/directivos_a/vicepresidente.jpg",
+        "fotografia": "./IMG/directivos_a/vicepresidente.jpg",
         "estado": "En funciones"
       },
       {
         "orden": 3,
         "cargo": "Vocal",
         "nombre": "Fredy Paiz",
-        "fotografia": "../IMG/directivos_a/vocal.jpg",
+        "fotografia": "./IMG/directivos_a/vocal.jpg",
         "estado": "En funciones"
       },
       {
@@ -42,21 +42,21 @@
         "orden": 5,
         "cargo": "Protesorera",
         "nombre": "Valerie Durán",
-        "fotografia": "../IMG/directivos_a/protesorera.jpg",
+        "fotografia": "./IMG/directivos_a/protesorera.jpg",
         "estado": "En funciones"
       },
       {
         "orden": 6,
         "cargo": "Prosecretaria",
         "nombre": "Estela de Rodríguez",
-        "fotografia": "../IMG/directivos_a/prosecretaria.jpg",
+        "fotografia": "./IMG/directivos_a/prosecretaria.jpg",
         "estado": "En funciones"
       },
       {
         "orden": 7,
         "cargo": "Secretario",
         "nombre": "Víctor Guevara",
-        "fotografia": "../IMG/directivos_a/secretario.png",
+        "fotografia": "./IMG/directivos_a/secretario.png",
         "estado": "En funciones"
       }
     ],
