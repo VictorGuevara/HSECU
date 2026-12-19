@@ -133,7 +133,7 @@ navbarMenu.querySelectorAll("a").forEach((enlace) => {
 
 // Funcion que lee el Json de las donaciones...
 const cargarDonaciones = async () => {
-  const respuesta = await fetch("../JSON/donaciones.json");
+  const respuesta = await fetch("./JSON/donaciones.json");
   const datos_transparencia = await respuesta.json();
   return datos_transparencia;
 };
@@ -381,7 +381,7 @@ const actualizarResumenDonaciones = async () => {
 /* --------------------------------------------------------------------------------------------- */
 // Funcion que lee el Json de los recursos o inventarios...
 const cargarRecursos = async () => {
-  const respuesta = await fetch("../JSON/recursos.json");
+  const respuesta = await fetch("./JSON/recursos.json");
   const datos = await respuesta.json();
   return datos;
 };
@@ -600,7 +600,7 @@ const reproducirVideo = (url, targetId) => {
 
 // Función que lee el json de las actividades....
 const cargarActividades = async () => {
-  const res = await fetch("../JSON/actividades.json");
+  const res = await fetch("./JSON/actividades.json");
   return await res.json();
 };
 
@@ -1215,7 +1215,7 @@ function generarPDFCompleto(json) {
 }
 
 async function cargarJSON() {
-  const response = await fetch("../JSON/calendario_" + year + ".json");
+  const response = await fetch("./JSON/calendario_" + year + ".json");
   const json = await response.json();
   console.log(year);
 
@@ -1226,7 +1226,7 @@ document
   .getElementById("btnDescargarPDF")
   .addEventListener("click", async () => {
     const yearSeleccionado = currentDate.getFullYear();
-    let ruta_json_fetch = "../JSON/calendario_" + yearSeleccionado + ".json";
+    let ruta_json_fetch = "./JSON/calendario_" + yearSeleccionado + ".json";
 
     try {
       const response = await fetch(ruta_json_fetch);
@@ -1303,7 +1303,7 @@ let footerDataCache = null;
 const cargarInfoFooter = async () => {
   if (footerDataCache) return footerDataCache;
   try {
-    const res = await fetch("../JSON/footer_info.json");
+    const res = await fetch("./JSON/footer_info.json");
     if (!res.ok) throw new Error("No se encontró footer_info.json");
     footerDataCache = await res.json();
     return footerDataCache;
@@ -1455,7 +1455,7 @@ const cargarInfoDirectiva = async () => {
   if (directivaDataCache) return directivaDataCache;
 
   try {
-    const res = await fetch("../JSON/directivaA_estatutos.json");
+    const res = await fetch("./JSON/directivaA_estatutos.json");
 
     if (!res.ok) {
       throw new Error("No se encontró directivaA_estatutos.json");
