@@ -1656,7 +1656,7 @@ input:focus {
   width: 95%;
   min-width: 0;
   padding: 25px;
-  background: #fff;
+  background: var(--color_blanco);
   border: 1px solid #d8c9a5;
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
