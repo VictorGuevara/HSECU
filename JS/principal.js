@@ -1275,6 +1275,10 @@ const abrirOverlay = (html) => {
   overlayClose.classList.add("active");
 };
 
+const abrirImagenFooter = (imagen) => {
+  imagen.classList.toggle("footer__imagen--ampliada");
+};
+
 // Cierre visual de la ventana
 const cerrarOverlayVisual = () => {
   overlay.classList.remove("active");
