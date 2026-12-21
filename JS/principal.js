@@ -615,7 +615,7 @@ const abrirOverlayActividades = async () => {
   const principal = actividades[0];
   const resto = actividades.slice(1);
 
-  overlayContent.innerHTML = `
+  abrirOverlay(`
     <h2>Actividades</h2>
     <input type="text" id="buscadorActividades" placeholder="Buscar por título..." class="overlay_buscador">
 
@@ -650,9 +650,7 @@ const abrirOverlayActividades = async () => {
           .join("")}
       </div>
     </div>
-  `;
-
-  overlay.classList.add("active");
+  `);
 };
 
 // Función que muestra y reproduce el video de la actividad...
@@ -977,9 +975,6 @@ const seleccionarDiaPorFecha = (fechaStr) => {
     .forEach((el) => el.classList.remove("selected"));
   diaElemento.classList.add("selected");
 
-  // opcional: hacer scroll hasta el día
-  diaElemento.scrollIntoView({ behavior: "smooth", block: "center" });
-
   return true;
 };
 
@@ -1269,25 +1264,44 @@ document
 
 // Función que abre la ventana
 const abrirOverlay = (html) => {
-  // Restablecer el modo normal
-  overlay.classList.remove("overlay--imagen");
+  // Registrar la apertura en el historial del navegador
+  if (!overlay.classList.contains("active")) {
+    history.pushState({ ...history.state, overlayHermandad: true }, "");
+  }
 
+  overlay.classList.remove("overlay--imagen");
   overlayContent.innerHTML = html;
   overlay.classList.add("active");
+  overlayClose.classList.add("active");
 };
 
-const abrirImagenFooter = (imagen) => {
-  imagen.classList.toggle("footer__imagen--ampliada");
+// Cierre visual de la ventana
+const cerrarOverlayVisual = () => {
+  overlay.classList.remove("active");
+  overlayClose.classList.remove("active");
+
+  setTimeout(() => {
+    if (!overlay.classList.contains("active")) {
+      overlayContent.innerHTML = "";
+    }
+  }, 400);
 };
 
 // Función que cierra la ventana
 const cerrarOverlay = () => {
-  overlay.classList.remove("active");
-
-  setTimeout(() => {
-    overlayContent.innerHTML = "";
-  }, 400);
+  if (history.state?.overlayHermandad) {
+    history.back();
+  } else {
+    cerrarOverlayVisual();
+  }
 };
+
+// Detectar el botón Atrás del navegador o dispositivo móvil
+window.addEventListener("popstate", () => {
+  if (!history.state?.overlayHermandad) {
+    cerrarOverlayVisual();
+  }
+});
 
 /* --------------------------------------------------------------------------------------------- */
 /*                                                                                               */
